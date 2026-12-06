@@ -215,5 +215,98 @@
    "Ojo: comprueba siempre los precios reales, porque la IA puede tener datos antiguos. Úsala para pensar, no para pagar.",
    "¿Entre qué dos cosas dudas ahora mismo? Te leo."
   ]
+ },
+ {
+  "id": "08-novato-pro",
+  "n": 8,
+  "gancho": "ChatGPT: novato vs pro",
+  "subgancho": "La diferencia está en una frase",
+  "prompt": "Actúa como [experto]. Mi objetivo es [objetivo]. Antes de responder, hazme 3 preguntas para entender mi caso. Después dame la respuesta en pasos numerados.",
+  "titulo_resultado": "El pro consigue:",
+  "resultado": [
+   "Respuestas hechas a su medida, no genéricas",
+   "Preguntas que le hacen pensar mejor",
+   "Pasos claros que puede seguir hoy",
+   "Menos idas y vueltas con la IA"
+  ],
+  "truco": "El novato escribe «hazme un plan». El pro le da un papel, un objetivo y le deja preguntar.",
+  "pregunta": "Comenta PRO y te mando 15 prompts así",
+  "voz": [
+   "El novato le escribe a ChatGPT «hazme un plan». El pro hace esto.",
+   "Le da un papel, un objetivo, y le pide que pregunte antes de responder.",
+   "Resultado: respuestas a su medida, preguntas que le hacen pensar y pasos claros para hoy.",
+   "La diferencia no es la herramienta. Es cómo le hablas.",
+   "Comenta PRO y te mando quince prompts como este."
+  ],
+  "texto_tiktok": "ChatGPT novato vs pro: la diferencia está en cómo le hablas. Comenta PRO y te mando 15 prompts como este.",
+  "hashtags": [
+   "#inteligenciaartificial",
+   "#chatgpt",
+   "#promptsia",
+   "#trucosia",
+   "#productividad"
+  ]
+ },
+ {
+  "id": "09-asi-uso-clientes",
+  "n": 9,
+  "gancho": "Así uso la IA para contestar a clientes",
+  "subgancho": "En mi negocio, cada día",
+  "prompt": "Eres el asistente de atención al cliente de [negocio]. Con este tono: [cercano y profesional]. Responde a este mensaje: [mensaje]. Si falta información, dime qué preguntar.",
+  "titulo_resultado": "Lo que me ahorra:",
+  "resultado": [
+   "Respuestas en segundos con el tono de la marca",
+   "Nada de contestar enfadado",
+   "Me avisa si falta un dato",
+   "Yo solo reviso y envío"
+  ],
+  "truco": "Guarda este prompt en las instrucciones personalizadas y ya no tendrás que pegarlo cada vez.",
+  "pregunta": "Comenta NEGOCIO y te paso la plantilla",
+  "voz": [
+   "Así uso la inteligencia artificial para contestar a los clientes.",
+   "Le digo quién es, con qué tono habla y le paso el mensaje.",
+   "En segundos tengo la respuesta con el tono de la marca, y si falta un dato, me avisa. Yo solo reviso y envío.",
+   "Truco: guárdalo en las instrucciones personalizadas y no tendrás que pegarlo nunca más.",
+   "Comenta NEGOCIO y te paso la plantilla completa."
+  ],
+  "texto_tiktok": "Así uso la IA para contestar a clientes en segundos (y sin perder el tono). Comenta NEGOCIO y te paso la plantilla.",
+  "hashtags": [
+   "#inteligenciaartificial",
+   "#emprendedores",
+   "#chatgpt",
+   "#atencionalcliente",
+   "#negocios"
+  ]
+ },
+ {
+  "id": "10-asi-es-chuleta",
+  "n": 10,
+  "gancho": "Así es mi chuleta de prompts",
+  "subgancho": "15 prompts que uso cada semana",
+  "prompt": "Antes de responder, hazme las preguntas que necesites para darme la mejor respuesta posible sobre: [tu petición]",
+  "titulo_resultado": "Qué hay dentro:",
+  "resultado": [
+   "Correos, resúmenes y planes en segundos",
+   "Prompts para clases y para negocio",
+   "Listos para copiar y pegar",
+   "Gratis, en español"
+  ],
+  "truco": "Este es el que más uso: obliga a la IA a entenderte antes de contestar.",
+  "pregunta": "Comenta PROMPTS y te la mando gratis",
+  "voz": [
+   "Así es la chuleta de prompts que uso cada semana.",
+   "Este es mi favorito: obliga a la IA a hacerte preguntas antes de responder.",
+   "Dentro hay quince: correos, resúmenes, planes, clases y negocio. Listos para copiar.",
+   "Funciona en ChatGPT, Claude y Gemini.",
+   "Comenta PROMPTS y te la mando gratis."
+  ],
+  "texto_tiktok": "Así es mi chuleta de 15 prompts de IA. Comenta PROMPTS y te la mando gratis.",
+  "hashtags": [
+   "#inteligenciaartificial",
+   "#chatgpt",
+   "#promptsia",
+   "#productividad",
+   "#trucosia"
+  ]
  }
 ]
