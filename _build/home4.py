@@ -1,6 +1,6 @@
 import sys,os,html,json
 R=sys.argv[1]
-src=open('/home/user/wl-build/build.py').read()
+src=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'build.py')).read()
 ns={};exec(compile(src.split("index=head(")[0],'b','exec'),ns)
 head,FOOT,HOT,DISC,ICO=ns['head'],ns['FOOT'],ns['HOT'],ns['DISC'],ns['ICO']
 e=html.escape
@@ -21,6 +21,12 @@ CATS=[
   dict(name="ADSPRO Premium: Tráfico de pago + IA",by="Rafael dos Santos Costa",best="Anuncios profesionales con IA",fmt="400+ clases, 80 h, clases en vivo",rt="Bien valorado",url=HM+"adspromentoring/I38906638E"),
  ]),
 ]
+HL=json.load(open(os.path.join(R,'data/hotlinks.json')))
+for _c in CATS:
+  for _i in _c['items']:
+    _k=_i['url'].rstrip('/').split('/')[-1]
+    _h=(HL.get(_k) or {}).get('hotlink')
+    if _h: _i['url']=_h; _i['aff']=True
 def btn(c,label=None,cls=None):
   aff=c.get('aff');rel='sponsored noopener' if aff else 'noopener'
   cls=cls or ('btn-c' if aff else 'btn-o')

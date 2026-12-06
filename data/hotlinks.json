@@ -1,0 +1,7 @@
+{
+  "_info": "Clave = código del producto en Hotmart (última parte de su URL). Rellenar 'hotlink' solo con el enlace verificado en Hotmart > Mis afiliaciones. La web usa el HotLink automáticamente al reconstruirse.",
+  "O93863801R": {"producto": "Inteligencia Artificial para Todos", "estado": "afiliacion confirmada en nov 2026, HotLink pendiente de verificar", "hotlink": null, "comision": null, "verificado": null},
+  "N90262089Y": {"producto": "IA y TICs para la Innovacion Educativa", "estado": "pendiente de solicitar", "hotlink": null, "comision": null, "verificado": null},
+  "Q80598755T": {"producto": "Dispara tus ventas con IA", "estado": "pendiente de solicitar", "hotlink": null, "comision": null, "verificado": null},
+  "I38906638E": {"producto": "ADSPRO Premium", "estado": "pendiente de solicitar", "hotlink": null, "comision": null, "verificado": null}
+}

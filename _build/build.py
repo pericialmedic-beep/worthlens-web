@@ -1,6 +1,8 @@
 import os,sys
 R=sys.argv[1]
-HOT="https://hotmart.com/es/marketplace/productos/ia-para-todos/O93863801R"  # CTA_LINK: cambiar por el HotLink verificado
+import json as _j
+_HL=_j.load(open(os.path.join(R,'data/hotlinks.json')))
+HOT=(_HL.get('O93863801R') or {}).get('hotlink') or "https://hotmart.com/es/marketplace/productos/ia-para-todos/O93863801R"
 LOGO='<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#0a1628" stroke="#22c7a9" stroke-width="3"/><path d="M11 14l4 13 5-9 5 9 4-13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 def head(title,desc,extra=""):
   return f'''<!DOCTYPE html>
