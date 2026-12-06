@@ -16,7 +16,9 @@ CATS=[
   dict(name="Inteligencia Artificial en el Aula",by="Corporación Magisterio",best="Introducción rápida para el aula",fmt="Curso online",rt="★ 4,8 <small>(10)</small>",url=HM+"inteligencia-artificial-en-el-aula/A88594519W"),
   dict(name="Aprende a Planificar con IA",by="Autor no indicado",best="Planificar clases con ChatGPT",fmt="4 clases + clase de regalo",rt="—",url=HM+"aprende-a-planificar-con-inteligencia-artificial/H87641815R"),
  ]),
- dict(id="vender",ico="3",col="#fff3ef",name="IA para vender y hacer marketing",desc="Para emprendedores, comercios y profesionales del marketing.",items=[
+ dict(id="vender",ico="3",col="#fff3ef",name="IA para tu negocio y para vender",desc="Para emprendedores, comercios y profesionales del marketing.",items=[
+  dict(name="Automatiza Tu Negocio con Inteligencia Artificial",by="Ariel José Alegre",best="Automatizar tareas de empresa",fmt="Curso online con casos por sector",rt="★ 5,0 <small>(1)</small>",url=HM+"automatiza-tu-negocio-con-inteligencia-artificial/Y88610966F"),
+  dict(name="Curso Aiwhiz: IA para tu negocio",by="Aiwhiz",best="Aprender en ratos libres",fmt="Lecciones de menos de 5 min con plantilla",rt="—",url="https://go.hotmart.com/X108684375H",aff=True),
   dict(name="Dispara tus ventas con Inteligencia Artificial",by="Jurgen Klaric",best="Vender más con IA",fmt="Tutoriales, ejercicios y plantillas",rt="★ 4,4 <small>(17)</small>",url=HM+"dispara-tus-ventas-con-inteligencia-artificial/Q80598755T"),
   dict(name="ADSPRO Premium: Tráfico de pago + IA",by="Rafael dos Santos Costa",best="Anuncios profesionales con IA",fmt="400+ clases, 80 h, clases en vivo",rt="Bien valorado",url=HM+"adspromentoring/I38906638E"),
  ]),
@@ -55,7 +57,7 @@ page=head("WorthLens · Encuentra el curso de IA adecuado para ti","Comparamos l
 <h1>Elige tu curso de IA sin tirar el dinero</h1>
 <p class="lead">Hemos revisado los cursos de inteligencia artificial con mejores valoraciones en Hotmart y los hemos ordenado por lo que necesitas: empezar desde cero, dar clase o vender más.</p>
 <div class="btns"><a class="btn btn-teal" href="#categorias">Encuentra tu curso</a><a class="btn btn-ghost" href="/chuleta-prompts/">Chuleta gratis de prompts</a></div>
-<div class="byline"><span>Por <b>Equipo WorthLens</b></span><span>Actualizado el 6/12/2026</span><span>8 cursos comparados</span><span>Contiene enlaces de afiliado</span></div>
+<div class="byline"><span>Por <b>Equipo WorthLens</b></span><span>Actualizado el 6/12/2026</span><span>10 cursos comparados</span><span>Contiene enlaces de afiliado</span></div>
 </div>
 <aside class="toppick">
 <div class="lbl">El más valorado de nuestra selección</div>

@@ -28,9 +28,25 @@
     "comision": null,
     "verificado": null
   },
-  "_otras_afiliaciones_activas": [
-    "MasterPhoto Academy (fuera de foco)",
-    "Curso Aiwhiz: IA para tu negocio (HotLink pendiente)",
-    "Automatiza Tu Negocio con Inteligencia Artificial (HotLink pendiente)"
-  ]
+  "Y88610966F": {
+    "producto": "Automatiza Tu Negocio con Inteligencia Artificial (Ariel José Alegre)",
+    "estado": "afiliacion activa",
+    "hotlink": "https://go.hotmart.com/N108729343C",
+    "comision": null,
+    "verificado": "2026-12-06: abre la ficha Y88610966F con ref=N108729343C"
+  },
+  "aiwhiz": {
+    "producto": "Curso Aiwhiz: IA para tu negocio (aiwhiz.net)",
+    "estado": "afiliacion activa",
+    "hotlink": "https://go.hotmart.com/X108684375H",
+    "comision": null,
+    "verificado": "2026-12-06: abre aiwhiz.net con ref=X108684375H"
+  },
+  "masterphoto": {
+    "producto": "MasterPhoto Academy",
+    "estado": "afiliacion activa, fuera de foco (no es IA)",
+    "hotlink": "https://go.hotmart.com/V108667902G",
+    "comision": null,
+    "verificado": "2026-12-06: abre masterphotoacademy.com, que muestra una pagina casi vacia ('hello.')"
+  }
 }
