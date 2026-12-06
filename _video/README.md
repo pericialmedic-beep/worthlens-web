@@ -13,3 +13,8 @@ curl -L -o davefx.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/downloa
 WL_VOICE=vits-piper-es_ES-davefx-medium/es_ES-davefx-medium.onnx python3 _video/render.py _video/guiones.json <salida>/
 ```
 Voz elegida: es_ES-davefx-medium (masculina, España). Alternativa: es_ES-sharvard-medium (2 voces: `M`=0, `F`=1).
+
+### Voz elegida (6-12-2026): Microsoft Elvira
+Las voces Piper y Kokoro sonaban robóticas para el titular. Ahora: `pip install edge-tts` y
+`WL_VOICE=edge:es-ES-ElviraNeural python3 _video/render.py _video/guiones.json <salida>/` (necesita speech.platform.bing.com en la red del entorno; ya permitido).
+Ajustes: WL_RATE (por defecto +15%), WL_PITCH. Alternativas: es-ES-AlvaroNeural (hombre), es-ES-XimenaNeural.

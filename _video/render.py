@@ -187,7 +187,31 @@ def clicks(path, T, s, sr=None):
 
 VOICE = os.environ.get('WL_VOICE')  # ruta a un modelo Piper .onnx; si no hay, vídeo sin voz
 
+_KOKORO = None
+
 def tts(text, path):
+    if VOICE.startswith('edge:'):  # WL_VOICE=edge:es-ES-ElviraNeural  (voces neuronales de Microsoft, gratis)
+        mp3 = path + '.mp3'
+        cmd = ['edge-tts', '--voice', VOICE.split(':', 1)[1], '--rate', os.environ.get('WL_RATE', '+15%'),
+               '--pitch', os.environ.get('WL_PITCH', '+0Hz'), '--text', text, '--write-media', mp3]
+        if os.environ.get('HTTPS_PROXY'): cmd[1:1] = ['--proxy', os.environ['HTTPS_PROXY']]
+        for _ in range(3):
+            if subprocess.run(cmd, capture_output=True).returncode == 0: break
+        else: raise RuntimeError('edge-tts falló')
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse',
+                        '-ac', '1', '-ar', '24000', path], check=True)
+        with wave.open(path) as w:
+            return w.getnframes() / w.getframerate(), w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32767
+    if VOICE.startswith('kokoro:'):  # WL_VOICE=kokoro:ef_dora  (modelos en WL_KOKORO_DIR)
+        global _KOKORO
+        from kokoro_onnx import Kokoro
+        import soundfile as sf
+        d = os.environ.get('WL_KOKORO_DIR', '.')
+        if _KOKORO is None:
+            _KOKORO = Kokoro(os.path.join(d, 'kokoro-v1.0.onnx'), os.path.join(d, 'voices-v1.0.bin'))
+        a, sr = _KOKORO.create(text, voice=VOICE.split(':', 1)[1], speed=float(os.environ.get('WL_SPEED', '1.08')), lang='es')
+        sf.write(path, a, sr, subtype='PCM_16')
+        return len(a) / sr, sr, np.asarray(a, dtype=np.float32)
     subprocess.run(['piper', '--model', VOICE, '--output_file', path, '--length_scale', os.environ.get('WL_SPEED', '0.92'), '--sentence_silence', '0.15'],
                    input=text.encode(), check=True, capture_output=True)
     with wave.open(path) as w:
@@ -231,7 +255,8 @@ def render(s, out):
         if VOICE and s.get('voz'):
             T, voice, sr, words = voice_track(s, tmp)
             T['_words'] = words
-            clicks(wav, T, s)
+            clicks(wav, T, s, sr)
+            voice = voice * (0.9 / max(1e-6, float(np.abs(voice).max())))  # mismo volumen con cualquier voz
             with wave.open(wav) as w: fx = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32767
             n = max(len(fx), len(voice)); mix = np.zeros(n, np.float32)
             mix[:len(voice)] += voice * 0.95; mix[:len(fx)] += fx * 0.35
