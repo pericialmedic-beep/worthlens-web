@@ -1,7 +1,36 @@
 {
   "_info": "Clave = código del producto en Hotmart (última parte de su URL). Rellenar 'hotlink' solo con el enlace verificado en Hotmart > Mis afiliaciones. La web usa el HotLink automáticamente al reconstruirse.",
-  "O93863801R": {"producto": "Inteligencia Artificial para Todos", "estado": "afiliacion confirmada en nov 2026, HotLink pendiente de verificar", "hotlink": null, "comision": null, "verificado": null},
-  "N90262089Y": {"producto": "IA y TICs para la Innovacion Educativa", "estado": "pendiente de solicitar", "hotlink": null, "comision": null, "verificado": null},
-  "Q80598755T": {"producto": "Dispara tus ventas con IA", "estado": "pendiente de solicitar", "hotlink": null, "comision": null, "verificado": null},
-  "I38906638E": {"producto": "ADSPRO Premium", "estado": "pendiente de solicitar", "hotlink": null, "comision": null, "verificado": null}
+  "O93863801R": {
+    "producto": "Inteligencia Artificial para Todos",
+    "estado": "afiliacion activa (captura app Hotmart 06/12/2026)",
+    "hotlink": "https://go.hotmart.com/Y108656374M",
+    "comision": null,
+    "verificado": "2026-12-06: abre IA para Todos con ref=Y108656374M"
+  },
+  "N90262089Y": {
+    "producto": "IA y TICs para la Innovacion Educativa",
+    "estado": "pendiente de solicitar",
+    "hotlink": null,
+    "comision": null,
+    "verificado": null
+  },
+  "Q80598755T": {
+    "producto": "Dispara tus ventas con IA",
+    "estado": "pendiente de solicitar",
+    "hotlink": null,
+    "comision": null,
+    "verificado": null
+  },
+  "I38906638E": {
+    "producto": "ADSPRO Premium",
+    "estado": "pendiente de solicitar",
+    "hotlink": null,
+    "comision": null,
+    "verificado": null
+  },
+  "_otras_afiliaciones_activas": [
+    "MasterPhoto Academy (fuera de foco)",
+    "Curso Aiwhiz: IA para tu negocio (HotLink pendiente)",
+    "Automatiza Tu Negocio con Inteligencia Artificial (HotLink pendiente)"
+  ]
 }
