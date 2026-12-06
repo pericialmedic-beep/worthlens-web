@@ -72,10 +72,30 @@ def frame(s, t, T):
     d = ImageDraw.Draw(lay)
     content(d, s, t, T)
     bb = lay.getbbox()
+    words = T.get('_words')
+    zone_bot = BOT - 230 if words else BOT
     if bb:  # centra el bloque en la zona segura (el contenido de cada escena tiene altura estable)
-        dy = (TOP + 40 + BOT) // 2 - (bb[1] + bb[3]) // 2
+        dy = (TOP + 40 + zone_bot) // 2 - (bb[1] + bb[3]) // 2
         im.paste(lay, (0, dy), lay)
+    if words: captions(d0, words, t)
     return im
+
+def captions(d, words, t):
+    # subtítulos palabra a palabra: grupo de hasta 4 palabras, la que suena resaltada
+    idx = next((i for i, w in enumerate(words) if w[0] <= t < w[1] + 0.05), None)
+    if idx is None: return
+    g0 = idx - idx % 4; grp = words[g0:g0 + 4]
+    f = font('b', 66)
+    parts = [w[2] for w in grp]
+    total = sum(d.textlength(p, font=f) for p in parts) + 22 * (len(parts) - 1)
+    if total > R - L: f = font('b', 54); total = sum(d.textlength(p, font=f) for p in parts) + 22 * (len(parts) - 1)
+    x = (L + R) / 2 - total / 2; y = BOT - 120
+    for i, p in enumerate(parts):
+        on = g0 + i == idx
+        for ox, oy in ((-4, 0), (4, 0), (0, -4), (0, 4), (3, 3), (-3, -3), (3, -3), (-3, 3)):
+            d.text((x + ox, y + oy), p, font=f, fill=(0, 0, 0))
+        d.text((x, y), p, font=f, fill=(255, 214, 10) if on else WHITE)
+        x += d.textlength(p, font=f) + 22
 
 def content(d, s, t, T):
     if t < T['hook']:  # 1. GANCHO
@@ -139,8 +159,8 @@ def content(d, s, t, T):
         d.text((x0 + 40, y0 + 40), '15 prompts gratis', font=font('b', 52), fill=NAVY)
         d.text((x0 + 40, y0 + 112), 'Enlace en el perfil  →', font=font('s', 38), fill=NAVY)
 
-def clicks(path, T, s):
-    sr = 44100
+def clicks(path, T, s, sr=None):
+    sr = sr or int(os.environ.get('WL_SR', '22050'))
     a = np.zeros(int(sr * T['end']), dtype=np.float32)
     rng = np.random.default_rng(7)
     n = len(s['prompt'])
@@ -165,6 +185,35 @@ def clicks(path, T, s):
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
         w.writeframes((a * 32767).astype(np.int16).tobytes())
 
+VOICE = os.environ.get('WL_VOICE')  # ruta a un modelo Piper .onnx; si no hay, vídeo sin voz
+
+def tts(text, path):
+    subprocess.run(['piper', '--model', VOICE, '--output_file', path, '--length_scale', os.environ.get('WL_SPEED', '0.92'), '--sentence_silence', '0.15'],
+                   input=text.encode(), check=True, capture_output=True)
+    with wave.open(path) as w:
+        return w.getnframes() / w.getframerate(), w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32767
+
+def voice_track(s, tmp):
+    segs = []
+    for i, txt in enumerate(s['voz']):
+        d, sr, a = tts(txt, os.path.join(tmp, f'v{i}.wav'))
+        segs.append((txt, d, sr, a))
+    pad = [0.25, 0.9, 0.5, 0.35, 0.8]  # respiro tras cada escena (el prompt necesita tiempo de lectura)
+    T, t, keys = {}, 0.0, ['hook', 'prompt', 'result', 'tip', 'end']
+    starts = []
+    for k, (txt, d, sr, a), p in zip(keys, segs, pad):
+        starts.append(t); t += d + p; T[k] = t
+    sr = segs[0][2]
+    out = np.zeros(int(sr * (T['end'] + 0.2)), dtype=np.float32)
+    for st, (txt, d, _, a) in zip(starts, segs):
+        i0 = int(st * sr); out[i0:i0 + len(a)] += a
+    words = []  # (inicio, fin, palabra) aproximado por longitud de palabra dentro de cada frase
+    for st, (txt, d, _, a) in zip(starts, segs):
+        ws = txt.split(); tot = sum(len(w) + 2 for w in ws); c = 0
+        for w in ws:
+            w0 = st + d * c / tot; c += len(w) + 2; words.append((w0, st + d * c / tot, w))
+    return T, out, sr, words
+
 def timings(s):
     p = max(5.5, len(s['prompt']) / 22 + 1.6)  # lectura cómoda del prompt
     r = max(6.0, sum(len(x) for x in s['resultado']) / 26 + 1.5)
@@ -177,9 +226,20 @@ def timings(s):
     return T
 
 def render(s, out):
-    T = timings(s)
     with tempfile.TemporaryDirectory() as tmp:
-        wav = os.path.join(tmp, 'a.wav'); clicks(wav, T, s)
+        wav = os.path.join(tmp, 'a.wav')
+        if VOICE and s.get('voz'):
+            T, voice, sr, words = voice_track(s, tmp)
+            T['_words'] = words
+            clicks(wav, T, s)
+            with wave.open(wav) as w: fx = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32767
+            n = max(len(fx), len(voice)); mix = np.zeros(n, np.float32)
+            mix[:len(voice)] += voice * 0.95; mix[:len(fx)] += fx * 0.35
+            mix = np.clip(mix, -1, 1)
+            with wave.open(wav, 'wb') as w:
+                w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((mix * 32767).astype(np.int16).tobytes())
+        else:
+            T = timings(s); clicks(wav, T, s)
         cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                '-i', wav, '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k',
                '-shortest', '-movflags', '+faststart', os.path.join(out, s['id'] + '.mp4')]

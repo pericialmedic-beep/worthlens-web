@@ -1,65 +1,219 @@
 [
-{"id":"01-correos","n":1,
-"gancho":"Deja de escribir correos a mano","subgancho":"Este prompt lo hace en 10 segundos",
-"prompt":"Escribe un correo amable y profesional para [persona o empresa] sobre [tema]. Tono cercano, máximo 120 palabras, con un asunto claro.",
-"titulo_resultado":"Lo que te devuelve:",
-"resultado":["Asunto claro y directo, listo para enviar","Saludo cercano sin sonar a plantilla","El mensaje en 3 frases, sin rodeos","Despedida profesional con tu nombre"],
-"truco":"Añade al final: «dame 3 versiones, de más formal a más cercana» y elige la que más te guste.",
-"pregunta":"¿Qué correo te cuesta más escribir?",
-"texto_tiktok":"Prompt del día n.º 1: correos en 10 segundos. Cópialo, cambia lo de los corchetes y listo. ¿Qué correo te cuesta más escribir? Mañana hago el prompt para el más votado.",
-"hashtags":["#inteligenciaartificial","#chatgpt","#promptsia","#productividad","#trucosia"]},
-{"id":"02-resumir","n":2,
-"gancho":"Un PDF de 40 páginas en 5 puntos","subgancho":"Sin leerlo entero",
-"prompt":"Actúa como mi asistente. Resume este texto en 5 puntos claros para alguien sin conocimientos técnicos: [pega el texto]",
-"titulo_resultado":"Lo que te devuelve:",
-"resultado":["Las 5 ideas clave, una por línea","Explicadas con palabras sencillas","Sin tecnicismos ni relleno","Listo para leer en 30 segundos"],
-"truco":"Pídele después: «¿qué 3 preguntas debería hacer sobre este documento?» y descubre lo que se te escapaba.",
-"pregunta":"¿Qué documento te da más pereza leer?",
-"texto_tiktok":"Prompt del día n.º 2: resume cualquier texto largo en 5 puntos. Funciona en ChatGPT, Claude y Gemini. ¿Qué documento te da más pereza leer?",
-"hashtags":["#inteligenciaartificial","#chatgpt","#promptsia","#estudiar","#productividad"]},
-{"id":"03-semana","n":3,
-"gancho":"Organiza tu semana en 1 minuto","subgancho":"La IA te ordena lo urgente",
-"prompt":"Tengo estas tareas: [lista]. Organízalas en un plan de lunes a viernes, poniendo primero lo urgente e importante, con bloques de 90 minutos.",
-"titulo_resultado":"Lo que te devuelve:",
-"resultado":["Un plan de lunes a viernes","Lo urgente e importante, primero","Bloques de 90 minutos con descansos","Huecos libres para imprevistos"],
-"truco":"Dile tu horario real: «trabajo de 9 a 15 y los martes no puedo por la tarde». El plan se ajusta a tu vida.",
-"pregunta":"¿Cuántas tareas tienes pendientes ahora mismo?",
-"texto_tiktok":"Prompt del día n.º 3: tu semana organizada en un minuto. Pega tus tareas y deja que la IA las ordene. ¿Cuántas tienes pendientes ahora mismo?",
-"hashtags":["#inteligenciaartificial","#chatgpt","#productividad","#organizacion","#promptsia"]},
-{"id":"04-cliente","n":4,
-"gancho":"Un cliente enfadado. Cómo responder sin meter la pata","subgancho":"Prompt para negocios",
-"prompt":"Un cliente se queja de esto: [mensaje]. Escribe una respuesta empática que reconozca el problema, ofrezca una solución y no suene a plantilla.",
-"titulo_resultado":"Lo que te devuelve:",
-"resultado":["Reconoce el problema sin excusas","Pide disculpas una sola vez","Propone una solución concreta","Cierra con un gesto que fideliza"],
-"truco":"Antes de enviarla, pregúntale: «¿cómo se sentiría el cliente al leer esto?» y pule lo que suene frío.",
-"pregunta":"¿Cuál es la queja más rara que te han hecho?",
-"texto_tiktok":"Prompt del día n.º 4: responde a una queja sin perder al cliente. Para negocios, tiendas y autónomos. ¿Cuál es la queja más rara que te han hecho?",
-"hashtags":["#inteligenciaartificial","#chatgpt","#emprendedores","#atencionalcliente","#promptsia"]},
-{"id":"05-aprender","n":5,
-"gancho":"Aprende lo que quieras en 30 días","subgancho":"Con 20 minutos al día",
-"prompt":"Quiero aprender [tema] en 30 días dedicando 20 minutos al día. Diséñame un plan día a día con un ejercicio práctico cada semana.",
-"titulo_resultado":"Lo que te devuelve:",
-"resultado":["30 días con una tarea de 20 minutos","De lo básico a lo práctico","Un ejercicio real cada semana","Cómo comprobar que has avanzado"],
-"truco":"Cada día pega: «hoy toca el día [n], explícamelo y ponme 3 preguntas». Tienes profesor particular gratis.",
-"pregunta":"¿Qué te gustaría aprender este mes?",
-"texto_tiktok":"Prompt del día n.º 5: tu plan para aprender cualquier cosa en 30 días. ¿Qué te gustaría aprender este mes? Te leo.",
-"hashtags":["#inteligenciaartificial","#chatgpt","#aprender","#promptsia","#trucosia"]},
-{"id":"06-clase","n":6,
-"gancho":"Profes: una clase lista en 2 minutos","subgancho":"Prompt para docentes",
-"prompt":"Prepara una clase de 45 minutos sobre [tema] para alumnos de [curso o edad]: objetivo, actividad inicial, explicación, actividad práctica y evaluación rápida.",
-"titulo_resultado":"Lo que te devuelve:",
-"resultado":["Objetivo de la sesión en una frase","Actividad inicial de 5 minutos","Explicación con ejemplos de su edad","Práctica y evaluación de salida"],
-"truco":"Añade: «adapta la actividad para un alumno con dificultades de lectura». Atención a la diversidad, hecha.",
-"pregunta":"¿Qué asignatura das?",
-"texto_tiktok":"Prompt del día n.º 6, para docentes: una clase de 45 minutos preparada en 2. Revísala siempre antes de usarla. ¿Qué asignatura das?",
-"hashtags":["#docentes","#profesores","#inteligenciaartificial","#chatgpt","#educacion"]},
-{"id":"07-comparar","n":7,
-"gancho":"¿Dudas entre dos opciones? Que decida la IA","subgancho":"Con tabla y todo",
-"prompt":"Compara [opción A] y [opción B] para [mi objetivo]. Dame una tabla con ventajas, desventajas y precio aproximado, y termina con tu recomendación razonada.",
-"titulo_resultado":"Lo que te devuelve:",
-"resultado":["Tabla con ventajas y desventajas","Precio aproximado de cada opción","Para quién es mejor cada una","Su recomendación, razonada"],
-"truco":"Los precios cámbialos siempre por los reales: la IA puede tener datos antiguos. Úsala para pensar, no para pagar.",
-"pregunta":"¿Entre qué dos cosas dudas ahora mismo?",
-"texto_tiktok":"Prompt del día n.º 7: compara dos opciones con tabla y recomendación. Comprueba siempre los precios reales. ¿Entre qué dos cosas dudas ahora mismo?",
-"hashtags":["#inteligenciaartificial","#chatgpt","#promptsia","#decisiones","#trucosia"]}
+ {
+  "id": "01-correos",
+  "n": 1,
+  "gancho": "Deja de escribir correos a mano",
+  "subgancho": "Este prompt lo hace en 10 segundos",
+  "prompt": "Escribe un correo amable y profesional para [persona o empresa] sobre [tema]. Tono cercano, máximo 120 palabras, con un asunto claro.",
+  "titulo_resultado": "Lo que te devuelve:",
+  "resultado": [
+   "Asunto claro y directo, listo para enviar",
+   "Saludo cercano sin sonar a plantilla",
+   "El mensaje en 3 frases, sin rodeos",
+   "Despedida profesional con tu nombre"
+  ],
+  "truco": "Añade al final: «dame 3 versiones, de más formal a más cercana» y elige la que más te guste.",
+  "pregunta": "¿Qué correo te cuesta más escribir?",
+  "texto_tiktok": "Prompt del día n.º 1: correos en 10 segundos. Cópialo, cambia lo de los corchetes y listo. ¿Qué correo te cuesta más escribir? Mañana hago el prompt para el más votado.",
+  "hashtags": [
+   "#inteligenciaartificial",
+   "#chatgpt",
+   "#promptsia",
+   "#productividad",
+   "#trucosia"
+  ],
+  "voz": [
+   "¿Sigues escribiendo los correos a mano? Esto te lo hace en diez segundos.",
+   "Copia este prompt en ChatGPT. Cambia lo que va entre corchetes por tu caso: a quién escribes y de qué.",
+   "Y te devuelve el correo entero: asunto claro, saludo cercano, el mensaje en tres frases y una despedida profesional.",
+   "Truco: pídele tres versiones, de más formal a más cercana, y quédate con la que más te guste.",
+   "¿Qué correo te cuesta más escribir? Déjamelo en comentarios y mañana hago su prompt."
+  ]
+ },
+ {
+  "id": "02-resumir",
+  "n": 2,
+  "gancho": "Un PDF de 40 páginas en 5 puntos",
+  "subgancho": "Sin leerlo entero",
+  "prompt": "Actúa como mi asistente. Resume este texto en 5 puntos claros para alguien sin conocimientos técnicos: [pega el texto]",
+  "titulo_resultado": "Lo que te devuelve:",
+  "resultado": [
+   "Las 5 ideas clave, una por línea",
+   "Explicadas con palabras sencillas",
+   "Sin tecnicismos ni relleno",
+   "Listo para leer en 30 segundos"
+  ],
+  "truco": "Pídele después: «¿qué 3 preguntas debería hacer sobre este documento?» y descubre lo que se te escapaba.",
+  "pregunta": "¿Qué documento te da más pereza leer?",
+  "texto_tiktok": "Prompt del día n.º 2: resume cualquier texto largo en 5 puntos. Funciona en ChatGPT, Claude y Gemini. ¿Qué documento te da más pereza leer?",
+  "hashtags": [
+   "#inteligenciaartificial",
+   "#chatgpt",
+   "#promptsia",
+   "#estudiar",
+   "#productividad"
+  ],
+  "voz": [
+   "Un PDF de cuarenta páginas, resumido en cinco puntos. Sin leerlo entero.",
+   "Pega este prompt en ChatGPT, Claude o Gemini y, debajo, el texto que quieras resumir.",
+   "En segundos tienes las cinco ideas clave, explicadas con palabras sencillas y sin relleno.",
+   "Truco: pregúntale después qué tres preguntas deberías hacer sobre ese documento. Ahí está lo que se te escapaba.",
+   "¿Qué documento te da más pereza leer? Te leo en comentarios."
+  ]
+ },
+ {
+  "id": "03-semana",
+  "n": 3,
+  "gancho": "Organiza tu semana en 1 minuto",
+  "subgancho": "La IA te ordena lo urgente",
+  "prompt": "Tengo estas tareas: [lista]. Organízalas en un plan de lunes a viernes, poniendo primero lo urgente e importante, con bloques de 90 minutos.",
+  "titulo_resultado": "Lo que te devuelve:",
+  "resultado": [
+   "Un plan de lunes a viernes",
+   "Lo urgente e importante, primero",
+   "Bloques de 90 minutos con descansos",
+   "Huecos libres para imprevistos"
+  ],
+  "truco": "Dile tu horario real: «trabajo de 9 a 15 y los martes no puedo por la tarde». El plan se ajusta a tu vida.",
+  "pregunta": "¿Cuántas tareas tienes pendientes ahora mismo?",
+  "texto_tiktok": "Prompt del día n.º 3: tu semana organizada en un minuto. Pega tus tareas y deja que la IA las ordene. ¿Cuántas tienes pendientes ahora mismo?",
+  "hashtags": [
+   "#inteligenciaartificial",
+   "#chatgpt",
+   "#productividad",
+   "#organizacion",
+   "#promptsia"
+  ],
+  "voz": [
+   "Organiza toda tu semana en un minuto.",
+   "Escribe tus tareas en este prompt y la inteligencia artificial las ordena por ti.",
+   "Te devuelve un plan de lunes a viernes, con lo urgente primero, bloques de noventa minutos y huecos para imprevistos.",
+   "Truco: dile tu horario real. Por ejemplo, que trabajas de nueve a tres. El plan se adapta a tu vida.",
+   "¿Cuántas tareas tienes pendientes ahora mismo? Dímelo en comentarios."
+  ]
+ },
+ {
+  "id": "04-cliente",
+  "n": 4,
+  "gancho": "Un cliente enfadado. Cómo responder sin meter la pata",
+  "subgancho": "Prompt para negocios",
+  "prompt": "Un cliente se queja de esto: [mensaje]. Escribe una respuesta empática que reconozca el problema, ofrezca una solución y no suene a plantilla.",
+  "titulo_resultado": "Lo que te devuelve:",
+  "resultado": [
+   "Reconoce el problema sin excusas",
+   "Pide disculpas una sola vez",
+   "Propone una solución concreta",
+   "Cierra con un gesto que fideliza"
+  ],
+  "truco": "Antes de enviarla, pregúntale: «¿cómo se sentiría el cliente al leer esto?» y pule lo que suene frío.",
+  "pregunta": "¿Cuál es la queja más rara que te han hecho?",
+  "texto_tiktok": "Prompt del día n.º 4: responde a una queja sin perder al cliente. Para negocios, tiendas y autónomos. ¿Cuál es la queja más rara que te han hecho?",
+  "hashtags": [
+   "#inteligenciaartificial",
+   "#chatgpt",
+   "#emprendedores",
+   "#atencionalcliente",
+   "#promptsia"
+  ],
+  "voz": [
+   "Un cliente enfadado. Así respondes sin meter la pata.",
+   "Pega su queja en este prompt y pide una respuesta empática que no suene a plantilla.",
+   "La respuesta reconoce el problema, se disculpa una sola vez, propone una solución concreta y cierra con un detalle que fideliza.",
+   "Truco: antes de enviarla, pregúntale cómo se sentiría el cliente al leerla. Y pule lo que suene frío.",
+   "¿Cuál es la queja más rara que te han hecho? Cuéntamela."
+  ]
+ },
+ {
+  "id": "05-aprender",
+  "n": 5,
+  "gancho": "Aprende lo que quieras en 30 días",
+  "subgancho": "Con 20 minutos al día",
+  "prompt": "Quiero aprender [tema] en 30 días dedicando 20 minutos al día. Diséñame un plan día a día con un ejercicio práctico cada semana.",
+  "titulo_resultado": "Lo que te devuelve:",
+  "resultado": [
+   "30 días con una tarea de 20 minutos",
+   "De lo básico a lo práctico",
+   "Un ejercicio real cada semana",
+   "Cómo comprobar que has avanzado"
+  ],
+  "truco": "Cada día pega: «hoy toca el día [n], explícamelo y ponme 3 preguntas». Tienes profesor particular gratis.",
+  "pregunta": "¿Qué te gustaría aprender este mes?",
+  "texto_tiktok": "Prompt del día n.º 5: tu plan para aprender cualquier cosa en 30 días. ¿Qué te gustaría aprender este mes? Te leo.",
+  "hashtags": [
+   "#inteligenciaartificial",
+   "#chatgpt",
+   "#aprender",
+   "#promptsia",
+   "#trucosia"
+  ],
+  "voz": [
+   "Aprende lo que quieras en treinta días, con veinte minutos al día.",
+   "Pon el tema en este prompt y pídele un plan día a día.",
+   "Te da treinta días de tareas cortas, de lo básico a lo práctico, con un ejercicio real cada semana.",
+   "Truco: cada día pega «hoy toca el día tal, explícamelo y ponme tres preguntas». Tienes profesor particular gratis.",
+   "¿Qué te gustaría aprender este mes? Te leo."
+  ]
+ },
+ {
+  "id": "06-clase",
+  "n": 6,
+  "gancho": "Profes: una clase lista en 2 minutos",
+  "subgancho": "Prompt para docentes",
+  "prompt": "Prepara una clase de 45 minutos sobre [tema] para alumnos de [curso o edad]: objetivo, actividad inicial, explicación, actividad práctica y evaluación rápida.",
+  "titulo_resultado": "Lo que te devuelve:",
+  "resultado": [
+   "Objetivo de la sesión en una frase",
+   "Actividad inicial de 5 minutos",
+   "Explicación con ejemplos de su edad",
+   "Práctica y evaluación de salida"
+  ],
+  "truco": "Añade: «adapta la actividad para un alumno con dificultades de lectura». Atención a la diversidad, hecha.",
+  "pregunta": "¿Qué asignatura das?",
+  "texto_tiktok": "Prompt del día n.º 6, para docentes: una clase de 45 minutos preparada en 2. Revísala siempre antes de usarla. ¿Qué asignatura das?",
+  "hashtags": [
+   "#docentes",
+   "#profesores",
+   "#inteligenciaartificial",
+   "#chatgpt",
+   "#educacion"
+  ],
+  "voz": [
+   "Profes: una clase lista en dos minutos.",
+   "Pon el tema y la edad de tus alumnos en este prompt.",
+   "Te devuelve el objetivo, una actividad inicial, la explicación con ejemplos de su edad, la práctica y una evaluación rápida.",
+   "Truco: pídele que adapte la actividad para un alumno con dificultades de lectura. Atención a la diversidad, hecha.",
+   "¿Qué asignatura das? Dímelo en comentarios."
+  ]
+ },
+ {
+  "id": "07-comparar",
+  "n": 7,
+  "gancho": "¿Dudas entre dos opciones? Que decida la IA",
+  "subgancho": "Con tabla y todo",
+  "prompt": "Compara [opción A] y [opción B] para [mi objetivo]. Dame una tabla con ventajas, desventajas y precio aproximado, y termina con tu recomendación razonada.",
+  "titulo_resultado": "Lo que te devuelve:",
+  "resultado": [
+   "Tabla con ventajas y desventajas",
+   "Precio aproximado de cada opción",
+   "Para quién es mejor cada una",
+   "Su recomendación, razonada"
+  ],
+  "truco": "Los precios cámbialos siempre por los reales: la IA puede tener datos antiguos. Úsala para pensar, no para pagar.",
+  "pregunta": "¿Entre qué dos cosas dudas ahora mismo?",
+  "texto_tiktok": "Prompt del día n.º 7: compara dos opciones con tabla y recomendación. Comprueba siempre los precios reales. ¿Entre qué dos cosas dudas ahora mismo?",
+  "hashtags": [
+   "#inteligenciaartificial",
+   "#chatgpt",
+   "#promptsia",
+   "#decisiones",
+   "#trucosia"
+  ],
+  "voz": [
+   "¿Dudas entre dos opciones? Deja que la inteligencia artificial te ayude a decidir.",
+   "Pon las dos opciones y tu objetivo en este prompt.",
+   "Te hace una tabla con ventajas, desventajas y precio aproximado, y termina con su recomendación razonada.",
+   "Ojo: comprueba siempre los precios reales, porque la IA puede tener datos antiguos. Úsala para pensar, no para pagar.",
+   "¿Entre qué dos cosas dudas ahora mismo? Te leo."
+  ]
+ }
 ]
