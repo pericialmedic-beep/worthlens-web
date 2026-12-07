@@ -1,0 +1,7 @@
+{"id":"01-correos","frases":[
+ {"escena":"gancho","texto":"¿Sabes cuánto tardé en escribir este correo de reclamación? Diez segundos.","sub":"¿Cuánto tardé en escribir este correo?"},
+ {"escena":"prompt","texto":"Le pedí a ChatGPT esto: escribe un correo amable y profesional para mi compañía de luz, reclamando una factura duplicada. Máximo ciento veinte palabras, y con asunto claro."},
+ {"escena":"resultado","texto":"Y me lo devolvió listo para enviar: asunto, explicación, y una petición concreta."},
+ {"escena":"truco","texto":"El truco es darle tres cosas: a quién escribes, qué quieres, y en qué tono."},
+ {"escena":"cierre","texto":"Tengo quince prompts como este, gratis. Comenta PROMPTS, y te los mando."}
+]}

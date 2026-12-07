@@ -1,0 +1,12 @@
+{"id":"pymes-01","producto":"Automatiza Tu Negocio con IA (N108729343C)","frases":[
+ {"escena":"gancho","texto":"Si eres autónomo o tienes una pyme, deja de hacerlo todo tú. La IA ya puede ser tu primer empleado.",
+  "visual":{"tipo":"caos","items":["Presupuestos","Facturas","Correos","Clientes","Redes"],"ayudante_en":"IA","etiqueta":"Empleado n.º 1"}},
+ {"escena":"presupuesto","texto":"Mira: le pasas los datos de un cliente y, en segundos, te escribe el presupuesto, el correo para enviarlo, y el recordatorio de pago.",
+  "visual":{"tipo":"checks","titulo":"Cliente: Reformas López","items":[["presupuesto","Presupuesto"],["correo","Correo para enviarlo"],["recordatorio","Recordatorio de pago"]]}},
+ {"escena":"tareas","texto":"Contesta las preguntas de siempre, te prepara los posts de la semana, y te resume el mes.",
+  "visual":{"tipo":"tarjetas","items":[["Contesta","chat","Responde a clientes"],["prepara","calendario","Posts de la semana"],["resume","grafico","Resumen del mes"]]}},
+ {"escena":"facil","texto":"Y no necesitas saber nada técnico. Solo decirle lo que necesitas.",
+  "visual":{"tipo":"dialogo","burbuja":"«Prepárame el presupuesto de López»","sello":"Sin saber nada técnico","sello_en":"técnico","burbuja_en":"Solo"}},
+ {"escena":"cierre","texto":"Tengo quince prompts gratis para empezar. Comenta PROMPTS, y te los mando.",
+  "visual":{"tipo":"cta","palabra":"PROMPTS","regalo":"15 prompts gratis","palabra_en":"Comenta"}}
+]}

@@ -1,0 +1,261 @@
+import React from 'react';
+import {AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig, Easing, staticFile, Img} from 'remotion';
+import {Lumi, Bit} from './Personajes';
+import {Frase, boca, C} from './Video';
+
+type EP = {frase: Frase; frases: Frase[]; desde: number; ultimo: boolean};
+
+// instante (s) en que se dice la primera palabra que empieza por `clave`
+export const momento = (f: Frase, clave?: string) => {
+  if (!clave) return f.inicio;
+  const k = clave.toLowerCase();
+  const w = f.palabras.find((p) => p.w.toLowerCase().replace(/[^a-záéíóúñü0-9.º]/g, '').startsWith(k));
+  return w ? w.s : f.inicio;
+};
+
+const useT = (desde: number) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  return {t: desde + frame / fps, fps, local: frame};
+};
+
+const pop = (t: number, en: number, fps: number, damping = 11) =>
+  t < en ? 0 : spring({frame: Math.round((t - en) * fps), fps, config: {damping, stiffness: 170}});
+
+const Pos: React.FC<{x: number; y: number; s?: number; r?: number; o?: number; children: React.ReactNode}> = ({x, y, s = 1, r = 0, o = 1, children}) => (
+  <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) scale(${s}) rotate(${r}deg)`, opacity: o}}>{children}</div>
+);
+
+const Entrada: React.FC<{desde: number; children: React.ReactNode}> = ({desde, children}) => {
+  const {t, fps} = useT(desde);
+  const e = pop(t, desde, fps, 14);
+  return <AbsoluteFill style={{opacity: Math.min(1, e * 1.5), transform: `translateY(${(1 - e) * 60}px)`}}>{children}</AbsoluteFill>;
+};
+
+const Tarjeta: React.FC<{w: number; children: React.ReactNode; style?: React.CSSProperties}> = ({w, children, style}) => (
+  <div style={{width: w, background: C.cream, borderRadius: 40, border: `7px solid ${C.navy}`, boxShadow: `0 16px 0 ${C.navy}, 0 30px 60px rgba(0,0,0,.35)`, padding: '34px 40px', boxSizing: 'border-box', color: C.navy, ...style}}>
+    {children}
+  </div>
+);
+
+const Check: React.FC<{v: number}> = ({v}) => (
+  <svg width={70} height={70} viewBox="0 0 70 70">
+    <circle cx={35} cy={35} r={31} fill={v > 0 ? C.mint : '#e9e2d2'} stroke={C.navy} strokeWidth={5} />
+    <path d="M 20 36 l 10 10 l 20 -22" stroke={C.navy} strokeWidth={7} fill="none" strokeLinecap="round" strokeLinejoin="round" strokeDasharray={60} strokeDashoffset={60 * (1 - Math.min(1, v))} />
+  </svg>
+);
+
+const Icono: React.FC<{tipo: string}> = ({tipo}) => {
+  const s = {stroke: C.navy, strokeWidth: 6, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
+  return (
+    <svg width={120} height={120} viewBox="0 0 120 120">
+      <circle cx={60} cy={60} r={56} fill={tipo === 'chat' ? C.mint : tipo === 'calendario' ? C.sun : C.lila} {...s} />
+      {tipo === 'chat' && (
+        <>
+          <path d="M 30 38 h 60 a 8 8 0 0 1 8 8 v 26 a 8 8 0 0 1 -8 8 h -34 l -14 12 v -12 h -12 a 8 8 0 0 1 -8 -8 v -26 a 8 8 0 0 1 8 -8 z" fill={C.cream} {...s} />
+          <circle cx={45} cy={59} r={5} fill={C.navy} /><circle cx={60} cy={59} r={5} fill={C.navy} /><circle cx={75} cy={59} r={5} fill={C.navy} />
+        </>
+      )}
+      {tipo === 'calendario' && (
+        <>
+          <rect x={28} y={34} width={64} height={56} rx={8} fill={C.cream} {...s} />
+          <line x1={28} y1={50} x2={92} y2={50} {...s} />
+          <line x1={44} y1={28} x2={44} y2={40} {...s} /><line x1={76} y1={28} x2={76} y2={40} {...s} />
+          <rect x={40} y={60} width={12} height={10} fill={C.coral} /><rect x={58} y={60} width={12} height={10} fill={C.navy} /><rect x={40} y={74} width={12} height={10} fill={C.navy} />
+        </>
+      )}
+      {tipo === 'grafico' && (
+        <>
+          <rect x={30} y={70} width={14} height={20} fill={C.cream} {...s} />
+          <rect x={53} y={54} width={14} height={36} fill={C.cream} {...s} />
+          <rect x={76} y={36} width={14} height={54} fill={C.mint} {...s} />
+        </>
+      )}
+    </svg>
+  );
+};
+
+// ---------- ESCENAS ----------
+
+const Caos: React.FC<EP> = ({frase, frases, desde}) => {
+  const {t, fps} = useT(desde);
+  const v = frase.visual;
+  const tIA = momento(frase, v.ayudante_en || 'IA');
+  const llega = pop(t, tIA - 0.1, fps, 10);
+  const tEmp = momento(frase, 'empleado');
+  const items: string[] = v.items;
+  const colores = [C.coral, C.sun, C.lila, C.mint, '#7fd0ff'];
+  return (
+    <AbsoluteFill>
+      {items.map((it, i) => {
+        const ang = (i / items.length) * Math.PI * 2 + t * 1.3;
+        const ent = pop(t, frase.inicio + 0.25 + i * 0.28, fps, 9);
+        // antes de la IA giran alrededor de Lumi; después vuelan ordenados hacia Bit
+        const ox = 470 + Math.cos(ang) * 250, oy = 880 + Math.sin(ang) * 200;
+        const dx = 770, dy = 1260;
+        const x = interpolate(llega, [0, 1], [ox, dx]);
+        const y = interpolate(llega, [0, 1], [oy, dy]);
+        return (
+          <Pos key={i} x={x} y={y} s={ent * interpolate(llega, [0, 0.8, 1], [1, 0.6, 0], {extrapolateRight: 'clamp'})} r={interpolate(llega, [0, 1], [Math.sin(t * 4 + i) * 14, -3 + i * 1.5])}>
+            <div style={{background: C.cream, border: `6px solid ${C.navy}`, borderRadius: 18, padding: '14px 24px', fontWeight: 700, fontSize: 40, color: C.navy, boxShadow: `0 8px 0 ${C.navy}`, borderLeft: `20px solid ${colores[i % 5]}`, whiteSpace: 'nowrap'}}>
+              {it}
+            </div>
+          </Pos>
+        );
+      })}
+      <Pos x={330 + interpolate(llega, [0, 1], [0, -60])} y={1360} s={1.05}>
+        <Lumi t={t} boca={boca(t, frases)} humor={llega > 0.5 ? 'feliz' : 'agobio'} brazoI={llega > 0.5 ? 20 : -150 + Math.sin(t * 9) * 20} brazoD={llega > 0.5 ? -110 : -150 + Math.cos(t * 9) * 20} />
+      </Pos>
+      <Pos x={770} y={interpolate(llega, [0, 1], [-300, 1330])} s={1}>
+        <Bit t={t} etiqueta="IA" brazoI={-120 + Math.sin(t * 7) * 25} />
+      </Pos>
+      {t > tEmp - 0.1 && (
+        <Pos x={770} y={980} s={pop(t, tEmp - 0.1, fps, 8)} r={-6}>
+          <div style={{background: C.sun, border: `6px solid ${C.navy}`, borderRadius: 999, padding: '14px 34px', fontWeight: 700, fontSize: 46, color: C.navy, boxShadow: `0 8px 0 ${C.navy}`, whiteSpace: 'nowrap'}}>
+            ★ {v.etiqueta}
+          </div>
+        </Pos>
+      )}
+    </AbsoluteFill>
+  );
+};
+
+const Checks: React.FC<EP> = ({frase, frases, desde}) => {
+  const {t, fps} = useT(desde);
+  const v = frase.visual;
+  const tSeg = momento(frase, 'segundos');
+  return (
+    <Entrada desde={desde}>
+      <Pos x={540} y={800}>
+        <Tarjeta w={860}>
+          <div style={{fontSize: 34, fontWeight: 600, opacity: 0.6}}>Datos del cliente</div>
+          <div style={{fontSize: 52, fontWeight: 700, marginBottom: 22}}>{v.titulo}</div>
+          {v.items.map(([clave, txt]: [string, string], i: number) => {
+            const en = momento(frase, clave);
+            const p = pop(t, en - 0.05, fps, 12);
+            return (
+              <div key={i} style={{display: 'flex', alignItems: 'center', gap: 24, padding: '18px 0', borderTop: '4px dashed #e2d8c4', opacity: 0.35 + 0.65 * Math.min(1, p), transform: `translateX(${(1 - Math.min(1, p)) * 40}px)`}}>
+                <Check v={p} />
+                <div style={{fontSize: 50, fontWeight: 700}}>{txt}</div>
+              </div>
+            );
+          })}
+        </Tarjeta>
+      </Pos>
+      {t > tSeg - 0.1 && (
+        <Pos x={830} y={500} s={pop(t, tSeg - 0.1, fps, 8)} r={8}>
+          <div style={{background: C.coral, color: C.cream, border: `6px solid ${C.navy}`, borderRadius: 999, padding: '12px 30px', fontWeight: 700, fontSize: 44, boxShadow: `0 8px 0 ${C.navy}`, whiteSpace: 'nowrap'}}>⏱ en segundos</div>
+        </Pos>
+      )}
+      <Pos x={250} y={1370} s={0.85}>
+        <Lumi t={t} boca={boca(t, frases)} brazoD={-60 + Math.sin(t * 5) * 15} />
+      </Pos>
+      <Pos x={820} y={1380} s={0.8}>
+        <Bit t={t} etiqueta="IA" brazoI={-40 + Math.sin(t * 16) * 18} brazoD={-40 + Math.cos(t * 16) * 18} />
+      </Pos>
+    </Entrada>
+  );
+};
+
+const Tarjetas: React.FC<EP> = ({frase, frases, desde}) => {
+  const {t, fps} = useT(desde);
+  const v = frase.visual;
+  return (
+    <Entrada desde={desde}>
+      {v.items.map(([clave, icono, txt]: [string, string, string], i: number) => {
+        const p = pop(t, momento(frase, clave) - 0.1, fps, 12);
+        return (
+          <Pos key={i} x={540 + (1 - Math.min(p, 1)) * 700} y={560 + i * 225} r={(i - 1) * 1.5}>
+            <Tarjeta w={840} style={{display: 'flex', alignItems: 'center', gap: 30, padding: '22px 34px'}}>
+              <Icono tipo={icono} />
+              <div style={{fontSize: 54, fontWeight: 700}}>{txt}</div>
+            </Tarjeta>
+          </Pos>
+        );
+      })}
+      <Pos x={240} y={1400} s={0.8}>
+        <Lumi t={t} boca={boca(t, frases)} brazoD={-100} />
+      </Pos>
+      <Pos x={840} y={1410} s={0.75}>
+        <Bit t={t} etiqueta="IA" brazoI={-130 + Math.sin(t * 6) * 20} />
+      </Pos>
+    </Entrada>
+  );
+};
+
+const Dialogo: React.FC<EP> = ({frase, frases, desde}) => {
+  const {t, fps} = useT(desde);
+  const v = frase.visual;
+  const tSello = momento(frase, v.sello_en);
+  const tBur = momento(frase, v.burbuja_en);
+  const ok = tBur + 1.1;
+  return (
+    <Entrada desde={desde}>
+      {t > tSello - 0.1 && (
+        <Pos x={540} y={600} s={interpolate(pop(t, tSello - 0.1, fps, 7), [0, 1], [2.2, 1])} r={-7} o={Math.min(1, pop(t, tSello - 0.1, fps, 7))}>
+          <div style={{border: `9px solid ${C.coral}`, color: C.coral, borderRadius: 26, padding: '18px 40px', fontWeight: 700, fontSize: 64, background: 'rgba(11,10,58,.6)', whiteSpace: 'nowrap'}}>{v.sello}</div>
+        </Pos>
+      )}
+      {t > tBur - 0.1 && (
+        <Pos x={460} y={900} s={pop(t, tBur - 0.1, fps, 10)}>
+          <div style={{position: 'relative', background: C.cream, border: `7px solid ${C.navy}`, borderRadius: 40, padding: '30px 40px', fontSize: 52, fontWeight: 700, color: C.navy, boxShadow: `0 12px 0 ${C.navy}`, width: 700, textAlign: 'center'}}>
+            {v.burbuja}
+            <div style={{position: 'absolute', left: 80, bottom: -46, width: 0, height: 0, borderLeft: '30px solid transparent', borderRight: '30px solid transparent', borderTop: `46px solid ${C.navy}`}} />
+          </div>
+        </Pos>
+      )}
+      {t > ok && (
+        <Pos x={810} y={1080} s={pop(t, ok, fps, 8)} r={6}>
+          <div style={{background: C.mint, border: `6px solid ${C.navy}`, borderRadius: 999, padding: '12px 34px', fontWeight: 700, fontSize: 48, color: C.navy, boxShadow: `0 8px 0 ${C.navy}`}}>✓ ¡Hecho!</div>
+        </Pos>
+      )}
+      <Pos x={260} y={1380} s={0.9}>
+        <Lumi t={t} boca={boca(t, frases)} brazoD={-90 + Math.sin(t * 4) * 20} />
+      </Pos>
+      <Pos x={820} y={1390} s={0.8}>
+        <Bit t={t} etiqueta="IA" brazoI={t > ok ? -150 : 20} brazoD={t > ok ? -150 : 20} />
+      </Pos>
+    </Entrada>
+  );
+};
+
+const Cta: React.FC<EP> = ({frase, frases, desde}) => {
+  const {t, fps} = useT(desde);
+  const v = frase.visual;
+  const tCom = momento(frase, v.palabra_en);
+  const late = 1 + 0.05 * Math.sin(t * 7);
+  const pc = pop(t, tCom - 0.1, fps, 8);
+  return (
+    <Entrada desde={desde}>
+      <Pos x={540} y={600} s={pop(t, frase.inicio + 0.2, fps, 9)} r={-4}>
+        <div style={{display: 'flex', alignItems: 'center', gap: 20, background: C.sun, border: `7px solid ${C.navy}`, borderRadius: 30, padding: '20px 40px', fontWeight: 700, fontSize: 58, color: C.navy, boxShadow: `0 10px 0 ${C.navy}`, whiteSpace: 'nowrap'}}>
+          🎁 {v.regalo}
+        </div>
+      </Pos>
+      {t > tCom - 0.1 && (
+        <Pos x={540} y={880} s={pc * late}>
+          <div style={{background: C.mint, border: `8px solid ${C.navy}`, borderRadius: 50, padding: '28px 56px', boxShadow: `0 14px 0 ${C.navy}`, textAlign: 'center', color: C.navy}}>
+            <div style={{fontSize: 48, fontWeight: 600}}>💬 Comenta</div>
+            <div style={{fontSize: 120, fontWeight: 700, letterSpacing: 4, lineHeight: 1}}>{v.palabra}</div>
+          </div>
+        </Pos>
+      )}
+      <Pos x={260} y={1380} s={0.9}>
+        <Lumi t={t} boca={boca(t, frases)} brazoD={-140 + Math.sin(t * 10) * 25} />
+      </Pos>
+      <Pos x={820} y={1390} s={0.8}>
+        <Bit t={t} etiqueta="IA" brazoI={-140 + Math.sin(t * 10 + 1) * 25} />
+      </Pos>
+      <Pos x={540} y={1150} s={pop(t, tCom + 0.8, fps, 12)}>
+        <Img src={staticFile('logo-worthlens.png')} style={{width: 150, height: 150, borderRadius: '50%'}} />
+      </Pos>
+    </Entrada>
+  );
+};
+
+const MAPA: Record<string, React.FC<EP>> = {caos: Caos, checks: Checks, tarjetas: Tarjetas, dialogo: Dialogo, cta: Cta};
+
+export const Escena: React.FC<EP> = (p) => {
+  const E = MAPA[p.frase.visual?.tipo] ?? Tarjetas;
+  return <E {...p} />;
+};
