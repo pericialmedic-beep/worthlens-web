@@ -45,7 +45,7 @@ open(os.path.join(R, 'negocio/index.html'), 'w').write(head(
 <p class="muted" style="max-width:40em">Los prompts te ahorran minutos. Un curso te enseña a montar el sistema completo. Estos son los dos que recomendamos para negocio:</p>
 <div class="disc">{DISC}<span><b>Aviso de afiliación:</b> si compras a través de estos enlaces, WorthLens recibe una comisión y tú pagas lo mismo. Revisa en Hotmart el temario, el precio y la garantía antes de comprar.</span></div>
 <div class="grid2">{picks}</div>
-<p class="note">¿Prefieres comparar más opciones? <a href="/#vender">Ver todos los cursos de IA para negocio</a>.</p>
+<p class="note">¿Te han puesto una reseña negativa? <a href="/resenas/">Cómo responderla, con 5 ejemplos</a>. ¿Prefieres comparar más opciones? <a href="/#vender">Ver todos los cursos de IA para negocio</a>.</p>
 </div></section>
 <script>{{for(const b of document.querySelectorAll('.copy')){{b.addEventListener('click',async()=>{{try{{await navigator.clipboard.writeText(document.getElementById(b.dataset.t).textContent);b.textContent='¡Copiado!';setTimeout(()=>b.textContent='Copiar prompt',1500)}}catch(err){{b.textContent='Selecciona y copia el texto'}}}})}}}}</script>
 ''' + FOOT)
