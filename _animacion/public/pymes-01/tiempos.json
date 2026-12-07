@@ -1,0 +1,445 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 33.936,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme, deja de hacerlo todo tú. La IA ya puede ser tu primer empleado.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Presupuestos",
+     "Facturas",
+     "Correos",
+     "Clientes",
+     "Redes"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Empleado n.º 1"
+   },
+   "inicio": 0.4,
+   "dur": 6.816,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.5
+    },
+    {
+     "w": "eres",
+     "s": 0.761
+    },
+    {
+     "w": "autónomo",
+     "s": 0.977
+    },
+    {
+     "w": "o",
+     "s": 1.455
+    },
+    {
+     "w": "tienes",
+     "s": 1.523
+    },
+    {
+     "w": "una",
+     "s": 1.83
+    },
+    {
+     "w": "pyme",
+     "s": 2.0
+    },
+    {
+     "w": "deja",
+     "s": 2.443
+    },
+    {
+     "w": "de",
+     "s": 2.705
+    },
+    {
+     "w": "hacerlo",
+     "s": 2.784
+    },
+    {
+     "w": "todo",
+     "s": 3.148
+    },
+    {
+     "w": "tú",
+     "s": 3.398
+    },
+    {
+     "w": "La",
+     "s": 4.427
+    },
+    {
+     "w": "IA",
+     "s": 4.711
+    },
+    {
+     "w": "ya",
+     "s": 4.893
+    },
+    {
+     "w": "puede",
+     "s": 5.03
+    },
+    {
+     "w": "ser",
+     "s": 5.257
+    },
+    {
+     "w": "tu",
+     "s": 5.461
+    },
+    {
+     "w": "primer",
+     "s": 5.564
+    },
+    {
+     "w": "empleado",
+     "s": 5.848
+    }
+   ]
+  },
+  {
+   "escena": "presupuesto",
+   "texto": "Mira: le pasas los datos de un cliente y, en segundos, te escribe el presupuesto, el correo para enviarlo, y el recordatorio de pago.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Cliente: Reformas López",
+    "items": [
+     [
+      "presupuesto",
+      "Presupuesto"
+     ],
+     [
+      "correo",
+      "Correo para enviarlo"
+     ],
+     [
+      "recordatorio",
+      "Recordatorio de pago"
+     ]
+    ]
+   },
+   "inicio": 7.496,
+   "dur": 8.4,
+   "palabras": [
+    {
+     "w": "Mira",
+     "s": 7.596
+    },
+    {
+     "w": "le",
+     "s": 8.21
+    },
+    {
+     "w": "pasas",
+     "s": 8.312
+    },
+    {
+     "w": "los",
+     "s": 8.607
+    },
+    {
+     "w": "datos",
+     "s": 8.755
+    },
+    {
+     "w": "de",
+     "s": 9.051
+    },
+    {
+     "w": "un",
+     "s": 9.153
+    },
+    {
+     "w": "cliente",
+     "s": 9.278
+    },
+    {
+     "w": "y",
+     "s": 9.71
+    },
+    {
+     "w": "en",
+     "s": 9.914
+    },
+    {
+     "w": "segundos",
+     "s": 10.051
+    },
+    {
+     "w": "te",
+     "s": 10.789
+    },
+    {
+     "w": "escribe",
+     "s": 10.903
+    },
+    {
+     "w": "el",
+     "s": 11.312
+    },
+    {
+     "w": "presupuesto",
+     "s": 11.414
+    },
+    {
+     "w": "el",
+     "s": 12.187
+    },
+    {
+     "w": "correo",
+     "s": 12.335
+    },
+    {
+     "w": "para",
+     "s": 12.698
+    },
+    {
+     "w": "enviarlo",
+     "s": 12.891
+    },
+    {
+     "w": "y",
+     "s": 13.66
+    },
+    {
+     "w": "el",
+     "s": 13.841
+    },
+    {
+     "w": "recordatorio",
+     "s": 13.955
+    },
+    {
+     "w": "de",
+     "s": 14.614
+    },
+    {
+     "w": "pago",
+     "s": 14.716
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Contesta las preguntas de siempre, te prepara los posts de la semana, y te resume el mes.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "Contesta",
+      "chat",
+      "Responde a clientes"
+     ],
+     [
+      "prepara",
+      "calendario",
+      "Posts de la semana"
+     ],
+     [
+      "resume",
+      "grafico",
+      "Resumen del mes"
+     ]
+    ]
+   },
+   "inicio": 16.176,
+   "dur": 5.424,
+   "palabras": [
+    {
+     "w": "Contesta",
+     "s": 16.276
+    },
+    {
+     "w": "las",
+     "s": 16.799
+    },
+    {
+     "w": "preguntas",
+     "s": 16.946
+    },
+    {
+     "w": "de",
+     "s": 17.401
+    },
+    {
+     "w": "siempre",
+     "s": 17.503
+    },
+    {
+     "w": "te",
+     "s": 18.06
+    },
+    {
+     "w": "prepara",
+     "s": 18.174
+    },
+    {
+     "w": "los",
+     "s": 18.492
+    },
+    {
+     "w": "posts",
+     "s": 18.651
+    },
+    {
+     "w": "de",
+     "s": 18.992
+    },
+    {
+     "w": "la",
+     "s": 19.071
+    },
+    {
+     "w": "semana",
+     "s": 19.174
+    },
+    {
+     "w": "y",
+     "s": 19.765
+    },
+    {
+     "w": "te",
+     "s": 19.81
+    },
+    {
+     "w": "resume",
+     "s": 19.924
+    },
+    {
+     "w": "el",
+     "s": 20.356
+    },
+    {
+     "w": "mes",
+     "s": 20.458
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Y no necesitas saber nada técnico. Solo decirle lo que necesitas.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Prepárame el presupuesto de López»",
+    "sello": "Sin saber nada técnico",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 21.88,
+   "dur": 5.352,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 21.98
+    },
+    {
+     "w": "no",
+     "s": 22.15
+    },
+    {
+     "w": "necesitas",
+     "s": 22.287
+    },
+    {
+     "w": "saber",
+     "s": 22.844
+    },
+    {
+     "w": "nada",
+     "s": 23.139
+    },
+    {
+     "w": "técnico",
+     "s": 23.378
+    },
+    {
+     "w": "Solo",
+     "s": 24.725
+    },
+    {
+     "w": "decirle",
+     "s": 25.089
+    },
+    {
+     "w": "lo",
+     "s": 25.475
+    },
+    {
+     "w": "que",
+     "s": 25.578
+    },
+    {
+     "w": "necesitas",
+     "s": 25.68
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo quince prompts gratis para empezar. Comenta PROMPTS, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "PROMPTS",
+    "regalo": "15 prompts gratis",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 27.512,
+   "dur": 5.544,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 27.612
+    },
+    {
+     "w": "quince",
+     "s": 27.964
+    },
+    {
+     "w": "prompts",
+     "s": 28.294
+    },
+    {
+     "w": "gratis",
+     "s": 28.669
+    },
+    {
+     "w": "para",
+     "s": 29.032
+    },
+    {
+     "w": "empezar",
+     "s": 29.226
+    },
+    {
+     "w": "Comenta",
+     "s": 30.517
+    },
+    {
+     "w": "PROMPTS",
+     "s": 30.96
+    },
+    {
+     "w": "y",
+     "s": 31.528
+    },
+    {
+     "w": "te",
+     "s": 31.585
+    },
+    {
+     "w": "los",
+     "s": 31.698
+    },
+    {
+     "w": "mando",
+     "s": 31.857
+    }
+   ]
+  }
+ ]
+}
