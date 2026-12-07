@@ -1,0 +1,12 @@
+{"id":"pymes-02","producto":"Automatiza Tu Negocio con IA (N108729343C) vía /negocio/","frases":[
+ {"escena":"gancho","texto":"¿Te ponen una reseña de una estrella y no sabes qué contestar? Deja que la IA te lo escriba en diez segundos.",
+  "visual":{"tipo":"caos","items":["Reseña 1★","Cliente enfadado","Sin tiempo","¿Qué digo?","Google"],"ayudante_en":"IA","etiqueta":"Respuesta en 10 s"}},
+ {"escena":"resena","texto":"Le pegas la reseña y te devuelve una respuesta amable, una disculpa concreta, y una solución para el cliente.",
+  "visual":{"tipo":"checks","titulo":"Reseña: «Tardaron muchísimo»","items":[["amable","Respuesta amable"],["disculpa","Disculpa concreta"],["solución","Solución para el cliente"]]}},
+ {"escena":"tareas","texto":"Y con el mismo truco: contesta a clientes, prepara la oferta de temporada, y te resume las ventas.",
+  "visual":{"tipo":"tarjetas","items":[["contesta","chat","Responde a clientes"],["prepara","calendario","Oferta de temporada"],["resume","grafico","Resumen de ventas"]]}},
+ {"escena":"facil","texto":"No necesitas saber nada técnico. Solo copiar el prompt y pegarlo.",
+  "visual":{"tipo":"dialogo","burbuja":"«Responde a esta reseña con amabilidad»","sello":"Copiar y pegar","sello_en":"técnico","burbuja_en":"Solo"}},
+ {"escena":"cierre","texto":"Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+  "visual":{"tipo":"cta","palabra":"NEGOCIO","regalo":"10 prompts para negocios","palabra_en":"Comenta"}}
+]}
