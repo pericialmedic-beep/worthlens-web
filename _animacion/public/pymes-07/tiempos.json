@@ -1,0 +1,433 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 33.432,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Autónomo novato: tarda una hora en cada presupuesto. Autónomo pro: se lo pide a la IA y lo tiene en un minuto.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "1 hora",
+     "Excel",
+     "Word",
+     "¿Qué precio?",
+     "Cliente esperando"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Novato vs pro"
+   },
+   "inicio": 0.4,
+   "dur": 7.728,
+   "palabras": [
+    {
+     "w": "Autónomo",
+     "s": 0.5
+    },
+    {
+     "w": "novato",
+     "s": 1.102
+    },
+    {
+     "w": "tarda",
+     "s": 1.659
+    },
+    {
+     "w": "una",
+     "s": 1.966
+    },
+    {
+     "w": "hora",
+     "s": 2.227
+    },
+    {
+     "w": "en",
+     "s": 2.489
+    },
+    {
+     "w": "cada",
+     "s": 2.602
+    },
+    {
+     "w": "presupuesto",
+     "s": 2.818
+    },
+    {
+     "w": "Autónomo",
+     "s": 4.302
+    },
+    {
+     "w": "pro",
+     "s": 4.882
+    },
+    {
+     "w": "se",
+     "s": 5.257
+    },
+    {
+     "w": "lo",
+     "s": 5.37
+    },
+    {
+     "w": "pide",
+     "s": 5.484
+    },
+    {
+     "w": "a",
+     "s": 5.723
+    },
+    {
+     "w": "la",
+     "s": 5.768
+    },
+    {
+     "w": "IA",
+     "s": 5.916
+    },
+    {
+     "w": "y",
+     "s": 6.189
+    },
+    {
+     "w": "lo",
+     "s": 6.257
+    },
+    {
+     "w": "tiene",
+     "s": 6.393
+    },
+    {
+     "w": "en",
+     "s": 6.655
+    },
+    {
+     "w": "un",
+     "s": 6.768
+    },
+    {
+     "w": "minuto",
+     "s": 6.848
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le das el trabajo y tus precios, y te devuelve las partidas, el total con impuestos, y el texto para el cliente.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Presupuesto · Reforma baño",
+    "items": [
+     [
+      "partidas",
+      "Partidas detalladas"
+     ],
+     [
+      "total",
+      "Total con IVA"
+     ],
+     [
+      "texto",
+      "Texto para el cliente"
+     ]
+    ]
+   },
+   "inicio": 8.408,
+   "dur": 6.984,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 8.508
+    },
+    {
+     "w": "das",
+     "s": 8.747
+    },
+    {
+     "w": "el",
+     "s": 8.94
+    },
+    {
+     "w": "trabajo",
+     "s": 9.042
+    },
+    {
+     "w": "y",
+     "s": 9.44
+    },
+    {
+     "w": "tus",
+     "s": 9.497
+    },
+    {
+     "w": "precios",
+     "s": 9.678
+    },
+    {
+     "w": "y",
+     "s": 10.281
+    },
+    {
+     "w": "te",
+     "s": 10.36
+    },
+    {
+     "w": "devuelve",
+     "s": 10.474
+    },
+    {
+     "w": "las",
+     "s": 10.849
+    },
+    {
+     "w": "partidas",
+     "s": 11.019
+    },
+    {
+     "w": "el",
+     "s": 11.678
+    },
+    {
+     "w": "total",
+     "s": 11.849
+    },
+    {
+     "w": "con",
+     "s": 12.133
+    },
+    {
+     "w": "impuestos",
+     "s": 12.292
+    },
+    {
+     "w": "y",
+     "s": 13.072
+    },
+    {
+     "w": "el",
+     "s": 13.265
+    },
+    {
+     "w": "texto",
+     "s": 13.401
+    },
+    {
+     "w": "para",
+     "s": 13.719
+    },
+    {
+     "w": "el",
+     "s": 13.901
+    },
+    {
+     "w": "cliente",
+     "s": 14.003
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: cobra facturas, contesta reseñas, y prepara tus posts.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "cobra",
+      "grafico",
+      "Cobrar facturas"
+     ],
+     [
+      "contesta",
+      "chat",
+      "Respuestas a reseñas"
+     ],
+     [
+      "prepara",
+      "calendario",
+      "Posts de la semana"
+     ]
+    ]
+   },
+   "inicio": 15.672,
+   "dur": 5.256,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 15.772
+    },
+    {
+     "w": "con",
+     "s": 15.92
+    },
+    {
+     "w": "el",
+     "s": 16.09
+    },
+    {
+     "w": "mismo",
+     "s": 16.181
+    },
+    {
+     "w": "truco",
+     "s": 16.488
+    },
+    {
+     "w": "cobra",
+     "s": 16.988
+    },
+    {
+     "w": "facturas",
+     "s": 17.249
+    },
+    {
+     "w": "contesta",
+     "s": 17.897
+    },
+    {
+     "w": "reseñas",
+     "s": 18.374
+    },
+    {
+     "w": "y",
+     "s": 19.056
+    },
+    {
+     "w": "prepara",
+     "s": 19.124
+    },
+    {
+     "w": "tus",
+     "s": 19.465
+    },
+    {
+     "w": "posts",
+     "s": 19.636
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y poner tus precios.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Haz un presupuesto con estas partidas»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 21.208,
+   "dur": 5.256,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 21.308
+    },
+    {
+     "w": "saber",
+     "s": 21.626
+    },
+    {
+     "w": "nada",
+     "s": 21.933
+    },
+    {
+     "w": "técnico",
+     "s": 22.172
+    },
+    {
+     "w": "Solo",
+     "s": 23.576
+    },
+    {
+     "w": "copiar",
+     "s": 23.94
+    },
+    {
+     "w": "el",
+     "s": 24.269
+    },
+    {
+     "w": "prompt",
+     "s": 24.383
+    },
+    {
+     "w": "y",
+     "s": 24.656
+    },
+    {
+     "w": "poner",
+     "s": 24.701
+    },
+    {
+     "w": "tus",
+     "s": 24.974
+    },
+    {
+     "w": "precios",
+     "s": 25.144
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 26.744,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 26.844
+    },
+    {
+     "w": "diez",
+     "s": 27.162
+    },
+    {
+     "w": "prompts",
+     "s": 27.389
+    },
+    {
+     "w": "para",
+     "s": 27.764
+    },
+    {
+     "w": "negocios",
+     "s": 27.946
+    },
+    {
+     "w": "gratis",
+     "s": 28.605
+    },
+    {
+     "w": "Comenta",
+     "s": 29.964
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 30.396
+    },
+    {
+     "w": "y",
+     "s": 31.044
+    },
+    {
+     "w": "te",
+     "s": 31.089
+    },
+    {
+     "w": "los",
+     "s": 31.192
+    },
+    {
+     "w": "mando",
+     "s": 31.351
+    }
+   ]
+  }
+ ]
+}

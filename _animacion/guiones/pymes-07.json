@@ -1,0 +1,89 @@
+{
+ "id": "pymes-07",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Autónomo novato: tarda una hora en cada presupuesto. Autónomo pro: se lo pide a la IA y lo tiene en un minuto.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "1 hora",
+     "Excel",
+     "Word",
+     "¿Qué precio?",
+     "Cliente esperando"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Novato vs pro"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Le das el trabajo y tus precios, y te devuelve las partidas, el total con impuestos, y el texto para el cliente.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Presupuesto · Reforma baño",
+    "items": [
+     [
+      "partidas",
+      "Partidas detalladas"
+     ],
+     [
+      "total",
+      "Total con IVA"
+     ],
+     [
+      "texto",
+      "Texto para el cliente"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: cobra facturas, contesta reseñas, y prepara tus posts.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "cobra",
+      "grafico",
+      "Cobrar facturas"
+     ],
+     [
+      "contesta",
+      "chat",
+      "Respuestas a reseñas"
+     ],
+     [
+      "prepara",
+      "calendario",
+      "Posts de la semana"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y poner tus precios.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Haz un presupuesto con estas partidas»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}
