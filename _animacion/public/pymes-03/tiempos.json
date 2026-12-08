@@ -1,0 +1,433 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 33.456,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Un cliente no te paga y no sabes cómo reclamarle sin quedar mal? La IA te escribe el mensaje perfecto.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Factura vencida",
+     "30 días",
+     "¿Le escribo?",
+     "Incómodo",
+     "Sin cobrar"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Cobrar sin tensión"
+   },
+   "inicio": 0.4,
+   "dur": 7.152,
+   "palabras": [
+    {
+     "w": "Un",
+     "s": 0.5
+    },
+    {
+     "w": "cliente",
+     "s": 0.75
+    },
+    {
+     "w": "no",
+     "s": 1.182
+    },
+    {
+     "w": "te",
+     "s": 1.318
+    },
+    {
+     "w": "paga",
+     "s": 1.432
+    },
+    {
+     "w": "y",
+     "s": 1.75
+    },
+    {
+     "w": "no",
+     "s": 1.807
+    },
+    {
+     "w": "sabes",
+     "s": 1.932
+    },
+    {
+     "w": "cómo",
+     "s": 2.273
+    },
+    {
+     "w": "reclamarle",
+     "s": 2.5
+    },
+    {
+     "w": "sin",
+     "s": 3.068
+    },
+    {
+     "w": "quedar",
+     "s": 3.25
+    },
+    {
+     "w": "mal",
+     "s": 3.511
+    },
+    {
+     "w": "La",
+     "s": 4.586
+    },
+    {
+     "w": "IA",
+     "s": 4.893
+    },
+    {
+     "w": "te",
+     "s": 5.098
+    },
+    {
+     "w": "escribe",
+     "s": 5.211
+    },
+    {
+     "w": "el",
+     "s": 5.643
+    },
+    {
+     "w": "mensaje",
+     "s": 5.745
+    },
+    {
+     "w": "perfecto",
+     "s": 6.189
+    }
+   ]
+  },
+  {
+   "escena": "cobro",
+   "texto": "Le das el importe y la fecha, y te devuelve un aviso amable, un segundo aviso más firme, y el correo final con plazo.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Factura 0147 · 480 €",
+    "items": [
+     [
+      "amable",
+      "Primer aviso amable"
+     ],
+     [
+      "segundo",
+      "Segundo aviso, más firme"
+     ],
+     [
+      "correo",
+      "Correo final con plazo"
+     ]
+    ]
+   },
+   "inicio": 7.832,
+   "dur": 7.296,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 7.932
+    },
+    {
+     "w": "das",
+     "s": 8.148
+    },
+    {
+     "w": "el",
+     "s": 8.341
+    },
+    {
+     "w": "importe",
+     "s": 8.443
+    },
+    {
+     "w": "y",
+     "s": 8.875
+    },
+    {
+     "w": "la",
+     "s": 8.932
+    },
+    {
+     "w": "fecha",
+     "s": 9.057
+    },
+    {
+     "w": "y",
+     "s": 9.591
+    },
+    {
+     "w": "te",
+     "s": 9.648
+    },
+    {
+     "w": "devuelve",
+     "s": 9.762
+    },
+    {
+     "w": "un",
+     "s": 10.171
+    },
+    {
+     "w": "aviso",
+     "s": 10.307
+    },
+    {
+     "w": "amable",
+     "s": 10.625
+    },
+    {
+     "w": "un",
+     "s": 11.137
+    },
+    {
+     "w": "segundo",
+     "s": 11.262
+    },
+    {
+     "w": "aviso",
+     "s": 11.659
+    },
+    {
+     "w": "más",
+     "s": 11.955
+    },
+    {
+     "w": "firme",
+     "s": 12.148
+    },
+    {
+     "w": "y",
+     "s": 12.723
+    },
+    {
+     "w": "el",
+     "s": 12.905
+    },
+    {
+     "w": "correo",
+     "s": 13.018
+    },
+    {
+     "w": "final",
+     "s": 13.393
+    },
+    {
+     "w": "con",
+     "s": 13.712
+    },
+    {
+     "w": "plazo",
+     "s": 13.893
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: hace presupuestos, contesta reseñas, y prepara tus posts.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "presupuestos",
+      "calendario",
+      "Presupuestos en 1 minuto"
+     ],
+     [
+      "contesta",
+      "chat",
+      "Respuestas a reseñas"
+     ],
+     [
+      "prepara",
+      "grafico",
+      "Posts de la semana"
+     ]
+    ]
+   },
+   "inicio": 15.408,
+   "dur": 5.472,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 15.508
+    },
+    {
+     "w": "con",
+     "s": 15.656
+    },
+    {
+     "w": "el",
+     "s": 15.826
+    },
+    {
+     "w": "mismo",
+     "s": 15.917
+    },
+    {
+     "w": "truco",
+     "s": 16.213
+    },
+    {
+     "w": "hace",
+     "s": 16.758
+    },
+    {
+     "w": "presupuestos",
+     "s": 16.985
+    },
+    {
+     "w": "contesta",
+     "s": 17.838
+    },
+    {
+     "w": "reseñas",
+     "s": 18.315
+    },
+    {
+     "w": "y",
+     "s": 18.985
+    },
+    {
+     "w": "prepara",
+     "s": 19.065
+    },
+    {
+     "w": "tus",
+     "s": 19.406
+    },
+    {
+     "w": "posts",
+     "s": 19.576
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y cambiar los datos.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Recuerda a López la factura 0147»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 21.16,
+   "dur": 5.328,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 21.26
+    },
+    {
+     "w": "saber",
+     "s": 21.578
+    },
+    {
+     "w": "nada",
+     "s": 21.885
+    },
+    {
+     "w": "técnico",
+     "s": 22.124
+    },
+    {
+     "w": "Solo",
+     "s": 23.528
+    },
+    {
+     "w": "copiar",
+     "s": 23.892
+    },
+    {
+     "w": "el",
+     "s": 24.221
+    },
+    {
+     "w": "prompt",
+     "s": 24.335
+    },
+    {
+     "w": "y",
+     "s": 24.608
+    },
+    {
+     "w": "cambiar",
+     "s": 24.653
+    },
+    {
+     "w": "los",
+     "s": 25.04
+    },
+    {
+     "w": "datos",
+     "s": 25.199
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 26.768,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 26.868
+    },
+    {
+     "w": "diez",
+     "s": 27.186
+    },
+    {
+     "w": "prompts",
+     "s": 27.413
+    },
+    {
+     "w": "para",
+     "s": 27.788
+    },
+    {
+     "w": "negocios",
+     "s": 27.97
+    },
+    {
+     "w": "gratis",
+     "s": 28.629
+    },
+    {
+     "w": "Comenta",
+     "s": 29.988
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 30.42
+    },
+    {
+     "w": "y",
+     "s": 31.068
+    },
+    {
+     "w": "te",
+     "s": 31.113
+    },
+    {
+     "w": "los",
+     "s": 31.216
+    },
+    {
+     "w": "mando",
+     "s": 31.375
+    }
+   ]
+  }
+ ]
+}

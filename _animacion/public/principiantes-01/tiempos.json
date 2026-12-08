@@ -1,0 +1,457 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 34.416,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Le escribes a ChatGPT «hazme un correo» y te sale algo genérico? El problema no es la IA, es cómo le preguntas.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "«Hazme un correo»",
+     "Respuesta genérica",
+     "Otra vez",
+     "No me sirve",
+     "¿?"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Novato vs pro"
+   },
+   "inicio": 0.4,
+   "dur": 8.136,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 0.5
+    },
+    {
+     "w": "escribes",
+     "s": 0.727
+    },
+    {
+     "w": "a",
+     "s": 1.227
+    },
+    {
+     "w": "ChatGPT",
+     "s": 1.295
+    },
+    {
+     "w": "hazme",
+     "s": 2.17
+    },
+    {
+     "w": "un",
+     "s": 2.443
+    },
+    {
+     "w": "correo",
+     "s": 2.557
+    },
+    {
+     "w": "y",
+     "s": 3.136
+    },
+    {
+     "w": "te",
+     "s": 3.193
+    },
+    {
+     "w": "sale",
+     "s": 3.307
+    },
+    {
+     "w": "algo",
+     "s": 3.602
+    },
+    {
+     "w": "genérico",
+     "s": 3.818
+    },
+    {
+     "w": "El",
+     "s": 5.177
+    },
+    {
+     "w": "problema",
+     "s": 5.405
+    },
+    {
+     "w": "no",
+     "s": 5.791
+    },
+    {
+     "w": "es",
+     "s": 5.973
+    },
+    {
+     "w": "la",
+     "s": 6.086
+    },
+    {
+     "w": "IA",
+     "s": 6.234
+    },
+    {
+     "w": "es",
+     "s": 6.655
+    },
+    {
+     "w": "cómo",
+     "s": 6.814
+    },
+    {
+     "w": "le",
+     "s": 7.007
+    },
+    {
+     "w": "preguntas",
+     "s": 7.109
+    }
+   ]
+  },
+  {
+   "escena": "formula",
+   "texto": "Los que la usan bien siempre le dan tres cosas: un rol, el contexto, y el formato que quieren.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "La fórmula pro",
+    "items": [
+     [
+      "rol",
+      "Un rol: «Eres mi asesor…»"
+     ],
+     [
+      "contexto",
+      "Contexto: para quién y para qué"
+     ],
+     [
+      "formato",
+      "Formato: lista, tabla, 80 palabras"
+     ]
+    ]
+   },
+   "inicio": 8.816,
+   "dur": 5.688,
+   "palabras": [
+    {
+     "w": "Los",
+     "s": 8.916
+    },
+    {
+     "w": "que",
+     "s": 9.211
+    },
+    {
+     "w": "la",
+     "s": 9.302
+    },
+    {
+     "w": "usan",
+     "s": 9.405
+    },
+    {
+     "w": "bien",
+     "s": 9.655
+    },
+    {
+     "w": "siempre",
+     "s": 9.871
+    },
+    {
+     "w": "le",
+     "s": 10.211
+    },
+    {
+     "w": "dan",
+     "s": 10.314
+    },
+    {
+     "w": "tres",
+     "s": 10.496
+    },
+    {
+     "w": "cosas",
+     "s": 10.723
+    },
+    {
+     "w": "un",
+     "s": 11.268
+    },
+    {
+     "w": "rol",
+     "s": 11.393
+    },
+    {
+     "w": "el",
+     "s": 11.78
+    },
+    {
+     "w": "contexto",
+     "s": 11.882
+    },
+    {
+     "w": "y",
+     "s": 12.598
+    },
+    {
+     "w": "el",
+     "s": 12.666
+    },
+    {
+     "w": "formato",
+     "s": 12.768
+    },
+    {
+     "w": "que",
+     "s": 13.166
+    },
+    {
+     "w": "quieren",
+     "s": 13.28
+    }
+   ]
+  },
+  {
+   "escena": "usos",
+   "texto": "Con esa fórmula te escribe correos, resume documentos, y te prepara un plan en segundos.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "correos",
+      "chat",
+      "Correos que suenan a ti"
+     ],
+     [
+      "resume",
+      "grafico",
+      "Resúmenes claros"
+     ],
+     [
+      "plan",
+      "calendario",
+      "Planes paso a paso"
+     ]
+    ]
+   },
+   "inicio": 14.784,
+   "dur": 5.568,
+   "palabras": [
+    {
+     "w": "Con",
+     "s": 14.884
+    },
+    {
+     "w": "esa",
+     "s": 15.111
+    },
+    {
+     "w": "fórmula",
+     "s": 15.304
+    },
+    {
+     "w": "te",
+     "s": 15.714
+    },
+    {
+     "w": "escribe",
+     "s": 15.816
+    },
+    {
+     "w": "correos",
+     "s": 16.202
+    },
+    {
+     "w": "resume",
+     "s": 16.827
+    },
+    {
+     "w": "documentos",
+     "s": 17.225
+    },
+    {
+     "w": "y",
+     "s": 17.998
+    },
+    {
+     "w": "te",
+     "s": 18.077
+    },
+    {
+     "w": "prepara",
+     "s": 18.179
+    },
+    {
+     "w": "un",
+     "s": 18.52
+    },
+    {
+     "w": "plan",
+     "s": 18.634
+    },
+    {
+     "w": "en",
+     "s": 18.839
+    },
+    {
+     "w": "segundos",
+     "s": 18.941
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Y no hace falta saber nada técnico. Solo copiar la plantilla y cambiar lo que va entre corchetes.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Eres mi asesor. Escribe un correo para…»",
+    "sello": "Plantilla lista",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 20.632,
+   "dur": 6.624,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 20.732
+    },
+    {
+     "w": "no",
+     "s": 20.891
+    },
+    {
+     "w": "hace",
+     "s": 21.039
+    },
+    {
+     "w": "falta",
+     "s": 21.232
+    },
+    {
+     "w": "saber",
+     "s": 21.527
+    },
+    {
+     "w": "nada",
+     "s": 21.834
+    },
+    {
+     "w": "técnico",
+     "s": 22.073
+    },
+    {
+     "w": "Solo",
+     "s": 23.409
+    },
+    {
+     "w": "copiar",
+     "s": 23.762
+    },
+    {
+     "w": "la",
+     "s": 24.114
+    },
+    {
+     "w": "plantilla",
+     "s": 24.216
+    },
+    {
+     "w": "y",
+     "s": 24.716
+    },
+    {
+     "w": "cambiar",
+     "s": 24.773
+    },
+    {
+     "w": "lo",
+     "s": 25.171
+    },
+    {
+     "w": "que",
+     "s": 25.273
+    },
+    {
+     "w": "va",
+     "s": 25.387
+    },
+    {
+     "w": "entre",
+     "s": 25.523
+    },
+    {
+     "w": "corchetes",
+     "s": 25.773
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo quince prompts con esta fórmula, gratis. Comenta PROMPTS, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "PROMPTS",
+    "regalo": "15 prompts gratis",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 27.536,
+   "dur": 6.0,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 27.636
+    },
+    {
+     "w": "quince",
+     "s": 27.966
+    },
+    {
+     "w": "prompts",
+     "s": 28.295
+    },
+    {
+     "w": "con",
+     "s": 28.681
+    },
+    {
+     "w": "esta",
+     "s": 28.841
+    },
+    {
+     "w": "fórmula",
+     "s": 29.068
+    },
+    {
+     "w": "gratis",
+     "s": 29.67
+    },
+    {
+     "w": "Comenta",
+     "s": 30.995
+    },
+    {
+     "w": "PROMPTS",
+     "s": 31.438
+    },
+    {
+     "w": "y",
+     "s": 32.006
+    },
+    {
+     "w": "te",
+     "s": 32.063
+    },
+    {
+     "w": "los",
+     "s": 32.177
+    },
+    {
+     "w": "mando",
+     "s": 32.336
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{"id":"principiantes-01","producto":"IA para Todos (Y108656374M) vía /chuleta-prompts/","frases":[
+ {"escena":"gancho","texto":"¿Le escribes a ChatGPT «hazme un correo» y te sale algo genérico? El problema no es la IA, es cómo le preguntas.",
+  "visual":{"tipo":"caos","items":["«Hazme un correo»","Respuesta genérica","Otra vez","No me sirve","¿?"],"ayudante_en":"IA","etiqueta":"Novato vs pro"}},
+ {"escena":"formula","texto":"Los que la usan bien siempre le dan tres cosas: un rol, el contexto, y el formato que quieren.",
+  "visual":{"tipo":"checks","titulo":"La fórmula pro","items":[["rol","Un rol: «Eres mi asesor…»"],["contexto","Contexto: para quién y para qué"],["formato","Formato: lista, tabla, 80 palabras"]]}},
+ {"escena":"usos","texto":"Con esa fórmula te escribe correos, resume documentos, y te prepara un plan en segundos.",
+  "visual":{"tipo":"tarjetas","items":[["correos","chat","Correos que suenan a ti"],["resume","grafico","Resúmenes claros"],["plan","calendario","Planes paso a paso"]]}},
+ {"escena":"facil","texto":"Y no hace falta saber nada técnico. Solo copiar la plantilla y cambiar lo que va entre corchetes.",
+  "visual":{"tipo":"dialogo","burbuja":"«Eres mi asesor. Escribe un correo para…»","sello":"Plantilla lista","sello_en":"técnico","burbuja_en":"Solo"}},
+ {"escena":"cierre","texto":"Tengo quince prompts con esta fórmula, gratis. Comenta PROMPTS, y te los mando.",
+  "visual":{"tipo":"cta","palabra":"PROMPTS","regalo":"15 prompts gratis","palabra_en":"Comenta"}}
+]}
