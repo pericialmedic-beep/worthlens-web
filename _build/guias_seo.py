@@ -60,7 +60,7 @@ for g in GUIAS:
 <section class="band mist"><div class="in">
 <h2>Siguiente paso</h2>
 <div class="grid2"><div class="pick top"><span class="badge">Gratis</span><h3>10 prompts para tu negocio</h3><div class="by">WorthLens</div><p>Presupuestos, reseñas, posts, cobros y más, listos para copiar.</p><a class="btn-c" href="/negocio/">Ver los 10 prompts</a></div>
-<div class="pick"><span class="badge">Pack PDF · 7 €</span><h3>60 prompts de IA para autónomos y pymes</h3><div class="by">WorthLens</div><p>Vender, cobrar, clientes, redes, organización y Google en un solo PDF.</p><a class="btn-c" href="/pack/">Ver el pack</a></div></div>
+<div class="pick"><span class="badge">Pack PDF · 7,90 €</span><h3>60 prompts de IA para autónomos y pymes</h3><div class="by">WorthLens</div><p>Vender, cobrar, clientes, redes, organización y Google en un solo PDF.</p><a class="btn-c" href="/pack/">Ver el pack</a></div></div>
 <div class="disc">{DISC}<span><b>Aviso de afiliación:</b> si compras el curso a través de este enlace, WorthLens recibe una comisión y tú pagas lo mismo.</span></div>
 <p class="note">¿Quieres montar el sistema completo? <a href="{CURSO}" rel="sponsored nofollow">Curso Automatiza Tu Negocio con IA</a>.</p>
 </div></section>
