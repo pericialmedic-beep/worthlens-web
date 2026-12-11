@@ -1,0 +1,401 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 31.776,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Y si la IA te explicara cualquier papel como si tuvieras diez años? Contratos, facturas, cartas de Hacienda.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Contrato",
+     "Letra pequeña",
+     "Hacienda",
+     "Factura luz",
+     "¿Qué pone?"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Explícamelo fácil"
+   },
+   "inicio": 0.4,
+   "dur": 7.464,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 0.5
+    },
+    {
+     "w": "si",
+     "s": 0.659
+    },
+    {
+     "w": "la",
+     "s": 0.795
+    },
+    {
+     "w": "IA",
+     "s": 0.955
+    },
+    {
+     "w": "te",
+     "s": 1.159
+    },
+    {
+     "w": "explicara",
+     "s": 1.284
+    },
+    {
+     "w": "cualquier",
+     "s": 1.795
+    },
+    {
+     "w": "papel",
+     "s": 2.182
+    },
+    {
+     "w": "como",
+     "s": 2.489
+    },
+    {
+     "w": "si",
+     "s": 2.716
+    },
+    {
+     "w": "tuvieras",
+     "s": 2.841
+    },
+    {
+     "w": "diez",
+     "s": 3.227
+    },
+    {
+     "w": "años",
+     "s": 3.466
+    },
+    {
+     "w": "Contratos",
+     "s": 4.689
+    },
+    {
+     "w": "facturas",
+     "s": 5.495
+    },
+    {
+     "w": "cartas",
+     "s": 6.12
+    },
+    {
+     "w": "de",
+     "s": 6.473
+    },
+    {
+     "w": "Hacienda",
+     "s": 6.552
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le pegas el texto y te da un resumen corto, lo importante que debes vigilar, y qué tienes que hacer.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Carta de Hacienda",
+    "items": [
+     [
+      "resumen",
+      "Resumen en 3 líneas"
+     ],
+     [
+      "vigilar",
+      "Lo que debes vigilar"
+     ],
+     [
+      "hacer",
+      "Qué tienes que hacer"
+     ]
+    ]
+   },
+   "inicio": 8.144,
+   "dur": 5.88,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 8.244
+    },
+    {
+     "w": "pegas",
+     "s": 8.471
+    },
+    {
+     "w": "el",
+     "s": 8.801
+    },
+    {
+     "w": "texto",
+     "s": 8.937
+    },
+    {
+     "w": "y",
+     "s": 9.335
+    },
+    {
+     "w": "te",
+     "s": 9.403
+    },
+    {
+     "w": "da",
+     "s": 9.517
+    },
+    {
+     "w": "un",
+     "s": 9.642
+    },
+    {
+     "w": "resumen",
+     "s": 9.755
+    },
+    {
+     "w": "corto",
+     "s": 10.176
+    },
+    {
+     "w": "lo",
+     "s": 10.744
+    },
+    {
+     "w": "importante",
+     "s": 10.858
+    },
+    {
+     "w": "que",
+     "s": 11.369
+    },
+    {
+     "w": "debes",
+     "s": 11.471
+    },
+    {
+     "w": "vigilar",
+     "s": 11.733
+    },
+    {
+     "w": "y",
+     "s": 12.312
+    },
+    {
+     "w": "qué",
+     "s": 12.369
+    },
+    {
+     "w": "tienes",
+     "s": 12.483
+    },
+    {
+     "w": "que",
+     "s": 12.778
+    },
+    {
+     "w": "hacer",
+     "s": 12.869
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Funciona con contratos, con facturas, y con cualquier documento largo.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "contratos",
+      "grafico",
+      "Contratos claros"
+     ],
+     [
+      "facturas",
+      "calendario",
+      "Facturas explicadas"
+     ],
+     [
+      "documento",
+      "chat",
+      "Documentos largos"
+     ]
+    ]
+   },
+   "inicio": 14.304,
+   "dur": 4.728,
+   "palabras": [
+    {
+     "w": "Funciona",
+     "s": 14.404
+    },
+    {
+     "w": "con",
+     "s": 14.961
+    },
+    {
+     "w": "contratos",
+     "s": 15.131
+    },
+    {
+     "w": "con",
+     "s": 15.847
+    },
+    {
+     "w": "facturas",
+     "s": 16.04
+    },
+    {
+     "w": "y",
+     "s": 16.699
+    },
+    {
+     "w": "con",
+     "s": 16.768
+    },
+    {
+     "w": "cualquier",
+     "s": 16.949
+    },
+    {
+     "w": "documento",
+     "s": 17.347
+    },
+    {
+     "w": "largo",
+     "s": 17.813
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "No hace falta saber nada técnico. Solo copiar el texto y pedirlo así.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Explícamelo como si tuviera 10 años»",
+    "sello": "Una sola frase",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 19.312,
+   "dur": 5.592,
+   "palabras": [
+    {
+     "w": "No",
+     "s": 19.412
+    },
+    {
+     "w": "hace",
+     "s": 19.673
+    },
+    {
+     "w": "falta",
+     "s": 19.878
+    },
+    {
+     "w": "saber",
+     "s": 20.173
+    },
+    {
+     "w": "nada",
+     "s": 20.48
+    },
+    {
+     "w": "técnico",
+     "s": 20.719
+    },
+    {
+     "w": "Solo",
+     "s": 22.101
+    },
+    {
+     "w": "copiar",
+     "s": 22.453
+    },
+    {
+     "w": "el",
+     "s": 22.782
+    },
+    {
+     "w": "texto",
+     "s": 22.907
+    },
+    {
+     "w": "y",
+     "s": 23.26
+    },
+    {
+     "w": "pedirlo",
+     "s": 23.328
+    },
+    {
+     "w": "así",
+     "s": 23.737
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo quince prompts como este, gratis. Comenta PROMPTS, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "PROMPTS",
+    "regalo": "15 prompts como este",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 25.184,
+   "dur": 5.712,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 25.284
+    },
+    {
+     "w": "quince",
+     "s": 25.614
+    },
+    {
+     "w": "prompts",
+     "s": 25.943
+    },
+    {
+     "w": "como",
+     "s": 26.307
+    },
+    {
+     "w": "este",
+     "s": 26.557
+    },
+    {
+     "w": "gratis",
+     "s": 26.989
+    },
+    {
+     "w": "Comenta",
+     "s": 28.348
+    },
+    {
+     "w": "PROMPTS",
+     "s": 28.791
+    },
+    {
+     "w": "y",
+     "s": 29.359
+    },
+    {
+     "w": "te",
+     "s": 29.416
+    },
+    {
+     "w": "los",
+     "s": 29.529
+    },
+    {
+     "w": "mando",
+     "s": 29.689
+    }
+   ]
+  }
+ ]
+}

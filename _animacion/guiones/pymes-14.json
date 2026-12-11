@@ -1,0 +1,89 @@
+{
+ "id": "pymes-14",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Y si la IA te escribiera la felicitación de Navidad para cada cliente? Personal, cercana, y en un minuto.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "50 clientes",
+     "Navidad",
+     "Sin tiempo",
+     "Mensaje genérico",
+     "Copiar y pegar"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Felicita en 1 min"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Le das el nombre y lo que compró, y te escribe el saludo personal, el agradecimiento, y un detalle para enero.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Felicitación · Marta",
+    "items": [
+     [
+      "saludo",
+      "Saludo personal"
+     ],
+     [
+      "agradecimiento",
+      "Agradecimiento"
+     ],
+     [
+      "detalle",
+      "Detalle para enero"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: ofertas, horarios de fiestas, y mensajes de Año Nuevo.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "ofertas",
+      "calendario",
+      "Ofertas"
+     ],
+     [
+      "horarios",
+      "calendario",
+      "Horarios de fiestas"
+     ],
+     [
+      "mensajes",
+      "chat",
+      "Año Nuevo"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y tu lista de clientes.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Felicita la Navidad a estos clientes»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}

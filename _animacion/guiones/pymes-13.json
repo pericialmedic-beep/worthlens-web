@@ -1,0 +1,89 @@
+{
+ "id": "pymes-13",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Negocio novato: describe su servicio en dos líneas aburridas. Negocio pro: le pide a la IA un texto que vende.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "«Hacemos reformas»",
+     "Aburrido",
+     "Nadie llama",
+     "Web vacía",
+     "Google"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Novato vs pro"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Le das tu servicio y tu zona, y te escribe el título que engancha, los beneficios, y la llamada a la acción.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Texto para tu web",
+    "items": [
+     [
+      "título",
+      "Título que engancha"
+     ],
+     [
+      "beneficios",
+      "Beneficios claros"
+     ],
+     [
+      "llamada",
+      "Llamada a la acción"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y te sirve para tu web, para Google, y para Instagram.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "web",
+      "grafico",
+      "Tu web"
+     ],
+     [
+      "google",
+      "calendario",
+      "Ficha de Google"
+     ],
+     [
+      "instagram",
+      "chat",
+      "Bio de Instagram"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y poner tu servicio.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Escribe el texto de mi servicio para vender»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}

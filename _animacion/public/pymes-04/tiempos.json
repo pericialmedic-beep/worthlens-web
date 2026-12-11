@@ -1,0 +1,429 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 32.424,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Qué pasa si le das a la IA todos los gastos de tu negocio? Te marca el dinero que estás tirando cada mes.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Cuotas",
+     "Suscripciones",
+     "Recibos",
+     "¿Esto qué es?",
+     "Banco"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "¿Qué pasa si…?"
+   },
+   "inicio": 0.4,
+   "dur": 6.816,
+   "palabras": [
+    {
+     "w": "Qué",
+     "s": 0.5
+    },
+    {
+     "w": "pasa",
+     "s": 0.693
+    },
+    {
+     "w": "si",
+     "s": 0.943
+    },
+    {
+     "w": "le",
+     "s": 1.068
+    },
+    {
+     "w": "das",
+     "s": 1.17
+    },
+    {
+     "w": "a",
+     "s": 1.364
+    },
+    {
+     "w": "la",
+     "s": 1.42
+    },
+    {
+     "w": "IA",
+     "s": 1.568
+    },
+    {
+     "w": "todos",
+     "s": 1.784
+    },
+    {
+     "w": "los",
+     "s": 2.08
+    },
+    {
+     "w": "gastos",
+     "s": 2.239
+    },
+    {
+     "w": "de",
+     "s": 2.591
+    },
+    {
+     "w": "tu",
+     "s": 2.693
+    },
+    {
+     "w": "negocio",
+     "s": 2.807
+    },
+    {
+     "w": "Te",
+     "s": 4.143
+    },
+    {
+     "w": "marca",
+     "s": 4.302
+    },
+    {
+     "w": "el",
+     "s": 4.632
+    },
+    {
+     "w": "dinero",
+     "s": 4.745
+    },
+    {
+     "w": "que",
+     "s": 5.064
+    },
+    {
+     "w": "estás",
+     "s": 5.177
+    },
+    {
+     "w": "tirando",
+     "s": 5.473
+    },
+    {
+     "w": "cada",
+     "s": 5.836
+    },
+    {
+     "w": "mes",
+     "s": 6.041
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le pegas los gastos del mes y te señala suscripciones repetidas, cuotas que ya no usas, y seguros duplicados.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Gastos de noviembre",
+    "items": [
+     [
+      "suscripciones",
+      "Suscripciones repetidas"
+     ],
+     [
+      "cuotas",
+      "Cuotas que ya no usas"
+     ],
+     [
+      "seguros",
+      "Seguros duplicados"
+     ]
+    ]
+   },
+   "inicio": 7.496,
+   "dur": 6.696,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 7.596
+    },
+    {
+     "w": "pegas",
+     "s": 7.812
+    },
+    {
+     "w": "los",
+     "s": 8.096
+    },
+    {
+     "w": "gastos",
+     "s": 8.266
+    },
+    {
+     "w": "del",
+     "s": 8.63
+    },
+    {
+     "w": "mes",
+     "s": 8.778
+    },
+    {
+     "w": "y",
+     "s": 9.016
+    },
+    {
+     "w": "te",
+     "s": 9.073
+    },
+    {
+     "w": "señala",
+     "s": 9.198
+    },
+    {
+     "w": "suscripciones",
+     "s": 9.596
+    },
+    {
+     "w": "repetidas",
+     "s": 10.266
+    },
+    {
+     "w": "cuotas",
+     "s": 10.982
+    },
+    {
+     "w": "que",
+     "s": 11.335
+    },
+    {
+     "w": "ya",
+     "s": 11.437
+    },
+    {
+     "w": "no",
+     "s": 11.573
+    },
+    {
+     "w": "usas",
+     "s": 11.721
+    },
+    {
+     "w": "y",
+     "s": 12.244
+    },
+    {
+     "w": "seguros",
+     "s": 12.323
+    },
+    {
+     "w": "duplicados",
+     "s": 12.744
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: hace presupuestos, ordena tus facturas, y planifica tu semana.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "presupuestos",
+      "calendario",
+      "Presupuestos en 1 minuto"
+     ],
+     [
+      "facturas",
+      "grafico",
+      "Facturas ordenadas"
+     ],
+     [
+      "planifica",
+      "calendario",
+      "Semana planificada"
+     ]
+    ]
+   },
+   "inicio": 14.472,
+   "dur": 5.544,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 14.572
+    },
+    {
+     "w": "con",
+     "s": 14.72
+    },
+    {
+     "w": "el",
+     "s": 14.89
+    },
+    {
+     "w": "mismo",
+     "s": 14.981
+    },
+    {
+     "w": "truco",
+     "s": 15.277
+    },
+    {
+     "w": "hace",
+     "s": 15.799
+    },
+    {
+     "w": "presupuestos",
+     "s": 16.027
+    },
+    {
+     "w": "ordena",
+     "s": 16.856
+    },
+    {
+     "w": "tus",
+     "s": 17.22
+    },
+    {
+     "w": "facturas",
+     "s": 17.39
+    },
+    {
+     "w": "y",
+     "s": 18.038
+    },
+    {
+     "w": "planifica",
+     "s": 18.106
+    },
+    {
+     "w": "tu",
+     "s": 18.617
+    },
+    {
+     "w": "semana",
+     "s": 18.731
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y pegar tu lista.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Revisa estos gastos y dime qué recortar»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 20.296,
+   "dur": 5.16,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 20.396
+    },
+    {
+     "w": "saber",
+     "s": 20.714
+    },
+    {
+     "w": "nada",
+     "s": 21.021
+    },
+    {
+     "w": "técnico",
+     "s": 21.26
+    },
+    {
+     "w": "Solo",
+     "s": 22.664
+    },
+    {
+     "w": "copiar",
+     "s": 23.028
+    },
+    {
+     "w": "el",
+     "s": 23.357
+    },
+    {
+     "w": "prompt",
+     "s": 23.471
+    },
+    {
+     "w": "y",
+     "s": 23.732
+    },
+    {
+     "w": "pegar",
+     "s": 23.789
+    },
+    {
+     "w": "tu",
+     "s": 24.085
+    },
+    {
+     "w": "lista",
+     "s": 24.187
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 25.736,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 25.836
+    },
+    {
+     "w": "diez",
+     "s": 26.154
+    },
+    {
+     "w": "prompts",
+     "s": 26.381
+    },
+    {
+     "w": "para",
+     "s": 26.756
+    },
+    {
+     "w": "negocios",
+     "s": 26.938
+    },
+    {
+     "w": "gratis",
+     "s": 27.597
+    },
+    {
+     "w": "Comenta",
+     "s": 28.956
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 29.388
+    },
+    {
+     "w": "y",
+     "s": 30.036
+    },
+    {
+     "w": "te",
+     "s": 30.081
+    },
+    {
+     "w": "los",
+     "s": 30.184
+    },
+    {
+     "w": "mando",
+     "s": 30.343
+    }
+   ]
+  }
+ ]
+}
