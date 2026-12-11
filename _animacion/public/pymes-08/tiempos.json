@@ -1,0 +1,389 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 30.888,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Y si la IA te organizara la semana entera? Lo hace en dos minutos, aunque tengas mil cosas.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Citas",
+     "Llamadas",
+     "Facturas",
+     "Pedidos",
+     "Sin tiempo"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Tu semana en 2 min"
+   },
+   "inicio": 0.4,
+   "dur": 6.456,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 0.5
+    },
+    {
+     "w": "si",
+     "s": 0.659
+    },
+    {
+     "w": "la",
+     "s": 0.795
+    },
+    {
+     "w": "IA",
+     "s": 0.955
+    },
+    {
+     "w": "te",
+     "s": 1.148
+    },
+    {
+     "w": "organizara",
+     "s": 1.261
+    },
+    {
+     "w": "la",
+     "s": 1.773
+    },
+    {
+     "w": "semana",
+     "s": 1.886
+    },
+    {
+     "w": "entera",
+     "s": 2.261
+    },
+    {
+     "w": "Lo",
+     "s": 3.518
+    },
+    {
+     "w": "hace",
+     "s": 3.78
+    },
+    {
+     "w": "en",
+     "s": 3.973
+    },
+    {
+     "w": "dos",
+     "s": 4.064
+    },
+    {
+     "w": "minutos",
+     "s": 4.223
+    },
+    {
+     "w": "aunque",
+     "s": 4.814
+    },
+    {
+     "w": "tengas",
+     "s": 5.052
+    },
+    {
+     "w": "mil",
+     "s": 5.37
+    },
+    {
+     "w": "cosas",
+     "s": 5.541
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le pasas tus citas y tareas, y te devuelve el horario por días, las prioridades, y los huecos libres.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Semana del lunes 14",
+    "items": [
+     [
+      "horario",
+      "Horario por días"
+     ],
+     [
+      "prioridades",
+      "Prioridades marcadas"
+     ],
+     [
+      "huecos",
+      "Huecos libres"
+     ]
+    ]
+   },
+   "inicio": 7.136,
+   "dur": 6.36,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 7.236
+    },
+    {
+     "w": "pasas",
+     "s": 7.475
+    },
+    {
+     "w": "tus",
+     "s": 7.793
+    },
+    {
+     "w": "citas",
+     "s": 7.975
+    },
+    {
+     "w": "y",
+     "s": 8.293
+    },
+    {
+     "w": "tareas",
+     "s": 8.35
+    },
+    {
+     "w": "y",
+     "s": 8.941
+    },
+    {
+     "w": "te",
+     "s": 9.031
+    },
+    {
+     "w": "devuelve",
+     "s": 9.145
+    },
+    {
+     "w": "el",
+     "s": 9.543
+    },
+    {
+     "w": "horario",
+     "s": 9.656
+    },
+    {
+     "w": "por",
+     "s": 9.952
+    },
+    {
+     "w": "días",
+     "s": 10.122
+    },
+    {
+     "w": "las",
+     "s": 10.611
+    },
+    {
+     "w": "prioridades",
+     "s": 10.816
+    },
+    {
+     "w": "y",
+     "s": 11.6
+    },
+    {
+     "w": "los",
+     "s": 11.691
+    },
+    {
+     "w": "huecos",
+     "s": 11.884
+    },
+    {
+     "w": "libres",
+     "s": 12.179
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: correos, presupuestos, y mensajes a clientes.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "correos",
+      "chat",
+      "Correos en segundos"
+     ],
+     [
+      "presupuestos",
+      "grafico",
+      "Presupuestos"
+     ],
+     [
+      "mensajes",
+      "chat",
+      "Mensajes a clientes"
+     ]
+    ]
+   },
+   "inicio": 13.776,
+   "dur": 4.896,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 13.876
+    },
+    {
+     "w": "con",
+     "s": 14.024
+    },
+    {
+     "w": "el",
+     "s": 14.194
+    },
+    {
+     "w": "mismo",
+     "s": 14.285
+    },
+    {
+     "w": "truco",
+     "s": 14.581
+    },
+    {
+     "w": "correos",
+     "s": 15.058
+    },
+    {
+     "w": "presupuestos",
+     "s": 15.706
+    },
+    {
+     "w": "y",
+     "s": 16.569
+    },
+    {
+     "w": "mensajes",
+     "s": 16.649
+    },
+    {
+     "w": "a",
+     "s": 17.16
+    },
+    {
+     "w": "clientes",
+     "s": 17.228
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo pegar tu lista y pedírselo.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Organiza mi semana con estas tareas»",
+    "sello": "Pega tu lista",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 18.952,
+   "dur": 4.968,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 19.052
+    },
+    {
+     "w": "saber",
+     "s": 19.37
+    },
+    {
+     "w": "nada",
+     "s": 19.677
+    },
+    {
+     "w": "técnico",
+     "s": 19.916
+    },
+    {
+     "w": "Solo",
+     "s": 21.32
+    },
+    {
+     "w": "pegar",
+     "s": 21.707
+    },
+    {
+     "w": "tu",
+     "s": 22.002
+    },
+    {
+     "w": "lista",
+     "s": 22.104
+    },
+    {
+     "w": "y",
+     "s": 22.434
+    },
+    {
+     "w": "pedírselo",
+     "s": 22.502
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 24.2,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 24.3
+    },
+    {
+     "w": "diez",
+     "s": 24.618
+    },
+    {
+     "w": "prompts",
+     "s": 24.845
+    },
+    {
+     "w": "para",
+     "s": 25.22
+    },
+    {
+     "w": "negocios",
+     "s": 25.402
+    },
+    {
+     "w": "gratis",
+     "s": 26.061
+    },
+    {
+     "w": "Comenta",
+     "s": 27.42
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 27.852
+    },
+    {
+     "w": "y",
+     "s": 28.5
+    },
+    {
+     "w": "te",
+     "s": 28.545
+    },
+    {
+     "w": "los",
+     "s": 28.648
+    },
+    {
+     "w": "mando",
+     "s": 28.807
+    }
+   ]
+  }
+ ]
+}

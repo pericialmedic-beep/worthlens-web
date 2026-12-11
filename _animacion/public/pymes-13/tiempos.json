@@ -1,0 +1,417 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 31.536,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Negocio novato: describe su servicio en dos líneas aburridas. Negocio pro: le pide a la IA un texto que vende.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "«Hacemos reformas»",
+     "Aburrido",
+     "Nadie llama",
+     "Web vacía",
+     "Google"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Novato vs pro"
+   },
+   "inicio": 0.4,
+   "dur": 7.968,
+   "palabras": [
+    {
+     "w": "Negocio",
+     "s": 0.5
+    },
+    {
+     "w": "novato",
+     "s": 1.068
+    },
+    {
+     "w": "describe",
+     "s": 1.648
+    },
+    {
+     "w": "su",
+     "s": 2.091
+    },
+    {
+     "w": "servicio",
+     "s": 2.227
+    },
+    {
+     "w": "en",
+     "s": 2.739
+    },
+    {
+     "w": "dos",
+     "s": 2.864
+    },
+    {
+     "w": "líneas",
+     "s": 3.045
+    },
+    {
+     "w": "aburridas",
+     "s": 3.455
+    },
+    {
+     "w": "Negocio",
+     "s": 4.882
+    },
+    {
+     "w": "pro",
+     "s": 5.473
+    },
+    {
+     "w": "le",
+     "s": 5.836
+    },
+    {
+     "w": "pide",
+     "s": 5.961
+    },
+    {
+     "w": "a",
+     "s": 6.211
+    },
+    {
+     "w": "la",
+     "s": 6.257
+    },
+    {
+     "w": "IA",
+     "s": 6.405
+    },
+    {
+     "w": "un",
+     "s": 6.609
+    },
+    {
+     "w": "texto",
+     "s": 6.745
+    },
+    {
+     "w": "que",
+     "s": 7.075
+    },
+    {
+     "w": "vende",
+     "s": 7.177
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le das tu servicio y tu zona, y te escribe el título que engancha, los beneficios, y la llamada a la acción.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Texto para tu web",
+    "items": [
+     [
+      "título",
+      "Título que engancha"
+     ],
+     [
+      "beneficios",
+      "Beneficios claros"
+     ],
+     [
+      "llamada",
+      "Llamada a la acción"
+     ]
+    ]
+   },
+   "inicio": 8.648,
+   "dur": 6.36,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 8.748
+    },
+    {
+     "w": "das",
+     "s": 8.987
+    },
+    {
+     "w": "tu",
+     "s": 9.157
+    },
+    {
+     "w": "servicio",
+     "s": 9.259
+    },
+    {
+     "w": "y",
+     "s": 9.759
+    },
+    {
+     "w": "tu",
+     "s": 9.828
+    },
+    {
+     "w": "zona",
+     "s": 9.941
+    },
+    {
+     "w": "y",
+     "s": 10.453
+    },
+    {
+     "w": "te",
+     "s": 10.498
+    },
+    {
+     "w": "escribe",
+     "s": 10.6
+    },
+    {
+     "w": "el",
+     "s": 10.987
+    },
+    {
+     "w": "título",
+     "s": 11.112
+    },
+    {
+     "w": "que",
+     "s": 11.441
+    },
+    {
+     "w": "engancha",
+     "s": 11.555
+    },
+    {
+     "w": "los",
+     "s": 12.157
+    },
+    {
+     "w": "beneficios",
+     "s": 12.305
+    },
+    {
+     "w": "y",
+     "s": 13.032
+    },
+    {
+     "w": "la",
+     "s": 13.112
+    },
+    {
+     "w": "llamada",
+     "s": 13.225
+    },
+    {
+     "w": "a",
+     "s": 13.578
+    },
+    {
+     "w": "la",
+     "s": 13.634
+    },
+    {
+     "w": "acción",
+     "s": 13.737
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y te sirve para tu web, para Google, y para Instagram.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "web",
+      "grafico",
+      "Tu web"
+     ],
+     [
+      "google",
+      "calendario",
+      "Ficha de Google"
+     ],
+     [
+      "instagram",
+      "chat",
+      "Bio de Instagram"
+     ]
+    ]
+   },
+   "inicio": 15.288,
+   "dur": 3.648,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 15.388
+    },
+    {
+     "w": "te",
+     "s": 15.524
+    },
+    {
+     "w": "sirve",
+     "s": 15.638
+    },
+    {
+     "w": "para",
+     "s": 15.956
+    },
+    {
+     "w": "tu",
+     "s": 16.161
+    },
+    {
+     "w": "web",
+     "s": 16.263
+    },
+    {
+     "w": "para",
+     "s": 16.615
+    },
+    {
+     "w": "Google",
+     "s": 16.808
+    },
+    {
+     "w": "y",
+     "s": 17.297
+    },
+    {
+     "w": "para",
+     "s": 17.354
+    },
+    {
+     "w": "Instagram",
+     "s": 17.558
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y poner tu servicio.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Escribe el texto de mi servicio para vender»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 19.216,
+   "dur": 5.352,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 19.316
+    },
+    {
+     "w": "saber",
+     "s": 19.634
+    },
+    {
+     "w": "nada",
+     "s": 19.941
+    },
+    {
+     "w": "técnico",
+     "s": 20.18
+    },
+    {
+     "w": "Solo",
+     "s": 21.584
+    },
+    {
+     "w": "copiar",
+     "s": 21.948
+    },
+    {
+     "w": "el",
+     "s": 22.277
+    },
+    {
+     "w": "prompt",
+     "s": 22.38
+    },
+    {
+     "w": "y",
+     "s": 22.652
+    },
+    {
+     "w": "poner",
+     "s": 22.709
+    },
+    {
+     "w": "tu",
+     "s": 23.005
+    },
+    {
+     "w": "servicio",
+     "s": 23.118
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 24.848,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 24.948
+    },
+    {
+     "w": "diez",
+     "s": 25.266
+    },
+    {
+     "w": "prompts",
+     "s": 25.493
+    },
+    {
+     "w": "para",
+     "s": 25.868
+    },
+    {
+     "w": "negocios",
+     "s": 26.05
+    },
+    {
+     "w": "gratis",
+     "s": 26.709
+    },
+    {
+     "w": "Comenta",
+     "s": 28.068
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 28.5
+    },
+    {
+     "w": "y",
+     "s": 29.148
+    },
+    {
+     "w": "te",
+     "s": 29.193
+    },
+    {
+     "w": "los",
+     "s": 29.296
+    },
+    {
+     "w": "mando",
+     "s": 29.455
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "pymes-05",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Copia estos tres mensajes de WhatsApp que te escribe la IA para que tus clientes vuelvan.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Cliente perdido",
+     "No vuelve",
+     "Agenda vacía",
+     "Sin tiempo",
+     "WhatsApp"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Copia esto"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Uno, el recordatorio de cita. Dos, el de hace tiempo que no vienes. Y tres, el de gracias con reseña.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "WhatsApp a clientes",
+    "items": [
+     [
+      "recordatorio",
+      "1 · Recordatorio de cita"
+     ],
+     [
+      "vienes",
+      "2 · «Hace tiempo que no vienes»"
+     ],
+     [
+      "gracias",
+      "3 · Gracias + reseña"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: ofertas, presupuestos, y respuestas a reseñas.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "ofertas",
+      "calendario",
+      "Ofertas de temporada"
+     ],
+     [
+      "presupuestos",
+      "grafico",
+      "Presupuestos"
+     ],
+     [
+      "respuestas",
+      "chat",
+      "Respuestas a reseñas"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo dile qué negocio tienes y los adapta.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Escribe un WhatsApp para mi peluquería»",
+    "sello": "Adaptado a ti",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}

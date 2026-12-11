@@ -1,0 +1,89 @@
+{
+ "id": "pymes-15",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme, deja de cerrar el año a ciegas. La IA te hace el resumen del año en dos minutos.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Facturas",
+     "Gastos",
+     "¿Gané dinero?",
+     "Excel",
+     "Diciembre"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Tu año en 2 min"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Le pasas ingresos y gastos, y te dice qué mes fue mejor, qué cliente te da más dinero, y dónde recortar.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Resumen de 2026",
+    "items": [
+     [
+      "mes",
+      "Tu mejor mes"
+     ],
+     [
+      "cliente",
+      "Cliente que más te da"
+     ],
+     [
+      "recortar",
+      "Dónde recortar"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: objetivos para enero, presupuestos, y precios nuevos.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "objetivos",
+      "calendario",
+      "Objetivos de enero"
+     ],
+     [
+      "presupuestos",
+      "grafico",
+      "Presupuestos"
+     ],
+     [
+      "precios",
+      "chat",
+      "Precios nuevos"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y pegar tus números.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Resume mi año con estos números»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}

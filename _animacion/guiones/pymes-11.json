@@ -1,0 +1,89 @@
+{
+ "id": "pymes-11",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Copia estos tres prompts para vender más esta Navidad. La IA te los prepara en un minuto.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Diciembre",
+     "Sin oferta",
+     "¿Qué publico?",
+     "Competencia",
+     "Ventas flojas"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Copia esto"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Uno, la oferta de Navidad. Dos, el post para anunciarla. Y tres, el mensaje para tus clientes de siempre.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Navidad · 3 prompts",
+    "items": [
+     [
+      "oferta",
+      "1 · La oferta de Navidad"
+     ],
+     [
+      "post",
+      "2 · El post para anunciarla"
+     ],
+     [
+      "mensaje",
+      "3 · Mensaje a tus clientes"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: tarjetas regalo, horarios de fiestas, y respuestas rápidas.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "tarjetas",
+      "calendario",
+      "Tarjetas regalo"
+     ],
+     [
+      "horarios",
+      "calendario",
+      "Horario de fiestas"
+     ],
+     [
+      "respuestas",
+      "chat",
+      "Respuestas rápidas"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y decir qué vendes.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Crea una oferta de Navidad para mi tienda»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}

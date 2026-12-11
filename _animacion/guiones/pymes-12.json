@@ -1,0 +1,89 @@
+{
+ "id": "pymes-12",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Casi ningún autónomo usa la IA para preparar una reunión con un cliente. Y es lo que más se nota.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Reunión mañana",
+     "¿Qué le digo?",
+     "Nervios",
+     "Objeciones",
+     "Precio"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "El truco secreto"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Le cuentas el cliente y te prepara las preguntas clave, las objeciones con respuesta, y el resumen para enviar después.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Reunión con cliente",
+    "items": [
+     [
+      "preguntas",
+      "Preguntas clave"
+     ],
+     [
+      "objeciones",
+      "Objeciones con respuesta"
+     ],
+     [
+      "resumen",
+      "Resumen para enviar"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: presupuestos, correos, y seguimiento de clientes.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "presupuestos",
+      "grafico",
+      "Presupuestos"
+     ],
+     [
+      "correos",
+      "chat",
+      "Correos"
+     ],
+     [
+      "seguimiento",
+      "calendario",
+      "Seguimiento"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y contar el caso.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Prepárame la reunión con este cliente»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}

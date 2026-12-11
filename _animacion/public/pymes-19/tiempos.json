@@ -1,0 +1,437 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 34.608,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme, estás perdiendo clientes si tu ficha de Google está vacía. La IA te la deja lista.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Ficha vacía",
+     "Sin fotos",
+     "Sin descripción",
+     "Nadie llama",
+     "La competencia sale antes"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Ficha de Google"
+   },
+   "inicio": 0.4,
+   "dur": 8.016,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.5
+    },
+    {
+     "w": "eres",
+     "s": 0.75
+    },
+    {
+     "w": "autónomo",
+     "s": 0.966
+    },
+    {
+     "w": "o",
+     "s": 1.455
+    },
+    {
+     "w": "tienes",
+     "s": 1.523
+    },
+    {
+     "w": "una",
+     "s": 1.841
+    },
+    {
+     "w": "pyme",
+     "s": 2.023
+    },
+    {
+     "w": "estás",
+     "s": 2.5
+    },
+    {
+     "w": "perdiendo",
+     "s": 2.818
+    },
+    {
+     "w": "clientes",
+     "s": 3.273
+    },
+    {
+     "w": "si",
+     "s": 3.75
+    },
+    {
+     "w": "tu",
+     "s": 3.852
+    },
+    {
+     "w": "ficha",
+     "s": 3.966
+    },
+    {
+     "w": "de",
+     "s": 4.261
+    },
+    {
+     "w": "Google",
+     "s": 4.352
+    },
+    {
+     "w": "está",
+     "s": 4.682
+    },
+    {
+     "w": "vacía",
+     "s": 4.886
+    },
+    {
+     "w": "La",
+     "s": 6.166
+    },
+    {
+     "w": "IA",
+     "s": 6.484
+    },
+    {
+     "w": "te",
+     "s": 6.7
+    },
+    {
+     "w": "la",
+     "s": 6.802
+    },
+    {
+     "w": "deja",
+     "s": 6.905
+    },
+    {
+     "w": "lista",
+     "s": 7.155
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le dices a qué te dedicas y dónde, y te escribe la descripción, los servicios con precio, y las preguntas frecuentes.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Ficha de Google",
+    "items": [
+     [
+      "descripción",
+      "Descripción"
+     ],
+     [
+      "servicios",
+      "Servicios con precio"
+     ],
+     [
+      "preguntas",
+      "Preguntas frecuentes"
+     ]
+    ]
+   },
+   "inicio": 8.696,
+   "dur": 7.008,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 8.796
+    },
+    {
+     "w": "dices",
+     "s": 9.035
+    },
+    {
+     "w": "a",
+     "s": 9.341
+    },
+    {
+     "w": "qué",
+     "s": 9.398
+    },
+    {
+     "w": "te",
+     "s": 9.512
+    },
+    {
+     "w": "dedicas",
+     "s": 9.614
+    },
+    {
+     "w": "y",
+     "s": 10.057
+    },
+    {
+     "w": "dónde",
+     "s": 10.114
+    },
+    {
+     "w": "y",
+     "s": 10.58
+    },
+    {
+     "w": "te",
+     "s": 10.626
+    },
+    {
+     "w": "escribe",
+     "s": 10.728
+    },
+    {
+     "w": "la",
+     "s": 11.114
+    },
+    {
+     "w": "descripción",
+     "s": 11.216
+    },
+    {
+     "w": "los",
+     "s": 11.966
+    },
+    {
+     "w": "servicios",
+     "s": 12.126
+    },
+    {
+     "w": "con",
+     "s": 12.626
+    },
+    {
+     "w": "precio",
+     "s": 12.785
+    },
+    {
+     "w": "y",
+     "s": 13.416
+    },
+    {
+     "w": "las",
+     "s": 13.576
+    },
+    {
+     "w": "preguntas",
+     "s": 13.757
+    },
+    {
+     "w": "frecuentes",
+     "s": 14.246
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: publicaciones semanales, respuestas a reseñas, y textos para fotos.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "publicaciones",
+      "calendario",
+      "Publicaciones semanales"
+     ],
+     [
+      "respuestas",
+      "chat",
+      "Respuestas a reseñas"
+     ],
+     [
+      "fotos",
+      "grafico",
+      "Textos para fotos"
+     ]
+    ]
+   },
+   "inicio": 15.984,
+   "dur": 6.096,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 16.084
+    },
+    {
+     "w": "con",
+     "s": 16.22
+    },
+    {
+     "w": "el",
+     "s": 16.391
+    },
+    {
+     "w": "mismo",
+     "s": 16.482
+    },
+    {
+     "w": "truco",
+     "s": 16.777
+    },
+    {
+     "w": "publicaciones",
+     "s": 17.323
+    },
+    {
+     "w": "semanales",
+     "s": 18.004
+    },
+    {
+     "w": "respuestas",
+     "s": 18.698
+    },
+    {
+     "w": "a",
+     "s": 19.311
+    },
+    {
+     "w": "reseñas",
+     "s": 19.357
+    },
+    {
+     "w": "y",
+     "s": 20.073
+    },
+    {
+     "w": "textos",
+     "s": 20.152
+    },
+    {
+     "w": "para",
+     "s": 20.584
+    },
+    {
+     "w": "fotos",
+     "s": 20.766
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y poner tu negocio.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Escribe la ficha de Google de mi negocio»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 22.36,
+   "dur": 5.28,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 22.46
+    },
+    {
+     "w": "saber",
+     "s": 22.778
+    },
+    {
+     "w": "nada",
+     "s": 23.085
+    },
+    {
+     "w": "técnico",
+     "s": 23.324
+    },
+    {
+     "w": "Solo",
+     "s": 24.728
+    },
+    {
+     "w": "copiar",
+     "s": 25.092
+    },
+    {
+     "w": "el",
+     "s": 25.421
+    },
+    {
+     "w": "prompt",
+     "s": 25.535
+    },
+    {
+     "w": "y",
+     "s": 25.819
+    },
+    {
+     "w": "poner",
+     "s": 25.876
+    },
+    {
+     "w": "tu",
+     "s": 26.16
+    },
+    {
+     "w": "negocio",
+     "s": 26.274
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 27.92,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 28.02
+    },
+    {
+     "w": "diez",
+     "s": 28.338
+    },
+    {
+     "w": "prompts",
+     "s": 28.565
+    },
+    {
+     "w": "para",
+     "s": 28.94
+    },
+    {
+     "w": "negocios",
+     "s": 29.122
+    },
+    {
+     "w": "gratis",
+     "s": 29.781
+    },
+    {
+     "w": "Comenta",
+     "s": 31.14
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 31.572
+    },
+    {
+     "w": "y",
+     "s": 32.22
+    },
+    {
+     "w": "te",
+     "s": 32.265
+    },
+    {
+     "w": "los",
+     "s": 32.368
+    },
+    {
+     "w": "mando",
+     "s": 32.527
+    }
+   ]
+  }
+ ]
+}
