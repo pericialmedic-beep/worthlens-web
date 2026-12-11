@@ -1,0 +1,310 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 20.888,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme y buscas tu primer empleado, este es el error: una oferta de dos líneas.",
+   "visual": {
+    "tipo": "caos",
+    "resultado": "Oferta de empleo lista en 20 s",
+    "items": [
+     "«Se busca ayudante»",
+     "0 candidatos",
+     "Gente que no encaja",
+     "Entrevistas perdidas"
+    ],
+    "ayudante_en": "error",
+    "etiqueta": "Oferta completa"
+   },
+   "inicio": 0.4,
+   "dur": 6.264,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.5
+    },
+    {
+     "w": "eres",
+     "s": 0.746
+    },
+    {
+     "w": "autónomo",
+     "s": 0.958
+    },
+    {
+     "w": "o",
+     "s": 1.449
+    },
+    {
+     "w": "tienes",
+     "s": 1.516
+    },
+    {
+     "w": "una",
+     "s": 1.817
+    },
+    {
+     "w": "pyme",
+     "s": 1.984
+    },
+    {
+     "w": "y",
+     "s": 2.263
+    },
+    {
+     "w": "buscas",
+     "s": 2.33
+    },
+    {
+     "w": "tu",
+     "s": 2.688
+    },
+    {
+     "w": "primer",
+     "s": 2.788
+    },
+    {
+     "w": "empleado",
+     "s": 3.056
+    },
+    {
+     "w": "este",
+     "s": 3.659
+    },
+    {
+     "w": "es",
+     "s": 3.949
+    },
+    {
+     "w": "el",
+     "s": 4.071
+    },
+    {
+     "w": "error",
+     "s": 4.183
+    },
+    {
+     "w": "una",
+     "s": 4.607
+    },
+    {
+     "w": "oferta",
+     "s": 4.763
+    },
+    {
+     "w": "de",
+     "s": 5.087
+    },
+    {
+     "w": "dos",
+     "s": 5.188
+    },
+    {
+     "w": "líneas",
+     "s": 5.377
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "La IA te escribe la oferta completa: tareas, horario y sueldo, y las preguntas para la entrevista.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Tu oferta de empleo",
+    "items": [
+     [
+      "tareas",
+      "Tareas"
+     ],
+     [
+      "horario",
+      "Horario y sueldo"
+     ],
+     [
+      "preguntas",
+      "Preguntas de entrevista"
+     ]
+    ]
+   },
+   "inicio": 6.944,
+   "dur": 6.12,
+   "palabras": [
+    {
+     "w": "La",
+     "s": 7.044
+    },
+    {
+     "w": "IA",
+     "s": 7.334
+    },
+    {
+     "w": "te",
+     "s": 7.535
+    },
+    {
+     "w": "escribe",
+     "s": 7.647
+    },
+    {
+     "w": "la",
+     "s": 8.026
+    },
+    {
+     "w": "oferta",
+     "s": 8.138
+    },
+    {
+     "w": "completa",
+     "s": 8.484
+    },
+    {
+     "w": "tareas",
+     "s": 9.142
+    },
+    {
+     "w": "horario",
+     "s": 9.7
+    },
+    {
+     "w": "y",
+     "s": 10.08
+    },
+    {
+     "w": "sueldo",
+     "s": 10.158
+    },
+    {
+     "w": "y",
+     "s": 10.694
+    },
+    {
+     "w": "las",
+     "s": 10.738
+    },
+    {
+     "w": "preguntas",
+     "s": 10.894
+    },
+    {
+     "w": "para",
+     "s": 11.374
+    },
+    {
+     "w": "la",
+     "s": 11.553
+    },
+    {
+     "w": "entrevista",
+     "s": 11.642
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Solo le dices el puesto y lo que necesitas.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Busco ayudante de cocina, 20 horas a la semana»",
+    "sello": "Sin saber nada técnico",
+    "sello_en": "puesto",
+    "burbuja_en": "necesitas"
+   },
+   "inicio": 13.344,
+   "dur": 3.12,
+   "palabras": [
+    {
+     "w": "Solo",
+     "s": 13.444
+    },
+    {
+     "w": "le",
+     "s": 13.812
+    },
+    {
+     "w": "dices",
+     "s": 13.913
+    },
+    {
+     "w": "el",
+     "s": 14.214
+    },
+    {
+     "w": "puesto",
+     "s": 14.337
+    },
+    {
+     "w": "y",
+     "s": 14.694
+    },
+    {
+     "w": "lo",
+     "s": 14.75
+    },
+    {
+     "w": "que",
+     "s": 14.861
+    },
+    {
+     "w": "necesitas",
+     "s": 14.951
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tienes diez prompts gratis en el enlace de mi perfil.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "MI PERFIL",
+    "etiqueta": "🔗 Enlace en",
+    "regalo": "10 prompts gratis",
+    "palabra_en": "enlace"
+   },
+   "inicio": 16.744,
+   "dur": 3.264,
+   "palabras": [
+    {
+     "w": "Tienes",
+     "s": 16.844
+    },
+    {
+     "w": "diez",
+     "s": 17.19
+    },
+    {
+     "w": "prompts",
+     "s": 17.391
+    },
+    {
+     "w": "gratis",
+     "s": 17.715
+    },
+    {
+     "w": "en",
+     "s": 18.072
+    },
+    {
+     "w": "el",
+     "s": 18.172
+    },
+    {
+     "w": "enlace",
+     "s": 18.261
+    },
+    {
+     "w": "de",
+     "s": 18.607
+    },
+    {
+     "w": "mi",
+     "s": 18.686
+    },
+    {
+     "w": "perfil",
+     "s": 18.797
+    }
+   ]
+  }
+ ]
+}
