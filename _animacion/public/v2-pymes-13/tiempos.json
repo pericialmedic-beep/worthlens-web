@@ -1,0 +1,270 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 17.162,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Tu web no vende por culpa del texto.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Tu web",
+     "NO VENDE"
+    ],
+    "sub": "Arréglalo en 1 minuto 👇",
+    "emoji": "✍️",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 2.664,
+   "palabras": [
+    {
+     "w": "Tu",
+     "s": 0.15
+    },
+    {
+     "w": "web",
+     "s": 0.313
+    },
+    {
+     "w": "no",
+     "s": 0.52
+    },
+    {
+     "w": "vende",
+     "s": 0.639
+    },
+    {
+     "w": "por",
+     "s": 0.922
+    },
+    {
+     "w": "culpa",
+     "s": 1.085
+    },
+    {
+     "w": "del",
+     "s": 1.357
+    },
+    {
+     "w": "texto",
+     "s": 1.498
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pon tu sector y tu ciudad. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Escribe el texto de mi negocio de [sector] en [ciudad]: un título con el beneficio, 3 beneficios, una prueba y una llamada a la acción. Máximo 80 palabras."
+   },
+   "inicio": 2.864,
+   "dur": 5.4,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 2.964
+    },
+    {
+     "w": "este",
+     "s": 3.334
+    },
+    {
+     "w": "prompt",
+     "s": 3.551
+    },
+    {
+     "w": "y",
+     "s": 3.844
+    },
+    {
+     "w": "pon",
+     "s": 3.899
+    },
+    {
+     "w": "tu",
+     "s": 4.105
+    },
+    {
+     "w": "sector",
+     "s": 4.192
+    },
+    {
+     "w": "y",
+     "s": 4.551
+    },
+    {
+     "w": "tu",
+     "s": 4.605
+    },
+    {
+     "w": "ciudad",
+     "s": 4.714
+    },
+    {
+     "w": "Cambia",
+     "s": 5.881
+    },
+    {
+     "w": "lo",
+     "s": 6.273
+    },
+    {
+     "w": "que",
+     "s": 6.371
+    },
+    {
+     "w": "va",
+     "s": 6.479
+    },
+    {
+     "w": "entre",
+     "s": 6.61
+    },
+    {
+     "w": "corchetes",
+     "s": 6.849
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Te da un título que engancha, beneficios claros y un botón que pide la venta.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "título",
+      "Título que engancha"
+     ],
+     [
+      "beneficios",
+      "Beneficios claros"
+     ],
+     [
+      "botón",
+      "Botón que pide la venta"
+     ]
+    ]
+   },
+   "inicio": 8.414,
+   "dur": 4.464,
+   "palabras": [
+    {
+     "w": "Te",
+     "s": 8.514
+    },
+    {
+     "w": "da",
+     "s": 8.666
+    },
+    {
+     "w": "un",
+     "s": 8.786
+    },
+    {
+     "w": "título",
+     "s": 8.905
+    },
+    {
+     "w": "que",
+     "s": 9.21
+    },
+    {
+     "w": "engancha",
+     "s": 9.318
+    },
+    {
+     "w": "beneficios",
+     "s": 9.894
+    },
+    {
+     "w": "claros",
+     "s": 10.438
+    },
+    {
+     "w": "y",
+     "s": 10.829
+    },
+    {
+     "w": "un",
+     "s": 10.927
+    },
+    {
+     "w": "botón",
+     "s": 11.025
+    },
+    {
+     "w": "que",
+     "s": 11.34
+    },
+    {
+     "w": "pide",
+     "s": 11.449
+    },
+    {
+     "w": "la",
+     "s": 11.655
+    },
+    {
+     "w": "venta",
+     "s": 11.742
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta TEXTO si tu web lo necesita.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "TEXTO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 13.028,
+   "dur": 3.384,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 13.128
+    },
+    {
+     "w": "y",
+     "s": 13.791
+    },
+    {
+     "w": "comenta",
+     "s": 13.835
+    },
+    {
+     "w": "TEXTO",
+     "s": 14.215
+    },
+    {
+     "w": "si",
+     "s": 14.552
+    },
+    {
+     "w": "tu",
+     "s": 14.671
+    },
+    {
+     "w": "web",
+     "s": 14.78
+    },
+    {
+     "w": "lo",
+     "s": 14.965
+    },
+    {
+     "w": "necesita",
+     "s": 15.063
+    }
+   ]
+  }
+ ]
+}

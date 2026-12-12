@@ -10,9 +10,9 @@ voice = sys.argv[3] if len(sys.argv) > 3 else "es-ES-XimenaNeural"
 rate = sys.argv[4] if len(sys.argv) > 4 else "+8%"
 os.makedirs(out, exist_ok=True)
 g = json.load(open(guion))
-GAP = 0.28  # pausa natural entre frases (s)
+GAP = float(g.get('gap', 0.28))  # pausa natural entre frases (s)
 async def main():
-    frases, t = [], 0.4
+    frases, t = [], float(g.get('arranque', 0.4))
     parts = []
     for i, f in enumerate(g["frases"]):
         p = f"{out}/f{i}.mp3"

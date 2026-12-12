@@ -1,0 +1,254 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 16.562,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si te piden descuento, no bajes el precio.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "¿Descuento?",
+     "NO BAJES EL PRECIO"
+    ],
+    "sub": "Contesta esto 👇",
+    "emoji": "🙅",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 3.072,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.15
+    },
+    {
+     "w": "te",
+     "s": 0.378
+    },
+    {
+     "w": "piden",
+     "s": 0.487
+    },
+    {
+     "w": "descuento",
+     "s": 0.77
+    },
+    {
+     "w": "no",
+     "s": 1.411
+    },
+    {
+     "w": "bajes",
+     "s": 1.52
+    },
+    {
+     "w": "el",
+     "s": 1.824
+    },
+    {
+     "w": "precio",
+     "s": 1.922
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Pega lo que te ha escrito con este prompt. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Un cliente de mi negocio de [sector] me pide un [X] % de descuento: [pega su mensaje]. Respóndele amable y firme: explica mi valor, no bajes el precio y ofrece una alternativa. Máximo 6 líneas."
+   },
+   "inicio": 3.272,
+   "dur": 5.016,
+   "palabras": [
+    {
+     "w": "Pega",
+     "s": 3.372
+    },
+    {
+     "w": "lo",
+     "s": 3.665
+    },
+    {
+     "w": "que",
+     "s": 3.763
+    },
+    {
+     "w": "te",
+     "s": 3.872
+    },
+    {
+     "w": "ha",
+     "s": 3.97
+    },
+    {
+     "w": "escrito",
+     "s": 4.024
+    },
+    {
+     "w": "con",
+     "s": 4.437
+    },
+    {
+     "w": "este",
+     "s": 4.6
+    },
+    {
+     "w": "prompt",
+     "s": 4.818
+    },
+    {
+     "w": "Cambia",
+     "s": 5.92
+    },
+    {
+     "w": "lo",
+     "s": 6.311
+    },
+    {
+     "w": "que",
+     "s": 6.409
+    },
+    {
+     "w": "va",
+     "s": 6.518
+    },
+    {
+     "w": "entre",
+     "s": 6.648
+    },
+    {
+     "w": "corchetes",
+     "s": 6.887
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Amable, firme, y con una opción que no es un descuento.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "amable",
+      "Amable"
+     ],
+     [
+      "firme",
+      "Firme"
+     ],
+     [
+      "opción",
+      "Una opción, no descuento"
+     ]
+    ]
+   },
+   "inicio": 8.438,
+   "dur": 3.744,
+   "palabras": [
+    {
+     "w": "Amable",
+     "s": 8.538
+    },
+    {
+     "w": "firme",
+     "s": 9.158
+    },
+    {
+     "w": "y",
+     "s": 9.625
+    },
+    {
+     "w": "con",
+     "s": 9.668
+    },
+    {
+     "w": "una",
+     "s": 9.842
+    },
+    {
+     "w": "opción",
+     "s": 10.005
+    },
+    {
+     "w": "que",
+     "s": 10.386
+    },
+    {
+     "w": "no",
+     "s": 10.484
+    },
+    {
+     "w": "es",
+     "s": 10.625
+    },
+    {
+     "w": "un",
+     "s": 10.755
+    },
+    {
+     "w": "descuento",
+     "s": 10.864
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta DESCUENTO si te lo piden a menudo.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "DESCUENTO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 12.332,
+   "dur": 3.48,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 12.432
+    },
+    {
+     "w": "y",
+     "s": 13.106
+    },
+    {
+     "w": "comenta",
+     "s": 13.149
+    },
+    {
+     "w": "DESCUENTO",
+     "s": 13.497
+    },
+    {
+     "w": "si",
+     "s": 13.997
+    },
+    {
+     "w": "te",
+     "s": 14.128
+    },
+    {
+     "w": "lo",
+     "s": 14.215
+    },
+    {
+     "w": "piden",
+     "s": 14.323
+    },
+    {
+     "w": "a",
+     "s": 14.617
+    },
+    {
+     "w": "menudo",
+     "s": 14.66
+    }
+   ]
+  }
+ ]
+}

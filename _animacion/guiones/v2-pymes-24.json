@@ -1,0 +1,65 @@
+{
+ "id": "v2-pymes-24",
+ "base": "pymes-24",
+ "version": "v2 gancho de choque (12-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Para que no te dejen plantado, manda este mensaje.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Adiós a los",
+     "PLANTONES"
+    ],
+    "sub": "Manda este mensaje 👇",
+    "emoji": "📅",
+    "publico": "AUTÓNOMOS Y PYMES"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pon tu sector. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Tengo un negocio de [sector] con citas. Escríbeme 3 WhatsApp cortos y amables: recordatorio el día antes pidiendo confirmar, aviso 2 horas antes y mi norma de cancelación con [X] horas."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Recordatorio el día antes, aviso de última hora y tu norma para cancelar.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "recordatorio",
+      "Recordatorio el día antes"
+     ],
+     [
+      "aviso",
+      "Aviso de última hora"
+     ],
+     [
+      "norma",
+      "Norma para cancelar"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta CITAS si te ha pasado.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "CITAS",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 17.642,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Una ficha de Google vacía te quita clientes.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Ficha de Google vacía",
+     "= MENOS CLIENTES"
+    ],
+    "sub": "Arréglala con esto 👇",
+    "emoji": "📍",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 3.144,
+   "palabras": [
+    {
+     "w": "Una",
+     "s": 0.15
+    },
+    {
+     "w": "ficha",
+     "s": 0.411
+    },
+    {
+     "w": "de",
+     "s": 0.683
+    },
+    {
+     "w": "Google",
+     "s": 0.77
+    },
+    {
+     "w": "vacía",
+     "s": 1.085
+    },
+    {
+     "w": "te",
+     "s": 1.443
+    },
+    {
+     "w": "quita",
+     "s": 1.541
+    },
+    {
+     "w": "clientes",
+     "s": 1.78
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con tu sector y tu ciudad. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Escribe la descripción de mi ficha de Google para mi negocio de [sector] en [ciudad]: 750 caracteres con lo que busca la gente, 5 servicios y 5 preguntas frecuentes con respuesta."
+   },
+   "inicio": 3.344,
+   "dur": 5.28,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 3.444
+    },
+    {
+     "w": "este",
+     "s": 3.814
+    },
+    {
+     "w": "prompt",
+     "s": 4.031
+    },
+    {
+     "w": "con",
+     "s": 4.303
+    },
+    {
+     "w": "tu",
+     "s": 4.477
+    },
+    {
+     "w": "sector",
+     "s": 4.564
+    },
+    {
+     "w": "y",
+     "s": 4.922
+    },
+    {
+     "w": "tu",
+     "s": 4.977
+    },
+    {
+     "w": "ciudad",
+     "s": 5.085
+    },
+    {
+     "w": "Cambia",
+     "s": 6.253
+    },
+    {
+     "w": "lo",
+     "s": 6.644
+    },
+    {
+     "w": "que",
+     "s": 6.742
+    },
+    {
+     "w": "va",
+     "s": 6.851
+    },
+    {
+     "w": "entre",
+     "s": 6.981
+    },
+    {
+     "w": "corchetes",
+     "s": 7.22
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Descripción, servicios y preguntas, con las palabras que busca la gente.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "descripción",
+      "Descripción que posiciona"
+     ],
+     [
+      "servicios",
+      "5 servicios"
+     ],
+     [
+      "preguntas",
+      "5 preguntas frecuentes"
+     ]
+    ]
+   },
+   "inicio": 8.774,
+   "dur": 4.68,
+   "palabras": [
+    {
+     "w": "Descripción",
+     "s": 8.874
+    },
+    {
+     "w": "servicios",
+     "s": 9.798
+    },
+    {
+     "w": "y",
+     "s": 10.32
+    },
+    {
+     "w": "preguntas",
+     "s": 10.374
+    },
+    {
+     "w": "con",
+     "s": 11.07
+    },
+    {
+     "w": "las",
+     "s": 11.233
+    },
+    {
+     "w": "palabras",
+     "s": 11.374
+    },
+    {
+     "w": "que",
+     "s": 11.798
+    },
+    {
+     "w": "busca",
+     "s": 11.896
+    },
+    {
+     "w": "la",
+     "s": 12.178
+    },
+    {
+     "w": "gente",
+     "s": 12.276
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta GOOGLE si la tienes a medias.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "GOOGLE",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 13.604,
+   "dur": 3.288,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 13.704
+    },
+    {
+     "w": "y",
+     "s": 14.378
+    },
+    {
+     "w": "comenta",
+     "s": 14.421
+    },
+    {
+     "w": "GOOGLE",
+     "s": 14.769
+    },
+    {
+     "w": "si",
+     "s": 15.106
+    },
+    {
+     "w": "la",
+     "s": 15.215
+    },
+    {
+     "w": "tienes",
+     "s": 15.324
+    },
+    {
+     "w": "a",
+     "s": 15.628
+    },
+    {
+     "w": "medias",
+     "s": 15.682
+    }
+   ]
+  }
+ ]
+}

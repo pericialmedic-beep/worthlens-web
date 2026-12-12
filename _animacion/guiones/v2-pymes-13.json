@@ -1,0 +1,65 @@
+{
+ "id": "v2-pymes-13",
+ "base": "pymes-13",
+ "version": "v2 gancho de choque (12-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Tu web no vende por culpa del texto.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Tu web",
+     "NO VENDE"
+    ],
+    "sub": "Arréglalo en 1 minuto 👇",
+    "emoji": "✍️",
+    "publico": "AUTÓNOMOS Y PYMES"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pon tu sector y tu ciudad. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Escribe el texto de mi negocio de [sector] en [ciudad]: un título con el beneficio, 3 beneficios, una prueba y una llamada a la acción. Máximo 80 palabras."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Te da un título que engancha, beneficios claros y un botón que pide la venta.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "título",
+      "Título que engancha"
+     ],
+     [
+      "beneficios",
+      "Beneficios claros"
+     ],
+     [
+      "botón",
+      "Botón que pide la venta"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta TEXTO si tu web lo necesita.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "TEXTO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

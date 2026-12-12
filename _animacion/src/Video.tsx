@@ -118,7 +118,9 @@ export const Video: React.FC<VideoProps> = ({tiempos}) => {
           </Sequence>
         );
       })}
-      {fr[0].visual?.resultado ? (
+      {fr[0].visual?.tipo === 'choque' ? (
+        <Subtitulos frases={fr.slice(1)} />
+      ) : fr[0].visual?.resultado ? (
         <>
           <Resultado texto={fr[0].visual.resultado} hasta={fr[0].inicio + fr[0].dur + 0.1} />
           <Subtitulos frases={fr.slice(1)} />
@@ -126,6 +128,8 @@ export const Video: React.FC<VideoProps> = ({tiempos}) => {
       ) : (
         <Subtitulos frases={fr} />
       )}
+      {/* barra de progreso: el vídeo se ve corto y da ganas de acabarlo */}
+      <div style={{position: 'absolute', top: 0, left: 0, height: 14, width: `${Math.min(100, (frame / fps / tiempos.total) * 100)}%`, background: C.coral}} />
       {/* marca */}
       <div style={{position: 'absolute', top: 120, left: 0, right: 0, textAlign: 'center', fontWeight: 600, fontSize: 34, letterSpacing: 4, color: 'rgba(255,248,234,.55)'}}>
         @worthlens.media

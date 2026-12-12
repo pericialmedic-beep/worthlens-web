@@ -1,0 +1,65 @@
+{
+ "id": "v2-pymes-20",
+ "base": "pymes-20",
+ "version": "v2 gancho de choque (12-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Nunca contestes a un cliente enfadado en caliente.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Cliente enfadado",
+     "NO CONTESTES AÚN"
+    ],
+    "sub": "Primero haz esto 👇",
+    "emoji": "😤",
+    "publico": "AUTÓNOMOS Y PYMES"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Pega su mensaje con este prompt. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Este es el mensaje de un cliente enfadado: [pega el mensaje]. Escribe una respuesta tranquila para mi negocio de [sector]: reconoce lo que pasó, pide disculpas y ofrece una solución concreta. Máximo 6 líneas."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Sale tranquila, con disculpa y con una solución.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "tranquila",
+      "Tranquila"
+     ],
+     [
+      "disculpa",
+      "Con disculpa"
+     ],
+     [
+      "solución",
+      "Con una solución"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta CLIENTE si te ha pasado.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "CLIENTE",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

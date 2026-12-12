@@ -1,0 +1,254 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 17.546,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Una oferta de empleo de dos líneas no atrae a nadie.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Oferta de 2 líneas",
+     "= NADIE RESPONDE"
+    ],
+    "sub": "Escríbela así 👇",
+    "emoji": "🙋",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 3.504,
+   "palabras": [
+    {
+     "w": "Una",
+     "s": 0.15
+    },
+    {
+     "w": "oferta",
+     "s": 0.389
+    },
+    {
+     "w": "de",
+     "s": 0.693
+    },
+    {
+     "w": "empleo",
+     "s": 0.802
+    },
+    {
+     "w": "de",
+     "s": 1.128
+    },
+    {
+     "w": "dos",
+     "s": 1.226
+    },
+    {
+     "w": "líneas",
+     "s": 1.411
+    },
+    {
+     "w": "no",
+     "s": 1.802
+    },
+    {
+     "w": "atrae",
+     "s": 1.943
+    },
+    {
+     "w": "a",
+     "s": 2.291
+    },
+    {
+     "w": "nadie",
+     "s": 2.346
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con el puesto y el sueldo. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Escribe una oferta de empleo para [puesto] en mi negocio de [sector] en [ciudad]: tareas, horario, sueldo, requisitos y por qué trabajar con nosotros. Añade 5 preguntas de entrevista."
+   },
+   "inicio": 3.704,
+   "dur": 5.328,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 3.804
+    },
+    {
+     "w": "este",
+     "s": 4.174
+    },
+    {
+     "w": "prompt",
+     "s": 4.391
+    },
+    {
+     "w": "con",
+     "s": 4.663
+    },
+    {
+     "w": "el",
+     "s": 4.815
+    },
+    {
+     "w": "puesto",
+     "s": 4.924
+    },
+    {
+     "w": "y",
+     "s": 5.282
+    },
+    {
+     "w": "el",
+     "s": 5.358
+    },
+    {
+     "w": "sueldo",
+     "s": 5.456
+    },
+    {
+     "w": "Cambia",
+     "s": 6.656
+    },
+    {
+     "w": "lo",
+     "s": 7.047
+    },
+    {
+     "w": "que",
+     "s": 7.145
+    },
+    {
+     "w": "va",
+     "s": 7.254
+    },
+    {
+     "w": "entre",
+     "s": 7.384
+    },
+    {
+     "w": "corchetes",
+     "s": 7.624
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Tareas claras, sueldo visible y las preguntas para la entrevista.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "tareas",
+      "Tareas claras"
+     ],
+     [
+      "sueldo",
+      "Sueldo visible"
+     ],
+     [
+      "preguntas",
+      "Preguntas de entrevista"
+     ]
+    ]
+   },
+   "inicio": 9.182,
+   "dur": 4.128,
+   "palabras": [
+    {
+     "w": "Tareas",
+     "s": 9.282
+    },
+    {
+     "w": "claras",
+     "s": 9.695
+    },
+    {
+     "w": "sueldo",
+     "s": 10.206
+    },
+    {
+     "w": "visible",
+     "s": 10.543
+    },
+    {
+     "w": "y",
+     "s": 10.967
+    },
+    {
+     "w": "las",
+     "s": 11.032
+    },
+    {
+     "w": "preguntas",
+     "s": 11.184
+    },
+    {
+     "w": "para",
+     "s": 11.662
+    },
+    {
+     "w": "la",
+     "s": 11.825
+    },
+    {
+     "w": "entrevista",
+     "s": 11.912
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta EMPLEO si buscas a alguien.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "EMPLEO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 13.46,
+   "dur": 3.336,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 13.56
+    },
+    {
+     "w": "y",
+     "s": 14.212
+    },
+    {
+     "w": "comenta",
+     "s": 14.256
+    },
+    {
+     "w": "EMPLEO",
+     "s": 14.625
+    },
+    {
+     "w": "si",
+     "s": 15.006
+    },
+    {
+     "w": "buscas",
+     "s": 15.147
+    },
+    {
+     "w": "a",
+     "s": 15.517
+    },
+    {
+     "w": "alguien",
+     "s": 15.593
+    }
+   ]
+  }
+ ]
+}

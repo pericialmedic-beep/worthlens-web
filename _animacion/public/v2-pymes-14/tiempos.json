@@ -1,0 +1,238 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 16.394,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "No mandes la felicitación de Navidad de siempre.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Tu felicitación",
+     "ABURRE"
+    ],
+    "sub": "Haz esta en 1 minuto 👇",
+    "emoji": "🎄",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 3.168,
+   "palabras": [
+    {
+     "w": "No",
+     "s": 0.15
+    },
+    {
+     "w": "mandes",
+     "s": 0.411
+    },
+    {
+     "w": "la",
+     "s": 0.726
+    },
+    {
+     "w": "felicitación",
+     "s": 0.835
+    },
+    {
+     "w": "de",
+     "s": 1.443
+    },
+    {
+     "w": "Navidad",
+     "s": 1.52
+    },
+    {
+     "w": "de",
+     "s": 1.867
+    },
+    {
+     "w": "siempre",
+     "s": 1.965
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con el nombre de tu cliente. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Escribe una felicitación de Navidad para [nombre], cliente de mi negocio de [sector] desde [año]. Menciona [algo que hicimos juntos], cercana, sin vender y en menos de 50 palabras."
+   },
+   "inicio": 3.368,
+   "dur": 5.352,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 3.468
+    },
+    {
+     "w": "este",
+     "s": 3.838
+    },
+    {
+     "w": "prompt",
+     "s": 4.055
+    },
+    {
+     "w": "con",
+     "s": 4.348
+    },
+    {
+     "w": "el",
+     "s": 4.501
+    },
+    {
+     "w": "nombre",
+     "s": 4.598
+    },
+    {
+     "w": "de",
+     "s": 4.87
+    },
+    {
+     "w": "tu",
+     "s": 4.968
+    },
+    {
+     "w": "cliente",
+     "s": 5.066
+    },
+    {
+     "w": "Cambia",
+     "s": 6.353
+    },
+    {
+     "w": "lo",
+     "s": 6.744
+    },
+    {
+     "w": "que",
+     "s": 6.842
+    },
+    {
+     "w": "va",
+     "s": 6.951
+    },
+    {
+     "w": "entre",
+     "s": 7.081
+    },
+    {
+     "w": "corchetes",
+     "s": 7.32
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Sale personal, cercana y sin sonar a anuncio.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "personal",
+      "Personal, con su nombre"
+     ],
+     [
+      "cercana",
+      "Cercana"
+     ],
+     [
+      "anuncio",
+      "Sin sonar a anuncio"
+     ]
+    ]
+   },
+   "inicio": 8.87,
+   "dur": 3.456,
+   "palabras": [
+    {
+     "w": "Sale",
+     "s": 8.97
+    },
+    {
+     "w": "personal",
+     "s": 9.34
+    },
+    {
+     "w": "cercana",
+     "s": 9.981
+    },
+    {
+     "w": "y",
+     "s": 10.427
+    },
+    {
+     "w": "sin",
+     "s": 10.492
+    },
+    {
+     "w": "sonar",
+     "s": 10.698
+    },
+    {
+     "w": "a",
+     "s": 10.981
+    },
+    {
+     "w": "anuncio",
+     "s": 11.035
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta NAVIDAD si la vas a mandar.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NAVIDAD",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 12.476,
+   "dur": 3.168,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 12.576
+    },
+    {
+     "w": "y",
+     "s": 13.228
+    },
+    {
+     "w": "comenta",
+     "s": 13.272
+    },
+    {
+     "w": "NAVIDAD",
+     "s": 13.609
+    },
+    {
+     "w": "si",
+     "s": 14.022
+    },
+    {
+     "w": "la",
+     "s": 14.141
+    },
+    {
+     "w": "vas",
+     "s": 14.239
+    },
+    {
+     "w": "a",
+     "s": 14.424
+    },
+    {
+     "w": "mandar",
+     "s": 14.467
+    }
+   ]
+  }
+ ]
+}

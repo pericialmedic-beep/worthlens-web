@@ -1,0 +1,65 @@
+{
+ "id": "v2-pymes-18",
+ "base": "pymes-18",
+ "version": "v2 gancho de choque (12-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Muchos autónomos cobran de menos. Compruébalo en un minuto.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Muchos autónomos",
+     "COBRAN DE MENOS"
+    ],
+    "sub": "Compruébalo ya 👇",
+    "emoji": "💶",
+    "publico": "AUTÓNOMOS Y PYMES"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Pega esto con tus gastos y lo que quieres ganar. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Soy autónomo de [sector]. Mis gastos fijos son [X] € al mes, quiero ganar [Y] € netos y facturo [Z] horas. Calcula mi precio mínimo por hora y un precio justo con margen."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Te da tu precio mínimo, tu precio justo y tu margen real.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "mínimo",
+      "Precio mínimo por hora"
+     ],
+     [
+      "justo",
+      "Precio justo"
+     ],
+     [
+      "margen",
+      "Tu margen real"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta PRECIO si vas a subir tarifas.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "PRECIO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

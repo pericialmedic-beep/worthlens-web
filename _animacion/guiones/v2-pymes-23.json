@@ -1,0 +1,65 @@
+{
+ "id": "v2-pymes-23",
+ "base": "pymes-23",
+ "version": "v2 gancho de choque (12-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si te piden descuento, no bajes el precio.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "¿Descuento?",
+     "NO BAJES EL PRECIO"
+    ],
+    "sub": "Contesta esto 👇",
+    "emoji": "🙅",
+    "publico": "AUTÓNOMOS Y PYMES"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Pega lo que te ha escrito con este prompt. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Un cliente de mi negocio de [sector] me pide un [X] % de descuento: [pega su mensaje]. Respóndele amable y firme: explica mi valor, no bajes el precio y ofrece una alternativa. Máximo 6 líneas."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Amable, firme, y con una opción que no es un descuento.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "amable",
+      "Amable"
+     ],
+     [
+      "firme",
+      "Firme"
+     ],
+     [
+      "opción",
+      "Una opción, no descuento"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta DESCUENTO si te lo piden a menudo.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "DESCUENTO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 16.922,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Cierra el trimestre en un minuto, sin hojas de cálculo.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "El trimestre",
+     "EN 1 MINUTO"
+    ],
+    "sub": "Pega tus facturas 👇",
+    "emoji": "🧾",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 3.6,
+   "palabras": [
+    {
+     "w": "Cierra",
+     "s": 0.15
+    },
+    {
+     "w": "el",
+     "s": 0.585
+    },
+    {
+     "w": "trimestre",
+     "s": 0.704
+    },
+    {
+     "w": "en",
+     "s": 1.161
+    },
+    {
+     "w": "un",
+     "s": 1.27
+    },
+    {
+     "w": "minuto",
+     "s": 1.346
+    },
+    {
+     "w": "sin",
+     "s": 1.878
+    },
+    {
+     "w": "hojas",
+     "s": 2.063
+    },
+    {
+     "w": "de",
+     "s": 2.302
+    },
+    {
+     "w": "cálculo",
+     "s": 2.389
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Pega tus facturas con este prompt. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Te pego las facturas de este trimestre: [pega los datos]. Ordénalas en una tabla con ingresos, gastos e IVA de cada una, dame los totales y el IVA aproximado. Marca lo que falte para mi gestoría."
+   },
+   "inicio": 3.8,
+   "dur": 4.8,
+   "palabras": [
+    {
+     "w": "Pega",
+     "s": 3.9
+    },
+    {
+     "w": "tus",
+     "s": 4.204
+    },
+    {
+     "w": "facturas",
+     "s": 4.357
+    },
+    {
+     "w": "con",
+     "s": 4.791
+    },
+    {
+     "w": "este",
+     "s": 4.943
+    },
+    {
+     "w": "prompt",
+     "s": 5.161
+    },
+    {
+     "w": "Cambia",
+     "s": 6.23
+    },
+    {
+     "w": "lo",
+     "s": 6.622
+    },
+    {
+     "w": "que",
+     "s": 6.72
+    },
+    {
+     "w": "va",
+     "s": 6.828
+    },
+    {
+     "w": "entre",
+     "s": 6.959
+    },
+    {
+     "w": "corchetes",
+     "s": 7.198
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Ingresos, gastos y el IVA aproximado, listo para tu gestoría.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "ingresos",
+      "Ingresos"
+     ],
+     [
+      "gastos",
+      "Gastos"
+     ],
+     [
+      "iva",
+      "IVA aproximado"
+     ]
+    ]
+   },
+   "inicio": 8.75,
+   "dur": 4.32,
+   "palabras": [
+    {
+     "w": "Ingresos",
+     "s": 8.85
+    },
+    {
+     "w": "gastos",
+     "s": 9.578
+    },
+    {
+     "w": "y",
+     "s": 9.991
+    },
+    {
+     "w": "el",
+     "s": 10.067
+    },
+    {
+     "w": "IVA",
+     "s": 10.187
+    },
+    {
+     "w": "aproximado",
+     "s": 10.383
+    },
+    {
+     "w": "listo",
+     "s": 11.122
+    },
+    {
+     "w": "para",
+     "s": 11.404
+    },
+    {
+     "w": "tu",
+     "s": 11.589
+    },
+    {
+     "w": "gestoría",
+     "s": 11.687
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta IVA si lo cierras tú.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "IVA",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 13.22,
+   "dur": 2.952,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 13.32
+    },
+    {
+     "w": "y",
+     "s": 13.983
+    },
+    {
+     "w": "comenta",
+     "s": 14.027
+    },
+    {
+     "w": "IVA",
+     "s": 14.407
+    },
+    {
+     "w": "si",
+     "s": 14.624
+    },
+    {
+     "w": "lo",
+     "s": 14.744
+    },
+    {
+     "w": "cierras",
+     "s": 14.863
+    },
+    {
+     "w": "tú",
+     "s": 15.211
+    }
+   ]
+  }
+ ]
+}

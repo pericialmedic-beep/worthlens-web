@@ -128,7 +128,7 @@ const Checks: React.FC<EP> = ({frase, frases, desde}) => {
     <Entrada desde={desde}>
       <Pos x={540} y={800}>
         <Tarjeta w={860}>
-          <div style={{fontSize: 34, fontWeight: 600, opacity: 0.6}}>Datos del cliente</div>
+          <div style={{fontSize: 34, fontWeight: 600, opacity: 0.6}}>{v.sup ?? 'Datos del cliente'}</div>
           <div style={{fontSize: 52, fontWeight: 700, marginBottom: 22}}>{v.titulo}</div>
           {v.items.map(([clave, txt]: [string, string], i: number) => {
             const en = momento(frase, clave);
@@ -142,7 +142,7 @@ const Checks: React.FC<EP> = ({frase, frases, desde}) => {
           })}
         </Tarjeta>
       </Pos>
-      {t > tSeg - 0.1 && (
+      {frase.palabras.some((w) => /segundos/i.test(w.w)) && t > tSeg - 0.1 && (
         <Pos x={830} y={500} s={pop(t, tSeg - 0.1, fps, 8)} r={8}>
           <div style={{background: C.coral, color: C.cream, border: `6px solid ${C.navy}`, borderRadius: 999, padding: '12px 30px', fontWeight: 700, fontSize: 44, boxShadow: `0 8px 0 ${C.navy}`, whiteSpace: 'nowrap'}}>⏱ en segundos</div>
         </Pos>
@@ -253,7 +253,73 @@ const Cta: React.FC<EP> = ({frase, frases, desde}) => {
   );
 };
 
-const MAPA: Record<string, React.FC<EP>> = {caos: Caos, checks: Checks, tarjetas: Tarjetas, dialogo: Dialogo, cta: Cta};
+
+// ---------- v2: GANCHO DE CHOQUE (visible y legible desde el fotograma 0) ----------
+const Choque: React.FC<EP> = ({frase, desde}) => {
+  const {t, fps} = useT(desde);
+  const v = frase.visual;
+  const lineas: string[] = v.choque;
+  const golpe = interpolate(t, [0, 0.2], [1.12, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2))});
+  const temblor = t < 0.35 ? Math.sin(t * 90) * (0.35 - t) * 30 : 0;
+  const sub = pop(t, 0.55, fps, 10);
+  const emo = pop(t, 0.15, fps, 7);
+  return (
+    <AbsoluteFill style={{background: v.fondo ?? C.sun, overflow: 'hidden'}}>
+      {/* rayos que giran: movimiento desde el primer fotograma */}
+      <AbsoluteFill style={{background: `repeating-conic-gradient(from ${t * 25}deg at 50% 46%, rgba(255,255,255,.22) 0deg 9deg, rgba(255,255,255,0) 9deg 22deg)`}} />
+      <div style={{position: 'absolute', top: 300, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
+        <div style={{background: C.coral, color: C.cream, border: `6px solid ${C.navy}`, borderRadius: 999, padding: '12px 38px', fontWeight: 700, fontSize: 46, letterSpacing: 2, boxShadow: `0 8px 0 ${C.navy}`}}>{v.publico ?? 'AUTÓNOMOS Y PYMES'}</div>
+      </div>
+      <div style={{position: 'absolute', top: 470, left: 40, right: 40, textAlign: 'center', transform: `scale(${golpe}) translateX(${temblor}px) rotate(-2deg)`}}>
+        {lineas.map((l, i) => (
+          <div key={i} style={{fontWeight: 700, fontSize: i === lineas.length - 1 ? (l.length > 12 ? 128 : 150) : (l.length > 15 ? 92 : 112), lineHeight: 1.02, color: i === lineas.length - 1 ? C.cream : C.navy,
+            WebkitTextStroke: i === lineas.length - 1 ? `10px ${C.navy}` : '0', paintOrder: 'stroke fill', textShadow: i === lineas.length - 1 ? `0 12px 0 ${C.navy}` : 'none', marginBottom: 10}}>{l}</div>
+        ))}
+      </div>
+      <div style={{position: 'absolute', top: 1150, left: 0, right: 0, textAlign: 'center', fontSize: 230, transform: `scale(${0.6 + 0.4 * emo}) rotate(${Math.sin(t * 6) * 8}deg)`}}>{v.emoji}</div>
+      <div style={{position: 'absolute', top: 1470, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: Math.min(1, sub), transform: `translateY(${(1 - Math.min(1, sub)) * 40}px)`}}>
+        <div style={{background: C.navy, color: C.sun, borderRadius: 30, padding: '18px 44px', fontWeight: 700, fontSize: 64}}>{v.sub}</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// ---------- v2: PROMPT QUE SE ESCRIBE SOLO (valor legible: invita a pausar y guardar) ----------
+const Prompt: React.FC<EP> = ({frase, frases, desde}) => {
+  const {t, fps} = useT(desde);
+  const v = frase.visual;
+  const txt: string = v.prompt;
+  const ini = frase.inicio + 0.15;
+  const fin = frase.inicio + Math.max(1.2, frase.dur * 0.7);
+  const n = Math.round(interpolate(t, [ini, fin], [0, txt.length], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}));
+  const cursor = Math.floor(t * 3) % 2 === 0;
+  return (
+    <Entrada desde={desde}>
+      <Pos x={540} y={560} s={pop(t, desde, fps, 9)} r={-3}>
+        <div style={{background: C.sun, border: `7px solid ${C.navy}`, borderRadius: 26, padding: '14px 36px', fontWeight: 700, fontSize: 54, color: C.navy, boxShadow: `0 10px 0 ${C.navy}`, whiteSpace: 'nowrap'}}>📋 COPIA ESTE PROMPT</div>
+      </Pos>
+      <div style={{position: 'absolute', top: 650, left: 70, right: 70}}>
+        <Tarjeta w={940} style={{padding: '34px 40px', minHeight: 520}}>
+          <div style={{display: 'flex', gap: 12, marginBottom: 18}}>
+            {[C.coral, C.sun, C.mint].map((c, i) => <div key={i} style={{width: 22, height: 22, borderRadius: 11, background: c, border: `3px solid ${C.navy}`}} />)}
+            <div style={{marginLeft: 14, fontSize: 30, fontWeight: 600, opacity: 0.55}}>ChatGPT · Claude · Gemini</div>
+          </div>
+          <div style={{fontSize: 47, fontWeight: 600, lineHeight: 1.28}}>
+            {txt.slice(0, n).split(/(\[[^\]]*\]?)/).map((seg, i) => (
+              <span key={i} style={seg.startsWith('[') ? {background: C.mint, borderRadius: 10, padding: '0 6px'} : {}}>{seg}</span>
+            ))}
+            <span style={{opacity: cursor ? 1 : 0, color: C.coral}}>▍</span>
+          </div>
+        </Tarjeta>
+      </div>
+      <Pos x={180} y={1500} s={0.6}>
+        <Lumi t={t} boca={boca(t, frases)} brazoD={-120 + Math.sin(t * 5) * 15} />
+      </Pos>
+    </Entrada>
+  );
+};
+
+const MAPA: Record<string, React.FC<EP>> = {caos: Caos, checks: Checks, tarjetas: Tarjetas, dialogo: Dialogo, cta: Cta, choque: Choque, prompt: Prompt};
 
 export const Escena: React.FC<EP> = (p) => {
   const E = MAPA[p.frase.visual?.tipo] ?? Tarjetas;

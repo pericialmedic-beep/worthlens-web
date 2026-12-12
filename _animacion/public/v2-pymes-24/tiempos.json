@@ -1,0 +1,250 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 17.162,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Para que no te dejen plantado, manda este mensaje.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Adiós a los",
+     "PLANTONES"
+    ],
+    "sub": "Manda este mensaje 👇",
+    "emoji": "📅",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 3.36,
+   "palabras": [
+    {
+     "w": "Para",
+     "s": 0.15
+    },
+    {
+     "w": "que",
+     "s": 0.4
+    },
+    {
+     "w": "no",
+     "s": 0.509
+    },
+    {
+     "w": "te",
+     "s": 0.617
+    },
+    {
+     "w": "dejen",
+     "s": 0.715
+    },
+    {
+     "w": "plantado",
+     "s": 0.998
+    },
+    {
+     "w": "manda",
+     "s": 1.563
+    },
+    {
+     "w": "este",
+     "s": 1.846
+    },
+    {
+     "w": "mensaje",
+     "s": 2.063
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pon tu sector. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Tengo un negocio de [sector] con citas. Escríbeme 3 WhatsApp cortos y amables: recordatorio el día antes pidiendo confirmar, aviso 2 horas antes y mi norma de cancelación con [X] horas."
+   },
+   "inicio": 3.56,
+   "dur": 4.896,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 3.66
+    },
+    {
+     "w": "este",
+     "s": 4.04
+    },
+    {
+     "w": "prompt",
+     "s": 4.258
+    },
+    {
+     "w": "y",
+     "s": 4.551
+    },
+    {
+     "w": "pon",
+     "s": 4.606
+    },
+    {
+     "w": "tu",
+     "s": 4.812
+    },
+    {
+     "w": "sector",
+     "s": 4.91
+    },
+    {
+     "w": "Cambia",
+     "s": 6.077
+    },
+    {
+     "w": "lo",
+     "s": 6.469
+    },
+    {
+     "w": "que",
+     "s": 6.567
+    },
+    {
+     "w": "va",
+     "s": 6.675
+    },
+    {
+     "w": "entre",
+     "s": 6.806
+    },
+    {
+     "w": "corchetes",
+     "s": 7.045
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Recordatorio el día antes, aviso de última hora y tu norma para cancelar.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "recordatorio",
+      "Recordatorio el día antes"
+     ],
+     [
+      "aviso",
+      "Aviso de última hora"
+     ],
+     [
+      "norma",
+      "Norma para cancelar"
+     ]
+    ]
+   },
+   "inicio": 8.606,
+   "dur": 4.656,
+   "palabras": [
+    {
+     "w": "Recordatorio",
+     "s": 8.706
+    },
+    {
+     "w": "el",
+     "s": 9.467
+    },
+    {
+     "w": "día",
+     "s": 9.565
+    },
+    {
+     "w": "antes",
+     "s": 9.793
+    },
+    {
+     "w": "aviso",
+     "s": 10.293
+    },
+    {
+     "w": "de",
+     "s": 10.619
+    },
+    {
+     "w": "última",
+     "s": 10.728
+    },
+    {
+     "w": "hora",
+     "s": 11.086
+    },
+    {
+     "w": "y",
+     "s": 11.304
+    },
+    {
+     "w": "tu",
+     "s": 11.369
+    },
+    {
+     "w": "norma",
+     "s": 11.489
+    },
+    {
+     "w": "para",
+     "s": 11.804
+    },
+    {
+     "w": "cancelar",
+     "s": 11.978
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta CITAS si te ha pasado.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "CITAS",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 13.412,
+   "dur": 3.0,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 13.512
+    },
+    {
+     "w": "y",
+     "s": 14.186
+    },
+    {
+     "w": "comenta",
+     "s": 14.229
+    },
+    {
+     "w": "CITAS",
+     "s": 14.588
+    },
+    {
+     "w": "si",
+     "s": 14.903
+    },
+    {
+     "w": "te",
+     "s": 15.001
+    },
+    {
+     "w": "ha",
+     "s": 15.099
+    },
+    {
+     "w": "pasado",
+     "s": 15.153
+    }
+   ]
+  }
+ ]
+}

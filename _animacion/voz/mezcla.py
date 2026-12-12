@@ -17,6 +17,8 @@ for i, f in enumerate(T["frases"]):
     elif tp == "checks": ev += [(momento(f, k), "pop", 0.5) for k, _ in v["items"]]
     elif tp == "tarjetas": ev += [(momento(f, k) - 0.1, "whoosh", 0.35) for k, *_ in v["items"]]
     elif tp == "dialogo": ev += [(momento(f, v["sello_en"]) - 0.1, "pop", 0.6), (momento(f, v["burbuja_en"]) - 0.1, "pop", 0.4), (momento(f, v["burbuja_en"]) + 1.1, "ding", 0.5)]
+    elif tp == "choque": ev += [(0.0, "pop", 0.8), (0.55, "whoosh", 0.4)]
+    elif tp == "prompt": ev += [(f["inicio"] + 0.15 + k * 0.15, "pop", 0.12) for k in range(int(f["dur"] * 0.85 / 0.15))]
     elif tp == "cta": ev += [(f["inicio"] + 0.2, "pop", 0.5), (momento(f, v["palabra_en"]) - 0.1, "ding", 0.7)]
 ins = ["-i", mudo, "-i", f"{d}/voz.wav", "-stream_loop", "-1", "-i", f"{d}/sfx/musica.wav"]
 fl = ["[1]volume=1.0,asplit=2[voz][sc]", "[2]volume=0.22[mus]", "[mus][sc]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=400[duck]"]

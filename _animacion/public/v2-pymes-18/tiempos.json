@@ -1,0 +1,262 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 18.602,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Muchos autónomos cobran de menos. Compruébalo en un minuto.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Muchos autónomos",
+     "COBRAN DE MENOS"
+    ],
+    "sub": "Compruébalo ya 👇",
+    "emoji": "💶",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 4.68,
+   "palabras": [
+    {
+     "w": "Muchos",
+     "s": 0.15
+    },
+    {
+     "w": "autónomos",
+     "s": 0.574
+    },
+    {
+     "w": "cobran",
+     "s": 1.074
+    },
+    {
+     "w": "de",
+     "s": 1.389
+    },
+    {
+     "w": "menos",
+     "s": 1.465
+    },
+    {
+     "w": "Compruébalo",
+     "s": 2.665
+    },
+    {
+     "w": "en",
+     "s": 3.307
+    },
+    {
+     "w": "un",
+     "s": 3.415
+    },
+    {
+     "w": "minuto",
+     "s": 3.491
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Pega esto con tus gastos y lo que quieres ganar. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Soy autónomo de [sector]. Mis gastos fijos son [X] € al mes, quiero ganar [Y] € netos y facturo [Z] horas. Calcula mi precio mínimo por hora y un precio justo con margen."
+   },
+   "inicio": 4.88,
+   "dur": 5.448,
+   "palabras": [
+    {
+     "w": "Pega",
+     "s": 4.98
+    },
+    {
+     "w": "esto",
+     "s": 5.306
+    },
+    {
+     "w": "con",
+     "s": 5.523
+    },
+    {
+     "w": "tus",
+     "s": 5.687
+    },
+    {
+     "w": "gastos",
+     "s": 5.839
+    },
+    {
+     "w": "y",
+     "s": 6.252
+    },
+    {
+     "w": "lo",
+     "s": 6.317
+    },
+    {
+     "w": "que",
+     "s": 6.426
+    },
+    {
+     "w": "quieres",
+     "s": 6.534
+    },
+    {
+     "w": "ganar",
+     "s": 6.828
+    },
+    {
+     "w": "Cambia",
+     "s": 7.952
+    },
+    {
+     "w": "lo",
+     "s": 8.343
+    },
+    {
+     "w": "que",
+     "s": 8.441
+    },
+    {
+     "w": "va",
+     "s": 8.55
+    },
+    {
+     "w": "entre",
+     "s": 8.68
+    },
+    {
+     "w": "corchetes",
+     "s": 8.919
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Te da tu precio mínimo, tu precio justo y tu margen real.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 1 minuto",
+    "items": [
+     [
+      "mínimo",
+      "Precio mínimo por hora"
+     ],
+     [
+      "justo",
+      "Precio justo"
+     ],
+     [
+      "margen",
+      "Tu margen real"
+     ]
+    ]
+   },
+   "inicio": 10.478,
+   "dur": 3.744,
+   "palabras": [
+    {
+     "w": "Te",
+     "s": 10.578
+    },
+    {
+     "w": "da",
+     "s": 10.741
+    },
+    {
+     "w": "tu",
+     "s": 10.85
+    },
+    {
+     "w": "precio",
+     "s": 10.958
+    },
+    {
+     "w": "mínimo",
+     "s": 11.263
+    },
+    {
+     "w": "tu",
+     "s": 11.785
+    },
+    {
+     "w": "precio",
+     "s": 11.893
+    },
+    {
+     "w": "justo",
+     "s": 12.219
+    },
+    {
+     "w": "y",
+     "s": 12.567
+    },
+    {
+     "w": "tu",
+     "s": 12.632
+    },
+    {
+     "w": "margen",
+     "s": 12.752
+    },
+    {
+     "w": "real",
+     "s": 13.089
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta PRECIO si vas a subir tarifas.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "PRECIO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 14.372,
+   "dur": 3.48,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 14.472
+    },
+    {
+     "w": "y",
+     "s": 15.113
+    },
+    {
+     "w": "comenta",
+     "s": 15.157
+    },
+    {
+     "w": "PRECIO",
+     "s": 15.526
+    },
+    {
+     "w": "si",
+     "s": 15.863
+    },
+    {
+     "w": "vas",
+     "s": 15.994
+    },
+    {
+     "w": "a",
+     "s": 16.189
+    },
+    {
+     "w": "subir",
+     "s": 16.255
+    },
+    {
+     "w": "tarifas",
+     "s": 16.559
+    }
+   ]
+  }
+ ]
+}
