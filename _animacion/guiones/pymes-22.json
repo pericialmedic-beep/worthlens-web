@@ -1,0 +1,67 @@
+{
+ "id": "pymes-22",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "formato": "Error común",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme y buscas tu primer empleado, este es el error: una oferta de dos líneas.",
+   "visual": {
+    "tipo": "caos",
+    "resultado": "Oferta de empleo lista en 20 s",
+    "items": [
+     "«Se busca ayudante»",
+     "0 candidatos",
+     "Gente que no encaja",
+     "Entrevistas perdidas"
+    ],
+    "ayudante_en": "error",
+    "etiqueta": "Oferta completa"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "La IA te escribe la oferta completa: tareas, horario y sueldo, y las preguntas para la entrevista.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Tu oferta de empleo",
+    "items": [
+     [
+      "tareas",
+      "Tareas"
+     ],
+     [
+      "horario",
+      "Horario y sueldo"
+     ],
+     [
+      "preguntas",
+      "Preguntas de entrevista"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Solo le dices el puesto y lo que necesitas.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Busco ayudante de cocina, 20 horas a la semana»",
+    "sello": "Sin saber nada técnico",
+    "sello_en": "puesto",
+    "burbuja_en": "necesitas"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tienes diez prompts gratis en el enlace de mi perfil.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "MI PERFIL",
+    "etiqueta": "🔗 Enlace en",
+    "regalo": "10 prompts gratis",
+    "palabra_en": "enlace"
+   }
+  }
+ ]
+}

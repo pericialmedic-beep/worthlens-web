@@ -1,0 +1,89 @@
+{
+ "id": "pymes-06",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Casi ningún autónomo usa este truco: la IA te prepara los posts de todo el mes en cinco minutos.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Sin ideas",
+     "¿Qué publico?",
+     "Domingo noche",
+     "Cero posts",
+     "Instagram"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Un mes en 5 min"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Le dices qué vendes y a quién, y te da treinta ideas, los textos, y los hashtags.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Posts de diciembre",
+    "items": [
+     [
+      "ideas",
+      "30 ideas de posts"
+     ],
+     [
+      "textos",
+      "Textos listos"
+     ],
+     [
+      "hashtags",
+      "Hashtags de tu zona"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y también te ayuda con correos, ofertas, y respuestas a clientes.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "correos",
+      "chat",
+      "Correos a clientes"
+     ],
+     [
+      "ofertas",
+      "calendario",
+      "Ofertas de temporada"
+     ],
+     [
+      "respuestas",
+      "chat",
+      "Respuestas rápidas"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y decir qué vendes.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Dame 30 ideas de posts para mi tienda»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}

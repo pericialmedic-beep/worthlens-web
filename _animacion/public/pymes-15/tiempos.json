@@ -1,0 +1,437 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 32.688,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme, deja de cerrar el año a ciegas. La IA te hace el resumen del año en dos minutos.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Facturas",
+     "Gastos",
+     "¿Gané dinero?",
+     "Excel",
+     "Diciembre"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Tu año en 2 min"
+   },
+   "inicio": 0.4,
+   "dur": 7.752,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.5
+    },
+    {
+     "w": "eres",
+     "s": 0.761
+    },
+    {
+     "w": "autónomo",
+     "s": 0.966
+    },
+    {
+     "w": "o",
+     "s": 1.466
+    },
+    {
+     "w": "tienes",
+     "s": 1.534
+    },
+    {
+     "w": "una",
+     "s": 1.852
+    },
+    {
+     "w": "pyme",
+     "s": 2.023
+    },
+    {
+     "w": "deja",
+     "s": 2.466
+    },
+    {
+     "w": "de",
+     "s": 2.716
+    },
+    {
+     "w": "cerrar",
+     "s": 2.83
+    },
+    {
+     "w": "el",
+     "s": 3.125
+    },
+    {
+     "w": "año",
+     "s": 3.239
+    },
+    {
+     "w": "a",
+     "s": 3.455
+    },
+    {
+     "w": "ciegas",
+     "s": 3.511
+    },
+    {
+     "w": "La",
+     "s": 4.825
+    },
+    {
+     "w": "IA",
+     "s": 5.086
+    },
+    {
+     "w": "te",
+     "s": 5.291
+    },
+    {
+     "w": "hace",
+     "s": 5.416
+    },
+    {
+     "w": "el",
+     "s": 5.598
+    },
+    {
+     "w": "resumen",
+     "s": 5.7
+    },
+    {
+     "w": "del",
+     "s": 6.109
+    },
+    {
+     "w": "año",
+     "s": 6.257
+    },
+    {
+     "w": "en",
+     "s": 6.495
+    },
+    {
+     "w": "dos",
+     "s": 6.609
+    },
+    {
+     "w": "minutos",
+     "s": 6.768
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le pasas ingresos y gastos, y te dice qué mes fue mejor, qué cliente te da más dinero, y dónde recortar.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Resumen de 2026",
+    "items": [
+     [
+      "mes",
+      "Tu mejor mes"
+     ],
+     [
+      "cliente",
+      "Cliente que más te da"
+     ],
+     [
+      "recortar",
+      "Dónde recortar"
+     ]
+    ]
+   },
+   "inicio": 8.432,
+   "dur": 6.312,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 8.532
+    },
+    {
+     "w": "pasas",
+     "s": 8.771
+    },
+    {
+     "w": "ingresos",
+     "s": 9.089
+    },
+    {
+     "w": "y",
+     "s": 9.555
+    },
+    {
+     "w": "gastos",
+     "s": 9.612
+    },
+    {
+     "w": "y",
+     "s": 10.225
+    },
+    {
+     "w": "te",
+     "s": 10.316
+    },
+    {
+     "w": "dice",
+     "s": 10.43
+    },
+    {
+     "w": "qué",
+     "s": 10.691
+    },
+    {
+     "w": "mes",
+     "s": 10.793
+    },
+    {
+     "w": "fue",
+     "s": 10.987
+    },
+    {
+     "w": "mejor",
+     "s": 11.123
+    },
+    {
+     "w": "qué",
+     "s": 11.646
+    },
+    {
+     "w": "cliente",
+     "s": 11.771
+    },
+    {
+     "w": "te",
+     "s": 12.191
+    },
+    {
+     "w": "da",
+     "s": 12.293
+    },
+    {
+     "w": "más",
+     "s": 12.396
+    },
+    {
+     "w": "dinero",
+     "s": 12.577
+    },
+    {
+     "w": "y",
+     "s": 13.077
+    },
+    {
+     "w": "dónde",
+     "s": 13.134
+    },
+    {
+     "w": "recortar",
+     "s": 13.384
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: objetivos para enero, presupuestos, y precios nuevos.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "objetivos",
+      "calendario",
+      "Objetivos de enero"
+     ],
+     [
+      "presupuestos",
+      "grafico",
+      "Presupuestos"
+     ],
+     [
+      "precios",
+      "chat",
+      "Precios nuevos"
+     ]
+    ]
+   },
+   "inicio": 15.024,
+   "dur": 5.136,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 15.124
+    },
+    {
+     "w": "con",
+     "s": 15.272
+    },
+    {
+     "w": "el",
+     "s": 15.442
+    },
+    {
+     "w": "mismo",
+     "s": 15.533
+    },
+    {
+     "w": "truco",
+     "s": 15.84
+    },
+    {
+     "w": "objetivos",
+     "s": 16.351
+    },
+    {
+     "w": "para",
+     "s": 16.908
+    },
+    {
+     "w": "enero",
+     "s": 17.101
+    },
+    {
+     "w": "presupuestos",
+     "s": 17.544
+    },
+    {
+     "w": "y",
+     "s": 18.385
+    },
+    {
+     "w": "precios",
+     "s": 18.465
+    },
+    {
+     "w": "nuevos",
+     "s": 18.851
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y pegar tus números.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Resume mi año con estos números»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 20.44,
+   "dur": 5.28,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 20.54
+    },
+    {
+     "w": "saber",
+     "s": 20.858
+    },
+    {
+     "w": "nada",
+     "s": 21.165
+    },
+    {
+     "w": "técnico",
+     "s": 21.404
+    },
+    {
+     "w": "Solo",
+     "s": 22.808
+    },
+    {
+     "w": "copiar",
+     "s": 23.172
+    },
+    {
+     "w": "el",
+     "s": 23.501
+    },
+    {
+     "w": "prompt",
+     "s": 23.615
+    },
+    {
+     "w": "y",
+     "s": 23.888
+    },
+    {
+     "w": "pegar",
+     "s": 23.945
+    },
+    {
+     "w": "tus",
+     "s": 24.229
+    },
+    {
+     "w": "números",
+     "s": 24.388
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 26.0,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 26.1
+    },
+    {
+     "w": "diez",
+     "s": 26.418
+    },
+    {
+     "w": "prompts",
+     "s": 26.645
+    },
+    {
+     "w": "para",
+     "s": 27.02
+    },
+    {
+     "w": "negocios",
+     "s": 27.202
+    },
+    {
+     "w": "gratis",
+     "s": 27.861
+    },
+    {
+     "w": "Comenta",
+     "s": 29.22
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 29.652
+    },
+    {
+     "w": "y",
+     "s": 30.3
+    },
+    {
+     "w": "te",
+     "s": 30.345
+    },
+    {
+     "w": "los",
+     "s": 30.448
+    },
+    {
+     "w": "mando",
+     "s": 30.607
+    }
+   ]
+  }
+ ]
+}

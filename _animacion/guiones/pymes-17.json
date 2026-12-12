@@ -1,0 +1,89 @@
+{
+ "id": "pymes-17",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme, prepara ya tus objetivos de enero. La IA te hace el plan del mes en un minuto.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Enero",
+     "Cuesta arriba",
+     "Sin plan",
+     "Pocas ventas",
+     "¿Por dónde empiezo?"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Plan de enero"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Le dices cuánto quieres facturar, y te da el objetivo semanal, las acciones de cada día, y la oferta para arrancar.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Plan de enero",
+    "items": [
+     [
+      "semanal",
+      "Objetivo semanal"
+     ],
+     [
+      "acciones",
+      "Acciones de cada día"
+     ],
+     [
+      "oferta",
+      "Oferta para arrancar"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: posts, mensajes a clientes, y presupuestos.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "posts",
+      "calendario",
+      "Posts de enero"
+     ],
+     [
+      "mensajes",
+      "chat",
+      "Mensajes a clientes"
+     ],
+     [
+      "presupuestos",
+      "grafico",
+      "Presupuestos"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y poner tu objetivo.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Hazme el plan de enero para facturar más»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}

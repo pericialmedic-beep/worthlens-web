@@ -1,0 +1,302 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 20.312,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme y llega el trimestre, deja de cerrarlo a ciegas. La IA te lo ordena.",
+   "visual": {
+    "tipo": "caos",
+    "resultado": "Tu trimestre claro en 1 minuto",
+    "items": [
+     "Facturas sueltas",
+     "¿Cuánto IVA?",
+     "Tickets perdidos",
+     "La gestoría esperando"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Trimestre ordenado"
+   },
+   "inicio": 0.4,
+   "dur": 7.032,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.5
+    },
+    {
+     "w": "eres",
+     "s": 0.746
+    },
+    {
+     "w": "autónomo",
+     "s": 0.946
+    },
+    {
+     "w": "o",
+     "s": 1.438
+    },
+    {
+     "w": "tienes",
+     "s": 1.504
+    },
+    {
+     "w": "una",
+     "s": 1.806
+    },
+    {
+     "w": "pyme",
+     "s": 1.973
+    },
+    {
+     "w": "y",
+     "s": 2.252
+    },
+    {
+     "w": "llega",
+     "s": 2.319
+    },
+    {
+     "w": "el",
+     "s": 2.587
+    },
+    {
+     "w": "trimestre",
+     "s": 2.688
+    },
+    {
+     "w": "deja",
+     "s": 3.335
+    },
+    {
+     "w": "de",
+     "s": 3.58
+    },
+    {
+     "w": "cerrarlo",
+     "s": 3.692
+    },
+    {
+     "w": "a",
+     "s": 4.105
+    },
+    {
+     "w": "ciegas",
+     "s": 4.161
+    },
+    {
+     "w": "La",
+     "s": 5.461
+    },
+    {
+     "w": "IA",
+     "s": 5.751
+    },
+    {
+     "w": "te",
+     "s": 5.963
+    },
+    {
+     "w": "lo",
+     "s": 6.064
+    },
+    {
+     "w": "ordena",
+     "s": 6.175
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le pegas las facturas y te saca lo ingresado, lo gastado y el IVA aproximado.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Tu trimestre",
+    "items": [
+     [
+      "ingresado",
+      "Ingresos"
+     ],
+     [
+      "gastado",
+      "Gastos"
+     ],
+     [
+      "iva",
+      "IVA aproximado"
+     ]
+    ]
+   },
+   "inicio": 7.712,
+   "dur": 4.848,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 7.812
+    },
+    {
+     "w": "pegas",
+     "s": 8.024
+    },
+    {
+     "w": "las",
+     "s": 8.303
+    },
+    {
+     "w": "facturas",
+     "s": 8.482
+    },
+    {
+     "w": "y",
+     "s": 8.962
+    },
+    {
+     "w": "te",
+     "s": 9.017
+    },
+    {
+     "w": "saca",
+     "s": 9.118
+    },
+    {
+     "w": "lo",
+     "s": 9.375
+    },
+    {
+     "w": "ingresado",
+     "s": 9.475
+    },
+    {
+     "w": "lo",
+     "s": 10.122
+    },
+    {
+     "w": "gastado",
+     "s": 10.223
+    },
+    {
+     "w": "y",
+     "s": 10.669
+    },
+    {
+     "w": "el",
+     "s": 10.758
+    },
+    {
+     "w": "IVA",
+     "s": 10.881
+    },
+    {
+     "w": "aproximado",
+     "s": 11.082
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Y se lo mandas a tu gestoría ya ordenado.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Ordena estas facturas en ingresos, gastos e IVA»",
+    "sello": "Listo para la gestoría",
+    "sello_en": "gestoría",
+    "burbuja_en": "mandas"
+   },
+   "inicio": 12.84,
+   "dur": 3.048,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 12.94
+    },
+    {
+     "w": "se",
+     "s": 13.085
+    },
+    {
+     "w": "lo",
+     "s": 13.208
+    },
+    {
+     "w": "mandas",
+     "s": 13.308
+    },
+    {
+     "w": "a",
+     "s": 13.665
+    },
+    {
+     "w": "tu",
+     "s": 13.732
+    },
+    {
+     "w": "gestoría",
+     "s": 13.844
+    },
+    {
+     "w": "ya",
+     "s": 14.369
+    },
+    {
+     "w": "ordenado",
+     "s": 14.525
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tienes diez prompts gratis en el enlace de mi perfil.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "MI PERFIL",
+    "etiqueta": "🔗 Enlace en",
+    "regalo": "10 prompts gratis",
+    "palabra_en": "enlace"
+   },
+   "inicio": 16.168,
+   "dur": 3.264,
+   "palabras": [
+    {
+     "w": "Tienes",
+     "s": 16.268
+    },
+    {
+     "w": "diez",
+     "s": 16.614
+    },
+    {
+     "w": "prompts",
+     "s": 16.815
+    },
+    {
+     "w": "gratis",
+     "s": 17.139
+    },
+    {
+     "w": "en",
+     "s": 17.496
+    },
+    {
+     "w": "el",
+     "s": 17.596
+    },
+    {
+     "w": "enlace",
+     "s": 17.685
+    },
+    {
+     "w": "de",
+     "s": 18.031
+    },
+    {
+     "w": "mi",
+     "s": 18.11
+    },
+    {
+     "w": "perfil",
+     "s": 18.221
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "pymes-16",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme, esto te ahorra horas: la IA convierte una nota de voz en un presupuesto listo.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Nota de voz",
+     "En la furgoneta",
+     "Sin ordenador",
+     "Presupuesto",
+     "Cliente esperando"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "De voz a presupuesto"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Le dictas el trabajo, y te devuelve las partidas ordenadas, el precio total, y el mensaje para enviarlo.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Presupuesto dictado",
+    "items": [
+     [
+      "partidas",
+      "Partidas ordenadas"
+     ],
+     [
+      "precio",
+      "Precio total"
+     ],
+     [
+      "mensaje",
+      "Mensaje para enviar"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: correos, recordatorios, y respuestas a clientes.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "correos",
+      "chat",
+      "Correos"
+     ],
+     [
+      "recordatorios",
+      "calendario",
+      "Recordatorios"
+     ],
+     [
+      "respuestas",
+      "chat",
+      "Respuestas a clientes"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo hablar al móvil y pegar el texto.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Convierte esta nota en un presupuesto»",
+    "sello": "Habla y listo",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}
