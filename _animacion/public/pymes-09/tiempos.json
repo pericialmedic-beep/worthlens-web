@@ -1,0 +1,417 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 30.768,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Qué pasa si le das a la IA todas tus reseñas de Google? Te dice lo que tus clientes no te cuentan.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "87 reseñas",
+     "Quejas",
+     "Estrellas",
+     "¿Qué falla?",
+     "Google"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "¿Qué pasa si…?"
+   },
+   "inicio": 0.4,
+   "dur": 6.432,
+   "palabras": [
+    {
+     "w": "Qué",
+     "s": 0.5
+    },
+    {
+     "w": "pasa",
+     "s": 0.67
+    },
+    {
+     "w": "si",
+     "s": 0.92
+    },
+    {
+     "w": "le",
+     "s": 1.045
+    },
+    {
+     "w": "das",
+     "s": 1.148
+    },
+    {
+     "w": "a",
+     "s": 1.352
+    },
+    {
+     "w": "la",
+     "s": 1.398
+    },
+    {
+     "w": "IA",
+     "s": 1.557
+    },
+    {
+     "w": "todas",
+     "s": 1.773
+    },
+    {
+     "w": "tus",
+     "s": 2.057
+    },
+    {
+     "w": "reseñas",
+     "s": 2.216
+    },
+    {
+     "w": "de",
+     "s": 2.659
+    },
+    {
+     "w": "Google",
+     "s": 2.739
+    },
+    {
+     "w": "Te",
+     "s": 3.973
+    },
+    {
+     "w": "dice",
+     "s": 4.143
+    },
+    {
+     "w": "lo",
+     "s": 4.393
+    },
+    {
+     "w": "que",
+     "s": 4.495
+    },
+    {
+     "w": "tus",
+     "s": 4.609
+    },
+    {
+     "w": "clientes",
+     "s": 4.78
+    },
+    {
+     "w": "no",
+     "s": 5.268
+    },
+    {
+     "w": "te",
+     "s": 5.405
+    },
+    {
+     "w": "cuentan",
+     "s": 5.507
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Las pegas todas y te resume las quejas que más se repiten, lo que más gusta, y qué mejorar primero.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Tus reseñas, resumidas",
+    "items": [
+     [
+      "quejas",
+      "Quejas que se repiten"
+     ],
+     [
+      "gusta",
+      "Lo que más gusta"
+     ],
+     [
+      "mejorar",
+      "Qué mejorar primero"
+     ]
+    ]
+   },
+   "inicio": 7.112,
+   "dur": 5.76,
+   "palabras": [
+    {
+     "w": "Las",
+     "s": 7.212
+    },
+    {
+     "w": "pegas",
+     "s": 7.519
+    },
+    {
+     "w": "todas",
+     "s": 7.814
+    },
+    {
+     "w": "y",
+     "s": 8.121
+    },
+    {
+     "w": "te",
+     "s": 8.178
+    },
+    {
+     "w": "resume",
+     "s": 8.28
+    },
+    {
+     "w": "las",
+     "s": 8.667
+    },
+    {
+     "w": "quejas",
+     "s": 8.848
+    },
+    {
+     "w": "que",
+     "s": 9.178
+    },
+    {
+     "w": "más",
+     "s": 9.28
+    },
+    {
+     "w": "se",
+     "s": 9.451
+    },
+    {
+     "w": "repiten",
+     "s": 9.542
+    },
+    {
+     "w": "lo",
+     "s": 10.155
+    },
+    {
+     "w": "que",
+     "s": 10.269
+    },
+    {
+     "w": "más",
+     "s": 10.382
+    },
+    {
+     "w": "gusta",
+     "s": 10.553
+    },
+    {
+     "w": "y",
+     "s": 11.064
+    },
+    {
+     "w": "qué",
+     "s": 11.121
+    },
+    {
+     "w": "mejorar",
+     "s": 11.235
+    },
+    {
+     "w": "primero",
+     "s": 11.61
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: contesta reseñas, prepara ofertas, y escribe tus posts.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "contesta",
+      "chat",
+      "Respuestas a reseñas"
+     ],
+     [
+      "ofertas",
+      "calendario",
+      "Ofertas"
+     ],
+     [
+      "posts",
+      "grafico",
+      "Posts de la semana"
+     ]
+    ]
+   },
+   "inicio": 13.152,
+   "dur": 5.376,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 13.252
+    },
+    {
+     "w": "con",
+     "s": 13.4
+    },
+    {
+     "w": "el",
+     "s": 13.57
+    },
+    {
+     "w": "mismo",
+     "s": 13.661
+    },
+    {
+     "w": "truco",
+     "s": 13.957
+    },
+    {
+     "w": "contesta",
+     "s": 14.434
+    },
+    {
+     "w": "reseñas",
+     "s": 14.9
+    },
+    {
+     "w": "prepara",
+     "s": 15.57
+    },
+    {
+     "w": "ofertas",
+     "s": 15.934
+    },
+    {
+     "w": "y",
+     "s": 16.559
+    },
+    {
+     "w": "escribe",
+     "s": 16.661
+    },
+    {
+     "w": "tus",
+     "s": 17.07
+    },
+    {
+     "w": "posts",
+     "s": 17.241
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar y pegar tus reseñas.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Resume estas reseñas y dime qué mejorar»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 18.808,
+   "dur": 4.992,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 18.908
+    },
+    {
+     "w": "saber",
+     "s": 19.226
+    },
+    {
+     "w": "nada",
+     "s": 19.533
+    },
+    {
+     "w": "técnico",
+     "s": 19.772
+    },
+    {
+     "w": "Solo",
+     "s": 21.176
+    },
+    {
+     "w": "copiar",
+     "s": 21.54
+    },
+    {
+     "w": "y",
+     "s": 21.903
+    },
+    {
+     "w": "pegar",
+     "s": 21.96
+    },
+    {
+     "w": "tus",
+     "s": 22.256
+    },
+    {
+     "w": "reseñas",
+     "s": 22.415
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 24.08,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 24.18
+    },
+    {
+     "w": "diez",
+     "s": 24.498
+    },
+    {
+     "w": "prompts",
+     "s": 24.725
+    },
+    {
+     "w": "para",
+     "s": 25.1
+    },
+    {
+     "w": "negocios",
+     "s": 25.282
+    },
+    {
+     "w": "gratis",
+     "s": 25.941
+    },
+    {
+     "w": "Comenta",
+     "s": 27.3
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 27.732
+    },
+    {
+     "w": "y",
+     "s": 28.38
+    },
+    {
+     "w": "te",
+     "s": 28.425
+    },
+    {
+     "w": "los",
+     "s": 28.528
+    },
+    {
+     "w": "mando",
+     "s": 28.687
+    }
+   ]
+  }
+ ]
+}

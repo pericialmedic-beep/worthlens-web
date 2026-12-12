@@ -1,0 +1,89 @@
+{
+ "id": "principiantes-03",
+ "producto": "IA para Todos (Y108656374M) vía /chuleta-prompts/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Y si la IA te explicara cualquier papel como si tuvieras diez años? Contratos, facturas, cartas de Hacienda.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Contrato",
+     "Letra pequeña",
+     "Hacienda",
+     "Factura luz",
+     "¿Qué pone?"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Explícamelo fácil"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Le pegas el texto y te da un resumen corto, lo importante que debes vigilar, y qué tienes que hacer.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Carta de Hacienda",
+    "items": [
+     [
+      "resumen",
+      "Resumen en 3 líneas"
+     ],
+     [
+      "vigilar",
+      "Lo que debes vigilar"
+     ],
+     [
+      "hacer",
+      "Qué tienes que hacer"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Funciona con contratos, con facturas, y con cualquier documento largo.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "contratos",
+      "grafico",
+      "Contratos claros"
+     ],
+     [
+      "facturas",
+      "calendario",
+      "Facturas explicadas"
+     ],
+     [
+      "documento",
+      "chat",
+      "Documentos largos"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "No hace falta saber nada técnico. Solo copiar el texto y pedirlo así.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Explícamelo como si tuviera 10 años»",
+    "sello": "Una sola frase",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo quince prompts como este, gratis. Comenta PROMPTS, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "PROMPTS",
+    "regalo": "15 prompts como este",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}

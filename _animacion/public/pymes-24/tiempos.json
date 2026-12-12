@@ -1,0 +1,306 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 19.784,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme y te dejan plantado en las citas, esto lo arregla en un minuto.",
+   "visual": {
+    "tipo": "caos",
+    "resultado": "Menos citas perdidas, en 1 minuto",
+    "items": [
+     "Cliente que no viene",
+     "Hueco vacío",
+     "Hora perdida",
+     "Dinero perdido"
+    ],
+    "ayudante_en": "arregla",
+    "etiqueta": "Recordatorios listos"
+   },
+   "inicio": 0.4,
+   "dur": 5.832,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.5
+    },
+    {
+     "w": "eres",
+     "s": 0.75
+    },
+    {
+     "w": "autónomo",
+     "s": 0.955
+    },
+    {
+     "w": "o",
+     "s": 1.455
+    },
+    {
+     "w": "tienes",
+     "s": 1.523
+    },
+    {
+     "w": "una",
+     "s": 1.83
+    },
+    {
+     "w": "pyme",
+     "s": 1.989
+    },
+    {
+     "w": "y",
+     "s": 2.295
+    },
+    {
+     "w": "te",
+     "s": 2.364
+    },
+    {
+     "w": "dejan",
+     "s": 2.477
+    },
+    {
+     "w": "plantado",
+     "s": 2.773
+    },
+    {
+     "w": "en",
+     "s": 3.216
+    },
+    {
+     "w": "las",
+     "s": 3.284
+    },
+    {
+     "w": "citas",
+     "s": 3.455
+    },
+    {
+     "w": "esto",
+     "s": 4.011
+    },
+    {
+     "w": "lo",
+     "s": 4.273
+    },
+    {
+     "w": "arregla",
+     "s": 4.375
+    },
+    {
+     "w": "en",
+     "s": 4.75
+    },
+    {
+     "w": "un",
+     "s": 4.875
+    },
+    {
+     "w": "minuto",
+     "s": 4.955
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "La IA te escribe el recordatorio del día antes, el aviso de última hora y la norma para cancelar.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Adiós a los plantones",
+    "items": [
+     [
+      "antes",
+      "Recordatorio el día antes"
+     ],
+     [
+      "aviso",
+      "Aviso de última hora"
+     ],
+     [
+      "norma",
+      "Norma para cancelar"
+     ]
+    ]
+   },
+   "inicio": 6.512,
+   "dur": 5.88,
+   "palabras": [
+    {
+     "w": "La",
+     "s": 6.612
+    },
+    {
+     "w": "IA",
+     "s": 6.885
+    },
+    {
+     "w": "te",
+     "s": 7.078
+    },
+    {
+     "w": "escribe",
+     "s": 7.192
+    },
+    {
+     "w": "el",
+     "s": 7.601
+    },
+    {
+     "w": "recordatorio",
+     "s": 7.703
+    },
+    {
+     "w": "del",
+     "s": 8.317
+    },
+    {
+     "w": "día",
+     "s": 8.464
+    },
+    {
+     "w": "antes",
+     "s": 8.703
+    },
+    {
+     "w": "el",
+     "s": 9.226
+    },
+    {
+     "w": "aviso",
+     "s": 9.373
+    },
+    {
+     "w": "de",
+     "s": 9.657
+    },
+    {
+     "w": "última",
+     "s": 9.771
+    },
+    {
+     "w": "hora",
+     "s": 10.146
+    },
+    {
+     "w": "y",
+     "s": 10.396
+    },
+    {
+     "w": "la",
+     "s": 10.453
+    },
+    {
+     "w": "norma",
+     "s": 10.567
+    },
+    {
+     "w": "para",
+     "s": 10.873
+    },
+    {
+     "w": "cancelar",
+     "s": 11.055
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Lo copias en tu WhatsApp y listo.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Hola, Ana: te esperamos mañana a las 10. ¿Confirmas?»",
+    "sello": "Sin saber nada técnico",
+    "sello_en": "listo",
+    "burbuja_en": "copias"
+   },
+   "inicio": 12.672,
+   "dur": 2.64,
+   "palabras": [
+    {
+     "w": "Lo",
+     "s": 12.772
+    },
+    {
+     "w": "copias",
+     "s": 13.011
+    },
+    {
+     "w": "en",
+     "s": 13.386
+    },
+    {
+     "w": "tu",
+     "s": 13.511
+    },
+    {
+     "w": "WhatsApp",
+     "s": 13.613
+    },
+    {
+     "w": "y",
+     "s": 14.022
+    },
+    {
+     "w": "listo",
+     "s": 14.079
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tienes diez prompts gratis en el enlace de mi perfil.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "MI PERFIL",
+    "etiqueta": "🔗 Enlace en",
+    "regalo": "10 prompts gratis",
+    "palabra_en": "enlace"
+   },
+   "inicio": 15.592,
+   "dur": 3.312,
+   "palabras": [
+    {
+     "w": "Tienes",
+     "s": 15.692
+    },
+    {
+     "w": "diez",
+     "s": 16.044
+    },
+    {
+     "w": "prompts",
+     "s": 16.249
+    },
+    {
+     "w": "gratis",
+     "s": 16.578
+    },
+    {
+     "w": "en",
+     "s": 16.942
+    },
+    {
+     "w": "el",
+     "s": 17.044
+    },
+    {
+     "w": "enlace",
+     "s": 17.135
+    },
+    {
+     "w": "de",
+     "s": 17.487
+    },
+    {
+     "w": "mi",
+     "s": 17.567
+    },
+    {
+     "w": "perfil",
+     "s": 17.681
+    }
+   ]
+  }
+ ]
+}

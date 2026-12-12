@@ -1,0 +1,67 @@
+{
+ "id": "pymes-20",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "formato": "Antes / después",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme y un cliente te escribe enfadado, no contestes en caliente. Pásaselo a la IA.",
+   "visual": {
+    "tipo": "caos",
+    "resultado": "Cliente enfadado, calmado en 30 s",
+    "items": [
+     "«¡Es una vergüenza!»",
+     "Cliente enfadado",
+     "Te pones nervioso",
+     "Respondes mal"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Respuesta en calma"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Te escribe una respuesta tranquila, con disculpa y solución.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Respuesta al cliente",
+    "items": [
+     [
+      "tranquila",
+      "Tono tranquilo"
+     ],
+     [
+      "disculpa",
+      "Disculpa justa"
+     ],
+     [
+      "solución",
+      "Solución concreta"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Solo pegas su mensaje y le dices: contéstale con calma.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Contéstale con calma y ofrécele una solución»",
+    "sello": "Copiar y pegar",
+    "sello_en": "pegas",
+    "burbuja_en": "contéstale"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tienes diez prompts gratis en el enlace de mi perfil.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "MI PERFIL",
+    "etiqueta": "🔗 Enlace en",
+    "regalo": "10 prompts gratis",
+    "palabra_en": "enlace"
+   }
+  }
+ ]
+}

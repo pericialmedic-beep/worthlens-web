@@ -1,0 +1,429 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 32.832,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme, prepara ya tus objetivos de enero. La IA te hace el plan del mes en un minuto.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Enero",
+     "Cuesta arriba",
+     "Sin plan",
+     "Pocas ventas",
+     "¿Por dónde empiezo?"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Plan de enero"
+   },
+   "inicio": 0.4,
+   "dur": 7.464,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.5
+    },
+    {
+     "w": "eres",
+     "s": 0.75
+    },
+    {
+     "w": "autónomo",
+     "s": 0.966
+    },
+    {
+     "w": "o",
+     "s": 1.466
+    },
+    {
+     "w": "tienes",
+     "s": 1.534
+    },
+    {
+     "w": "una",
+     "s": 1.852
+    },
+    {
+     "w": "pyme",
+     "s": 2.023
+    },
+    {
+     "w": "prepara",
+     "s": 2.477
+    },
+    {
+     "w": "ya",
+     "s": 2.807
+    },
+    {
+     "w": "tus",
+     "s": 2.955
+    },
+    {
+     "w": "objetivos",
+     "s": 3.136
+    },
+    {
+     "w": "de",
+     "s": 3.659
+    },
+    {
+     "w": "enero",
+     "s": 3.75
+    },
+    {
+     "w": "La",
+     "s": 4.927
+    },
+    {
+     "w": "IA",
+     "s": 5.189
+    },
+    {
+     "w": "te",
+     "s": 5.393
+    },
+    {
+     "w": "hace",
+     "s": 5.518
+    },
+    {
+     "w": "el",
+     "s": 5.7
+    },
+    {
+     "w": "plan",
+     "s": 5.802
+    },
+    {
+     "w": "del",
+     "s": 6.03
+    },
+    {
+     "w": "mes",
+     "s": 6.166
+    },
+    {
+     "w": "en",
+     "s": 6.393
+    },
+    {
+     "w": "un",
+     "s": 6.507
+    },
+    {
+     "w": "minuto",
+     "s": 6.586
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le dices cuánto quieres facturar, y te da el objetivo semanal, las acciones de cada día, y la oferta para arrancar.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Plan de enero",
+    "items": [
+     [
+      "semanal",
+      "Objetivo semanal"
+     ],
+     [
+      "acciones",
+      "Acciones de cada día"
+     ],
+     [
+      "oferta",
+      "Oferta para arrancar"
+     ]
+    ]
+   },
+   "inicio": 8.144,
+   "dur": 6.912,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 8.244
+    },
+    {
+     "w": "dices",
+     "s": 8.483
+    },
+    {
+     "w": "cuánto",
+     "s": 8.812
+    },
+    {
+     "w": "quieres",
+     "s": 9.108
+    },
+    {
+     "w": "facturar",
+     "s": 9.414
+    },
+    {
+     "w": "y",
+     "s": 10.005
+    },
+    {
+     "w": "te",
+     "s": 10.051
+    },
+    {
+     "w": "da",
+     "s": 10.153
+    },
+    {
+     "w": "el",
+     "s": 10.301
+    },
+    {
+     "w": "objetivo",
+     "s": 10.414
+    },
+    {
+     "w": "semanal",
+     "s": 10.835
+    },
+    {
+     "w": "las",
+     "s": 11.414
+    },
+    {
+     "w": "acciones",
+     "s": 11.619
+    },
+    {
+     "w": "de",
+     "s": 12.062
+    },
+    {
+     "w": "cada",
+     "s": 12.142
+    },
+    {
+     "w": "día",
+     "s": 12.358
+    },
+    {
+     "w": "y",
+     "s": 12.876
+    },
+    {
+     "w": "la",
+     "s": 13.035
+    },
+    {
+     "w": "oferta",
+     "s": 13.183
+    },
+    {
+     "w": "para",
+     "s": 13.535
+    },
+    {
+     "w": "arrancar",
+     "s": 13.739
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: posts, mensajes a clientes, y presupuestos.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "posts",
+      "calendario",
+      "Posts de enero"
+     ],
+     [
+      "mensajes",
+      "chat",
+      "Mensajes a clientes"
+     ],
+     [
+      "presupuestos",
+      "grafico",
+      "Presupuestos"
+     ]
+    ]
+   },
+   "inicio": 15.336,
+   "dur": 4.92,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 15.436
+    },
+    {
+     "w": "con",
+     "s": 15.584
+    },
+    {
+     "w": "el",
+     "s": 15.754
+    },
+    {
+     "w": "mismo",
+     "s": 15.856
+    },
+    {
+     "w": "truco",
+     "s": 16.152
+    },
+    {
+     "w": "posts",
+     "s": 16.641
+    },
+    {
+     "w": "mensajes",
+     "s": 17.197
+    },
+    {
+     "w": "a",
+     "s": 17.731
+    },
+    {
+     "w": "clientes",
+     "s": 17.8
+    },
+    {
+     "w": "y",
+     "s": 18.504
+    },
+    {
+     "w": "presupuestos",
+     "s": 18.572
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y poner tu objetivo.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Hazme el plan de enero para facturar más»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 20.536,
+   "dur": 5.328,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 20.636
+    },
+    {
+     "w": "saber",
+     "s": 20.954
+    },
+    {
+     "w": "nada",
+     "s": 21.261
+    },
+    {
+     "w": "técnico",
+     "s": 21.5
+    },
+    {
+     "w": "Solo",
+     "s": 22.904
+    },
+    {
+     "w": "copiar",
+     "s": 23.268
+    },
+    {
+     "w": "el",
+     "s": 23.597
+    },
+    {
+     "w": "prompt",
+     "s": 23.711
+    },
+    {
+     "w": "y",
+     "s": 23.995
+    },
+    {
+     "w": "poner",
+     "s": 24.052
+    },
+    {
+     "w": "tu",
+     "s": 24.347
+    },
+    {
+     "w": "objetivo",
+     "s": 24.461
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 26.144,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 26.244
+    },
+    {
+     "w": "diez",
+     "s": 26.562
+    },
+    {
+     "w": "prompts",
+     "s": 26.789
+    },
+    {
+     "w": "para",
+     "s": 27.164
+    },
+    {
+     "w": "negocios",
+     "s": 27.346
+    },
+    {
+     "w": "gratis",
+     "s": 28.005
+    },
+    {
+     "w": "Comenta",
+     "s": 29.364
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 29.796
+    },
+    {
+     "w": "y",
+     "s": 30.444
+    },
+    {
+     "w": "te",
+     "s": 30.489
+    },
+    {
+     "w": "los",
+     "s": 30.592
+    },
+    {
+     "w": "mando",
+     "s": 30.751
+    }
+   ]
+  }
+ ]
+}

@@ -235,7 +235,7 @@ const Cta: React.FC<EP> = ({frase, frases, desde}) => {
       {t > tCom - 0.1 && (
         <Pos x={540} y={880} s={pc * late}>
           <div style={{background: C.mint, border: `8px solid ${C.navy}`, borderRadius: 50, padding: '28px 56px', boxShadow: `0 14px 0 ${C.navy}`, textAlign: 'center', color: C.navy}}>
-            <div style={{fontSize: 48, fontWeight: 600}}>💬 Comenta</div>
+            <div style={{fontSize: 48, fontWeight: 600}}>{v.etiqueta ?? '💬 Comenta'}</div>
             <div style={{fontSize: 120, fontWeight: 700, letterSpacing: 4, lineHeight: 1}}>{v.palabra}</div>
           </div>
         </Pos>

@@ -1,0 +1,89 @@
+{
+ "id": "principiantes-02",
+ "producto": "IA para Todos (Y108656374M) vía /chuleta-prompts/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Estás usando mal ChatGPT si solo le haces preguntas. Los que ahorran horas le piden que les pregunte a ellos.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Pregunta suelta",
+     "Respuesta vaga",
+     "Repetir",
+     "Perder tiempo",
+     "¿?"
+    ],
+    "ayudante_en": "ahorran",
+    "etiqueta": "El truco al revés"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Termina tu mensaje con esta frase: hazme tres preguntas antes de responder. Y la respuesta sale a tu medida.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "El truco pro",
+    "items": [
+     [
+      "termina",
+      "Escribe lo que necesitas"
+     ],
+     [
+      "preguntas",
+      "«Hazme 3 preguntas antes»"
+     ],
+     [
+      "medida",
+      "Respuesta a tu medida"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Funciona para correos, para planes, y para aprender cualquier cosa.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "correos",
+      "chat",
+      "Correos que suenan a ti"
+     ],
+     [
+      "planes",
+      "calendario",
+      "Planes paso a paso"
+     ],
+     [
+      "aprender",
+      "grafico",
+      "Aprender más rápido"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "No hace falta saber nada técnico. Solo copiar la frase al final.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Hazme 3 preguntas antes de responder»",
+    "sello": "Una sola frase",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo quince prompts como este, gratis. Comenta PROMPTS, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "PROMPTS",
+    "regalo": "15 prompts como este",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}

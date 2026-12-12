@@ -1,0 +1,393 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 32.064,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Copia estos tres mensajes de WhatsApp que te escribe la IA para que tus clientes vuelvan.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Cliente perdido",
+     "No vuelve",
+     "Agenda vacía",
+     "Sin tiempo",
+     "WhatsApp"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Copia esto"
+   },
+   "inicio": 0.4,
+   "dur": 5.328,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 0.5
+    },
+    {
+     "w": "estos",
+     "s": 0.898
+    },
+    {
+     "w": "tres",
+     "s": 1.182
+    },
+    {
+     "w": "mensajes",
+     "s": 1.409
+    },
+    {
+     "w": "de",
+     "s": 1.932
+    },
+    {
+     "w": "WhatsApp",
+     "s": 2.023
+    },
+    {
+     "w": "que",
+     "s": 2.455
+    },
+    {
+     "w": "te",
+     "s": 2.591
+    },
+    {
+     "w": "escribe",
+     "s": 2.693
+    },
+    {
+     "w": "la",
+     "s": 3.08
+    },
+    {
+     "w": "IA",
+     "s": 3.239
+    },
+    {
+     "w": "para",
+     "s": 3.432
+    },
+    {
+     "w": "que",
+     "s": 3.625
+    },
+    {
+     "w": "tus",
+     "s": 3.739
+    },
+    {
+     "w": "clientes",
+     "s": 3.92
+    },
+    {
+     "w": "vuelvan",
+     "s": 4.398
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Uno, el recordatorio de cita. Dos, el de hace tiempo que no vienes. Y tres, el de gracias con reseña.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "WhatsApp a clientes",
+    "items": [
+     [
+      "recordatorio",
+      "1 · Recordatorio de cita"
+     ],
+     [
+      "vienes",
+      "2 · «Hace tiempo que no vienes»"
+     ],
+     [
+      "gracias",
+      "3 · Gracias + reseña"
+     ]
+    ]
+   },
+   "inicio": 6.008,
+   "dur": 8.208,
+   "palabras": [
+    {
+     "w": "Uno",
+     "s": 6.108
+    },
+    {
+     "w": "el",
+     "s": 6.597
+    },
+    {
+     "w": "recordatorio",
+     "s": 6.733
+    },
+    {
+     "w": "de",
+     "s": 7.403
+    },
+    {
+     "w": "cita",
+     "s": 7.506
+    },
+    {
+     "w": "Dos",
+     "s": 8.706
+    },
+    {
+     "w": "el",
+     "s": 9.24
+    },
+    {
+     "w": "de",
+     "s": 9.388
+    },
+    {
+     "w": "hace",
+     "s": 9.478
+    },
+    {
+     "w": "tiempo",
+     "s": 9.649
+    },
+    {
+     "w": "que",
+     "s": 9.967
+    },
+    {
+     "w": "no",
+     "s": 10.081
+    },
+    {
+     "w": "vienes",
+     "s": 10.194
+    },
+    {
+     "w": "Y",
+     "s": 11.467
+    },
+    {
+     "w": "tres",
+     "s": 11.615
+    },
+    {
+     "w": "el",
+     "s": 12.069
+    },
+    {
+     "w": "de",
+     "s": 12.228
+    },
+    {
+     "w": "gracias",
+     "s": 12.319
+    },
+    {
+     "w": "con",
+     "s": 12.717
+    },
+    {
+     "w": "reseña",
+     "s": 12.865
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: ofertas, presupuestos, y respuestas a reseñas.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "ofertas",
+      "calendario",
+      "Ofertas de temporada"
+     ],
+     [
+      "presupuestos",
+      "grafico",
+      "Presupuestos"
+     ],
+     [
+      "respuestas",
+      "chat",
+      "Respuestas a reseñas"
+     ]
+    ]
+   },
+   "inicio": 14.496,
+   "dur": 4.896,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 14.596
+    },
+    {
+     "w": "con",
+     "s": 14.744
+    },
+    {
+     "w": "el",
+     "s": 14.914
+    },
+    {
+     "w": "mismo",
+     "s": 15.005
+    },
+    {
+     "w": "truco",
+     "s": 15.301
+    },
+    {
+     "w": "ofertas",
+     "s": 15.801
+    },
+    {
+     "w": "presupuestos",
+     "s": 16.437
+    },
+    {
+     "w": "y",
+     "s": 17.278
+    },
+    {
+     "w": "respuestas",
+     "s": 17.38
+    },
+    {
+     "w": "a",
+     "s": 17.948
+    },
+    {
+     "w": "reseñas",
+     "s": 17.994
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo dile qué negocio tienes y los adapta.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Escribe un WhatsApp para mi peluquería»",
+    "sello": "Adaptado a ti",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 19.672,
+   "dur": 5.424,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 19.772
+    },
+    {
+     "w": "saber",
+     "s": 20.09
+    },
+    {
+     "w": "nada",
+     "s": 20.397
+    },
+    {
+     "w": "técnico",
+     "s": 20.636
+    },
+    {
+     "w": "Solo",
+     "s": 22.04
+    },
+    {
+     "w": "dile",
+     "s": 22.404
+    },
+    {
+     "w": "qué",
+     "s": 22.654
+    },
+    {
+     "w": "negocio",
+     "s": 22.767
+    },
+    {
+     "w": "tienes",
+     "s": 23.199
+    },
+    {
+     "w": "y",
+     "s": 23.54
+    },
+    {
+     "w": "los",
+     "s": 23.608
+    },
+    {
+     "w": "adapta",
+     "s": 23.779
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 25.376,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 25.476
+    },
+    {
+     "w": "diez",
+     "s": 25.794
+    },
+    {
+     "w": "prompts",
+     "s": 26.021
+    },
+    {
+     "w": "para",
+     "s": 26.396
+    },
+    {
+     "w": "negocios",
+     "s": 26.578
+    },
+    {
+     "w": "gratis",
+     "s": 27.237
+    },
+    {
+     "w": "Comenta",
+     "s": 28.596
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 29.028
+    },
+    {
+     "w": "y",
+     "s": 29.676
+    },
+    {
+     "w": "te",
+     "s": 29.721
+    },
+    {
+     "w": "los",
+     "s": 29.824
+    },
+    {
+     "w": "mando",
+     "s": 29.983
+    }
+   ]
+  }
+ ]
+}

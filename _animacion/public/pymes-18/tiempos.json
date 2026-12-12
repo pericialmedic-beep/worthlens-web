@@ -1,0 +1,441 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 34.416,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme: ¿qué pasa si le preguntas a la IA cuánto deberías cobrar? Te sorprende.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "¿Cobro poco?",
+     "¿Cobro mucho?",
+     "Miedo a perder clientes",
+     "Copias al vecino",
+     "Sin margen"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "¿Cuánto cobro?"
+   },
+   "inicio": 0.4,
+   "dur": 7.152,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.5
+    },
+    {
+     "w": "eres",
+     "s": 0.739
+    },
+    {
+     "w": "autónomo",
+     "s": 0.955
+    },
+    {
+     "w": "o",
+     "s": 1.489
+    },
+    {
+     "w": "tienes",
+     "s": 1.568
+    },
+    {
+     "w": "una",
+     "s": 1.886
+    },
+    {
+     "w": "pyme",
+     "s": 2.057
+    },
+    {
+     "w": "qué",
+     "s": 2.511
+    },
+    {
+     "w": "pasa",
+     "s": 2.625
+    },
+    {
+     "w": "si",
+     "s": 2.886
+    },
+    {
+     "w": "le",
+     "s": 3.011
+    },
+    {
+     "w": "preguntas",
+     "s": 3.114
+    },
+    {
+     "w": "a",
+     "s": 3.58
+    },
+    {
+     "w": "la",
+     "s": 3.625
+    },
+    {
+     "w": "IA",
+     "s": 3.773
+    },
+    {
+     "w": "cuánto",
+     "s": 3.977
+    },
+    {
+     "w": "deberías",
+     "s": 4.261
+    },
+    {
+     "w": "cobrar",
+     "s": 4.682
+    },
+    {
+     "w": "Te",
+     "s": 5.916
+    },
+    {
+     "w": "sorprende",
+     "s": 6.109
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le das tus gastos, tus horas, y lo que cobra tu competencia. Y te calcula tu precio mínimo, tu precio justo, y tu margen.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Tu precio",
+    "items": [
+     [
+      "mínimo",
+      "Precio mínimo"
+     ],
+     [
+      "justo",
+      "Precio justo"
+     ],
+     [
+      "margen",
+      "Tu margen"
+     ]
+    ]
+   },
+   "inicio": 7.832,
+   "dur": 8.184,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 7.932
+    },
+    {
+     "w": "das",
+     "s": 8.182
+    },
+    {
+     "w": "tus",
+     "s": 8.352
+    },
+    {
+     "w": "gastos",
+     "s": 8.523
+    },
+    {
+     "w": "tus",
+     "s": 9.08
+    },
+    {
+     "w": "horas",
+     "s": 9.296
+    },
+    {
+     "w": "y",
+     "s": 9.739
+    },
+    {
+     "w": "lo",
+     "s": 9.83
+    },
+    {
+     "w": "que",
+     "s": 9.943
+    },
+    {
+     "w": "cobra",
+     "s": 10.068
+    },
+    {
+     "w": "tu",
+     "s": 10.33
+    },
+    {
+     "w": "competencia",
+     "s": 10.421
+    },
+    {
+     "w": "Y",
+     "s": 11.95
+    },
+    {
+     "w": "te",
+     "s": 12.109
+    },
+    {
+     "w": "calcula",
+     "s": 12.212
+    },
+    {
+     "w": "tu",
+     "s": 12.621
+    },
+    {
+     "w": "precio",
+     "s": 12.734
+    },
+    {
+     "w": "mínimo",
+     "s": 13.064
+    },
+    {
+     "w": "tu",
+     "s": 13.609
+    },
+    {
+     "w": "precio",
+     "s": 13.712
+    },
+    {
+     "w": "justo",
+     "s": 14.052
+    },
+    {
+     "w": "y",
+     "s": 14.575
+    },
+    {
+     "w": "tu",
+     "s": 14.632
+    },
+    {
+     "w": "margen",
+     "s": 14.746
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: subir precios, crear packs, y explicar la tarifa al cliente.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "subir",
+      "grafico",
+      "Subir precios"
+     ],
+     [
+      "packs",
+      "calendario",
+      "Crear packs"
+     ],
+     [
+      "explicar",
+      "chat",
+      "Explicar la tarifa"
+     ]
+    ]
+   },
+   "inicio": 16.296,
+   "dur": 5.568,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 16.396
+    },
+    {
+     "w": "con",
+     "s": 16.544
+    },
+    {
+     "w": "el",
+     "s": 16.714
+    },
+    {
+     "w": "mismo",
+     "s": 16.805
+    },
+    {
+     "w": "truco",
+     "s": 17.112
+    },
+    {
+     "w": "subir",
+     "s": 17.623
+    },
+    {
+     "w": "precios",
+     "s": 17.93
+    },
+    {
+     "w": "crear",
+     "s": 18.555
+    },
+    {
+     "w": "packs",
+     "s": 18.896
+    },
+    {
+     "w": "y",
+     "s": 19.351
+    },
+    {
+     "w": "explicar",
+     "s": 19.441
+    },
+    {
+     "w": "la",
+     "s": 19.919
+    },
+    {
+     "w": "tarifa",
+     "s": 20.01
+    },
+    {
+     "w": "al",
+     "s": 20.385
+    },
+    {
+     "w": "cliente",
+     "s": 20.498
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y poner tus números.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Calcula mi precio con estos gastos y horas»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 22.144,
+   "dur": 5.304,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 22.244
+    },
+    {
+     "w": "saber",
+     "s": 22.562
+    },
+    {
+     "w": "nada",
+     "s": 22.869
+    },
+    {
+     "w": "técnico",
+     "s": 23.108
+    },
+    {
+     "w": "Solo",
+     "s": 24.512
+    },
+    {
+     "w": "copiar",
+     "s": 24.876
+    },
+    {
+     "w": "el",
+     "s": 25.205
+    },
+    {
+     "w": "prompt",
+     "s": 25.319
+    },
+    {
+     "w": "y",
+     "s": 25.603
+    },
+    {
+     "w": "poner",
+     "s": 25.66
+    },
+    {
+     "w": "tus",
+     "s": 25.944
+    },
+    {
+     "w": "números",
+     "s": 26.103
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 27.728,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 27.828
+    },
+    {
+     "w": "diez",
+     "s": 28.146
+    },
+    {
+     "w": "prompts",
+     "s": 28.373
+    },
+    {
+     "w": "para",
+     "s": 28.748
+    },
+    {
+     "w": "negocios",
+     "s": 28.93
+    },
+    {
+     "w": "gratis",
+     "s": 29.589
+    },
+    {
+     "w": "Comenta",
+     "s": 30.948
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 31.38
+    },
+    {
+     "w": "y",
+     "s": 32.028
+    },
+    {
+     "w": "te",
+     "s": 32.073
+    },
+    {
+     "w": "los",
+     "s": 32.176
+    },
+    {
+     "w": "mando",
+     "s": 32.335
+    }
+   ]
+  }
+ ]
+}

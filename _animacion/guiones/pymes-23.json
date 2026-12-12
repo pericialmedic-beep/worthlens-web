@@ -1,0 +1,43 @@
+{
+ "id": "pymes-23",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "formato": "Respuesta a comentario",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme y un cliente te pide descuento, no bajes el precio. Contesta esto.",
+   "visual": {
+    "tipo": "caos",
+    "resultado": "Descuento rechazado sin perder al cliente",
+    "items": ["«¿Me haces precio?»", "«Otro lo hace más barato»", "Bajas un 20 %", "Pierdes margen"],
+    "ayudante_en": "Contesta",
+    "etiqueta": "Respuesta lista"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "La IA te escribe una respuesta amable: explica tu valor y ofrece una opción, no un descuento.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Tu respuesta",
+    "items": [["amable", "Amable y firme"], ["valor", "Explica tu valor"], ["opción", "Una opción, no descuento"]]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Solo le pegas lo que te ha escrito el cliente.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Me pide un 20 % menos. Respóndele sin bajar el precio»",
+    "sello": "Cobras lo que vales",
+    "sello_en": "cliente",
+    "burbuja_en": "pegas"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tienes diez prompts gratis en el enlace de mi perfil.",
+   "visual": {"tipo": "cta", "palabra": "MI PERFIL", "etiqueta": "🔗 Enlace en", "regalo": "10 prompts gratis", "palabra_en": "enlace"}
+  }
+ ]
+}

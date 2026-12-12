@@ -1,0 +1,67 @@
+{
+ "id": "pymes-21",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "formato": "POV",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme y llega el trimestre, deja de cerrarlo a ciegas. La IA te lo ordena.",
+   "visual": {
+    "tipo": "caos",
+    "resultado": "Tu trimestre claro en 1 minuto",
+    "items": [
+     "Facturas sueltas",
+     "¿Cuánto IVA?",
+     "Tickets perdidos",
+     "La gestoría esperando"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Trimestre ordenado"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Le pegas las facturas y te saca lo ingresado, lo gastado y el IVA aproximado.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Tu trimestre",
+    "items": [
+     [
+      "ingresado",
+      "Ingresos"
+     ],
+     [
+      "gastado",
+      "Gastos"
+     ],
+     [
+      "iva",
+      "IVA aproximado"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Y se lo mandas a tu gestoría ya ordenado.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Ordena estas facturas en ingresos, gastos e IVA»",
+    "sello": "Listo para la gestoría",
+    "sello_en": "gestoría",
+    "burbuja_en": "mandas"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tienes diez prompts gratis en el enlace de mi perfil.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "MI PERFIL",
+    "etiqueta": "🔗 Enlace en",
+    "regalo": "10 prompts gratis",
+    "palabra_en": "enlace"
+   }
+  }
+ ]
+}

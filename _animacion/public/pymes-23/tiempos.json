@@ -1,0 +1,306 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 21.728,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme y un cliente te pide descuento, no bajes el precio. Contesta esto.",
+   "visual": {
+    "tipo": "caos",
+    "resultado": "Descuento rechazado sin perder al cliente",
+    "items": [
+     "«¿Me haces precio?»",
+     "«Otro lo hace más barato»",
+     "Bajas un 20 %",
+     "Pierdes margen"
+    ],
+    "ayudante_en": "Contesta",
+    "etiqueta": "Respuesta lista"
+   },
+   "inicio": 0.4,
+   "dur": 7.104,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.5
+    },
+    {
+     "w": "eres",
+     "s": 0.75
+    },
+    {
+     "w": "autónomo",
+     "s": 0.955
+    },
+    {
+     "w": "o",
+     "s": 1.443
+    },
+    {
+     "w": "tienes",
+     "s": 1.511
+    },
+    {
+     "w": "una",
+     "s": 1.818
+    },
+    {
+     "w": "pyme",
+     "s": 1.989
+    },
+    {
+     "w": "y",
+     "s": 2.318
+    },
+    {
+     "w": "un",
+     "s": 2.432
+    },
+    {
+     "w": "cliente",
+     "s": 2.545
+    },
+    {
+     "w": "te",
+     "s": 2.932
+    },
+    {
+     "w": "pide",
+     "s": 3.045
+    },
+    {
+     "w": "descuento",
+     "s": 3.261
+    },
+    {
+     "w": "no",
+     "s": 3.92
+    },
+    {
+     "w": "bajes",
+     "s": 4.045
+    },
+    {
+     "w": "el",
+     "s": 4.364
+    },
+    {
+     "w": "precio",
+     "s": 4.466
+    },
+    {
+     "w": "Contesta",
+     "s": 5.723
+    },
+    {
+     "w": "esto",
+     "s": 6.302
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "La IA te escribe una respuesta amable: explica tu valor y ofrece una opción, no un descuento.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Tu respuesta",
+    "items": [
+     [
+      "amable",
+      "Amable y firme"
+     ],
+     [
+      "valor",
+      "Explica tu valor"
+     ],
+     [
+      "opción",
+      "Una opción, no descuento"
+     ]
+    ]
+   },
+   "inicio": 7.784,
+   "dur": 6.0,
+   "palabras": [
+    {
+     "w": "La",
+     "s": 7.884
+    },
+    {
+     "w": "IA",
+     "s": 8.179
+    },
+    {
+     "w": "te",
+     "s": 8.373
+    },
+    {
+     "w": "escribe",
+     "s": 8.475
+    },
+    {
+     "w": "una",
+     "s": 8.873
+    },
+    {
+     "w": "respuesta",
+     "s": 9.043
+    },
+    {
+     "w": "amable",
+     "s": 9.532
+    },
+    {
+     "w": "explica",
+     "s": 10.123
+    },
+    {
+     "w": "tu",
+     "s": 10.589
+    },
+    {
+     "w": "valor",
+     "s": 10.691
+    },
+    {
+     "w": "y",
+     "s": 11.009
+    },
+    {
+     "w": "ofrece",
+     "s": 11.077
+    },
+    {
+     "w": "una",
+     "s": 11.407
+    },
+    {
+     "w": "opción",
+     "s": 11.611
+    },
+    {
+     "w": "no",
+     "s": 12.134
+    },
+    {
+     "w": "un",
+     "s": 12.282
+    },
+    {
+     "w": "descuento",
+     "s": 12.407
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Solo le pegas lo que te ha escrito el cliente.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Me pide un 20 % menos. Respóndele sin bajar el precio»",
+    "sello": "Cobras lo que vales",
+    "sello_en": "cliente",
+    "burbuja_en": "pegas"
+   },
+   "inicio": 14.064,
+   "dur": 3.192,
+   "palabras": [
+    {
+     "w": "Solo",
+     "s": 14.164
+    },
+    {
+     "w": "le",
+     "s": 14.539
+    },
+    {
+     "w": "pegas",
+     "s": 14.653
+    },
+    {
+     "w": "lo",
+     "s": 14.982
+    },
+    {
+     "w": "que",
+     "s": 15.084
+    },
+    {
+     "w": "te",
+     "s": 15.198
+    },
+    {
+     "w": "ha",
+     "s": 15.3
+    },
+    {
+     "w": "escrito",
+     "s": 15.357
+    },
+    {
+     "w": "el",
+     "s": 15.766
+    },
+    {
+     "w": "cliente",
+     "s": 15.869
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tienes diez prompts gratis en el enlace de mi perfil.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "MI PERFIL",
+    "etiqueta": "🔗 Enlace en",
+    "regalo": "10 prompts gratis",
+    "palabra_en": "enlace"
+   },
+   "inicio": 17.536,
+   "dur": 3.312,
+   "palabras": [
+    {
+     "w": "Tienes",
+     "s": 17.636
+    },
+    {
+     "w": "diez",
+     "s": 17.988
+    },
+    {
+     "w": "prompts",
+     "s": 18.193
+    },
+    {
+     "w": "gratis",
+     "s": 18.522
+    },
+    {
+     "w": "en",
+     "s": 18.886
+    },
+    {
+     "w": "el",
+     "s": 18.988
+    },
+    {
+     "w": "enlace",
+     "s": 19.079
+    },
+    {
+     "w": "de",
+     "s": 19.431
+    },
+    {
+     "w": "mi",
+     "s": 19.511
+    },
+    {
+     "w": "perfil",
+     "s": 19.625
+    }
+   ]
+  }
+ ]
+}

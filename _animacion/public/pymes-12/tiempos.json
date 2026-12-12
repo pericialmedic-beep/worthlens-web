@@ -1,0 +1,409 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 32.112,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Casi ningún autónomo usa la IA para preparar una reunión con un cliente. Y es lo que más se nota.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Reunión mañana",
+     "¿Qué le digo?",
+     "Nervios",
+     "Objeciones",
+     "Precio"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "El truco secreto"
+   },
+   "inicio": 0.4,
+   "dur": 6.576,
+   "palabras": [
+    {
+     "w": "Casi",
+     "s": 0.5
+    },
+    {
+     "w": "ningún",
+     "s": 0.807
+    },
+    {
+     "w": "autónomo",
+     "s": 1.125
+    },
+    {
+     "w": "usa",
+     "s": 1.614
+    },
+    {
+     "w": "la",
+     "s": 1.83
+    },
+    {
+     "w": "IA",
+     "s": 2.0
+    },
+    {
+     "w": "para",
+     "s": 2.193
+    },
+    {
+     "w": "preparar",
+     "s": 2.375
+    },
+    {
+     "w": "una",
+     "s": 2.761
+    },
+    {
+     "w": "reunión",
+     "s": 2.92
+    },
+    {
+     "w": "con",
+     "s": 3.341
+    },
+    {
+     "w": "un",
+     "s": 3.5
+    },
+    {
+     "w": "cliente",
+     "s": 3.602
+    },
+    {
+     "w": "Y",
+     "s": 4.927
+    },
+    {
+     "w": "es",
+     "s": 5.155
+    },
+    {
+     "w": "lo",
+     "s": 5.28
+    },
+    {
+     "w": "que",
+     "s": 5.382
+    },
+    {
+     "w": "más",
+     "s": 5.495
+    },
+    {
+     "w": "se",
+     "s": 5.666
+    },
+    {
+     "w": "nota",
+     "s": 5.768
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le cuentas el cliente y te prepara las preguntas clave, las objeciones con respuesta, y el resumen para enviar después.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Reunión con cliente",
+    "items": [
+     [
+      "preguntas",
+      "Preguntas clave"
+     ],
+     [
+      "objeciones",
+      "Objeciones con respuesta"
+     ],
+     [
+      "resumen",
+      "Resumen para enviar"
+     ]
+    ]
+   },
+   "inicio": 7.256,
+   "dur": 7.176,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 7.356
+    },
+    {
+     "w": "cuentas",
+     "s": 7.583
+    },
+    {
+     "w": "el",
+     "s": 7.97
+    },
+    {
+     "w": "cliente",
+     "s": 8.095
+    },
+    {
+     "w": "y",
+     "s": 8.561
+    },
+    {
+     "w": "te",
+     "s": 8.629
+    },
+    {
+     "w": "prepara",
+     "s": 8.754
+    },
+    {
+     "w": "las",
+     "s": 9.083
+    },
+    {
+     "w": "preguntas",
+     "s": 9.231
+    },
+    {
+     "w": "clave",
+     "s": 9.708
+    },
+    {
+     "w": "las",
+     "s": 10.174
+    },
+    {
+     "w": "objeciones",
+     "s": 10.356
+    },
+    {
+     "w": "con",
+     "s": 10.924
+    },
+    {
+     "w": "respuesta",
+     "s": 11.072
+    },
+    {
+     "w": "y",
+     "s": 11.863
+    },
+    {
+     "w": "el",
+     "s": 12.056
+    },
+    {
+     "w": "resumen",
+     "s": 12.17
+    },
+    {
+     "w": "para",
+     "s": 12.613
+    },
+    {
+     "w": "enviar",
+     "s": 12.783
+    },
+    {
+     "w": "después",
+     "s": 13.113
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: presupuestos, correos, y seguimiento de clientes.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "presupuestos",
+      "grafico",
+      "Presupuestos"
+     ],
+     [
+      "correos",
+      "chat",
+      "Correos"
+     ],
+     [
+      "seguimiento",
+      "calendario",
+      "Seguimiento"
+     ]
+    ]
+   },
+   "inicio": 14.712,
+   "dur": 4.992,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 14.812
+    },
+    {
+     "w": "con",
+     "s": 14.96
+    },
+    {
+     "w": "el",
+     "s": 15.13
+    },
+    {
+     "w": "mismo",
+     "s": 15.232
+    },
+    {
+     "w": "truco",
+     "s": 15.539
+    },
+    {
+     "w": "presupuestos",
+     "s": 16.062
+    },
+    {
+     "w": "correos",
+     "s": 16.926
+    },
+    {
+     "w": "y",
+     "s": 17.562
+    },
+    {
+     "w": "seguimiento",
+     "s": 17.642
+    },
+    {
+     "w": "de",
+     "s": 18.176
+    },
+    {
+     "w": "clientes",
+     "s": 18.278
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y contar el caso.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Prepárame la reunión con este cliente»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 19.984,
+   "dur": 5.16,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 20.084
+    },
+    {
+     "w": "saber",
+     "s": 20.402
+    },
+    {
+     "w": "nada",
+     "s": 20.709
+    },
+    {
+     "w": "técnico",
+     "s": 20.948
+    },
+    {
+     "w": "Solo",
+     "s": 22.352
+    },
+    {
+     "w": "copiar",
+     "s": 22.716
+    },
+    {
+     "w": "el",
+     "s": 23.045
+    },
+    {
+     "w": "prompt",
+     "s": 23.159
+    },
+    {
+     "w": "y",
+     "s": 23.432
+    },
+    {
+     "w": "contar",
+     "s": 23.477
+    },
+    {
+     "w": "el",
+     "s": 23.807
+    },
+    {
+     "w": "caso",
+     "s": 23.898
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 25.424,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 25.524
+    },
+    {
+     "w": "diez",
+     "s": 25.842
+    },
+    {
+     "w": "prompts",
+     "s": 26.069
+    },
+    {
+     "w": "para",
+     "s": 26.444
+    },
+    {
+     "w": "negocios",
+     "s": 26.626
+    },
+    {
+     "w": "gratis",
+     "s": 27.285
+    },
+    {
+     "w": "Comenta",
+     "s": 28.644
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 29.076
+    },
+    {
+     "w": "y",
+     "s": 29.724
+    },
+    {
+     "w": "te",
+     "s": 29.769
+    },
+    {
+     "w": "los",
+     "s": 29.872
+    },
+    {
+     "w": "mando",
+     "s": 30.031
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "pymes-19",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {"escena": "gancho", "texto": "Si eres autónomo o tienes una pyme, estás perdiendo clientes si tu ficha de Google está vacía. La IA te la deja lista.",
+   "visual": {"tipo": "caos", "items": ["Ficha vacía", "Sin fotos", "Sin descripción", "Nadie llama", "La competencia sale antes"], "ayudante_en": "IA", "etiqueta": "Ficha de Google"}},
+  {"escena": "demo", "texto": "Le dices a qué te dedicas y dónde, y te escribe la descripción, los servicios con precio, y las preguntas frecuentes.",
+   "visual": {"tipo": "checks", "titulo": "Ficha de Google", "items": [["descripción", "Descripción"], ["servicios", "Servicios con precio"], ["preguntas", "Preguntas frecuentes"]]}},
+  {"escena": "tareas", "texto": "Y con el mismo truco: publicaciones semanales, respuestas a reseñas, y textos para fotos.",
+   "visual": {"tipo": "tarjetas", "items": [["publicaciones", "calendario", "Publicaciones semanales"], ["respuestas", "chat", "Respuestas a reseñas"], ["fotos", "grafico", "Textos para fotos"]]}},
+  {"escena": "facil", "texto": "Sin saber nada técnico. Solo copiar el prompt y poner tu negocio.",
+   "visual": {"tipo": "dialogo", "burbuja": "«Escribe la ficha de Google de mi negocio»", "sello": "Copiar y pegar", "sello_en": "técnico", "burbuja_en": "Solo"}},
+  {"escena": "cierre", "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {"tipo": "cta", "palabra": "NEGOCIO", "regalo": "10 prompts para negocios", "palabra_en": "Comenta"}}
+ ]
+}

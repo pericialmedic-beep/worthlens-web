@@ -1,0 +1,385 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 30.864,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Estás perdiendo clientes si tardas horas en contestar sus mensajes. La IA te deja las respuestas listas.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Mensaje sin leer",
+     "¿Precio?",
+     "¿Abrís hoy?",
+     "Sin respuesta",
+     "Cliente perdido"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Responde en 1 min"
+   },
+   "inicio": 0.4,
+   "dur": 7.296,
+   "palabras": [
+    {
+     "w": "Estás",
+     "s": 0.5
+    },
+    {
+     "w": "perdiendo",
+     "s": 0.92
+    },
+    {
+     "w": "clientes",
+     "s": 1.375
+    },
+    {
+     "w": "si",
+     "s": 1.83
+    },
+    {
+     "w": "tardas",
+     "s": 1.943
+    },
+    {
+     "w": "horas",
+     "s": 2.307
+    },
+    {
+     "w": "en",
+     "s": 2.591
+    },
+    {
+     "w": "contestar",
+     "s": 2.705
+    },
+    {
+     "w": "sus",
+     "s": 3.205
+    },
+    {
+     "w": "mensajes",
+     "s": 3.364
+    },
+    {
+     "w": "La",
+     "s": 4.814
+    },
+    {
+     "w": "IA",
+     "s": 5.109
+    },
+    {
+     "w": "te",
+     "s": 5.314
+    },
+    {
+     "w": "deja",
+     "s": 5.416
+    },
+    {
+     "w": "las",
+     "s": 5.677
+    },
+    {
+     "w": "respuestas",
+     "s": 5.836
+    },
+    {
+     "w": "listas",
+     "s": 6.348
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Te prepara la respuesta de precios, la de horarios, y la de reservas, con tu tono.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Respuestas guardadas",
+    "items": [
+     [
+      "precios",
+      "Precios"
+     ],
+     [
+      "horarios",
+      "Horarios"
+     ],
+     [
+      "reservas",
+      "Reservas y citas"
+     ]
+    ]
+   },
+   "inicio": 7.976,
+   "dur": 5.208,
+   "palabras": [
+    {
+     "w": "Te",
+     "s": 8.076
+    },
+    {
+     "w": "prepara",
+     "s": 8.246
+    },
+    {
+     "w": "la",
+     "s": 8.576
+    },
+    {
+     "w": "respuesta",
+     "s": 8.678
+    },
+    {
+     "w": "de",
+     "s": 9.144
+    },
+    {
+     "w": "precios",
+     "s": 9.246
+    },
+    {
+     "w": "la",
+     "s": 9.849
+    },
+    {
+     "w": "de",
+     "s": 9.996
+    },
+    {
+     "w": "horarios",
+     "s": 10.087
+    },
+    {
+     "w": "y",
+     "s": 10.701
+    },
+    {
+     "w": "la",
+     "s": 10.792
+    },
+    {
+     "w": "de",
+     "s": 10.906
+    },
+    {
+     "w": "reservas",
+     "s": 10.996
+    },
+    {
+     "w": "con",
+     "s": 11.69
+    },
+    {
+     "w": "tu",
+     "s": 11.871
+    },
+    {
+     "w": "tono",
+     "s": 11.985
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: presupuestos, reseñas, y posts de la semana.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "presupuestos",
+      "grafico",
+      "Presupuestos"
+     ],
+     [
+      "reseñas",
+      "chat",
+      "Respuestas a reseñas"
+     ],
+     [
+      "posts",
+      "calendario",
+      "Posts de la semana"
+     ]
+    ]
+   },
+   "inicio": 13.464,
+   "dur": 4.872,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 13.564
+    },
+    {
+     "w": "con",
+     "s": 13.712
+    },
+    {
+     "w": "el",
+     "s": 13.882
+    },
+    {
+     "w": "mismo",
+     "s": 13.984
+    },
+    {
+     "w": "truco",
+     "s": 14.28
+    },
+    {
+     "w": "presupuestos",
+     "s": 14.78
+    },
+    {
+     "w": "reseñas",
+     "s": 15.644
+    },
+    {
+     "w": "y",
+     "s": 16.394
+    },
+    {
+     "w": "posts",
+     "s": 16.462
+    },
+    {
+     "w": "de",
+     "s": 16.871
+    },
+    {
+     "w": "la",
+     "s": 16.95
+    },
+    {
+     "w": "semana",
+     "s": 17.053
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y decir cómo hablas.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Escribe mis respuestas rápidas de WhatsApp»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 18.616,
+   "dur": 5.28,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 18.716
+    },
+    {
+     "w": "saber",
+     "s": 19.034
+    },
+    {
+     "w": "nada",
+     "s": 19.341
+    },
+    {
+     "w": "técnico",
+     "s": 19.58
+    },
+    {
+     "w": "Solo",
+     "s": 20.984
+    },
+    {
+     "w": "copiar",
+     "s": 21.325
+    },
+    {
+     "w": "el",
+     "s": 21.655
+    },
+    {
+     "w": "prompt",
+     "s": 21.768
+    },
+    {
+     "w": "y",
+     "s": 22.041
+    },
+    {
+     "w": "decir",
+     "s": 22.086
+    },
+    {
+     "w": "cómo",
+     "s": 22.416
+    },
+    {
+     "w": "hablas",
+     "s": 22.666
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 24.176,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 24.276
+    },
+    {
+     "w": "diez",
+     "s": 24.594
+    },
+    {
+     "w": "prompts",
+     "s": 24.821
+    },
+    {
+     "w": "para",
+     "s": 25.196
+    },
+    {
+     "w": "negocios",
+     "s": 25.378
+    },
+    {
+     "w": "gratis",
+     "s": 26.037
+    },
+    {
+     "w": "Comenta",
+     "s": 27.396
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 27.828
+    },
+    {
+     "w": "y",
+     "s": 28.476
+    },
+    {
+     "w": "te",
+     "s": 28.521
+    },
+    {
+     "w": "los",
+     "s": 28.624
+    },
+    {
+     "w": "mando",
+     "s": 28.783
+    }
+   ]
+  }
+ ]
+}

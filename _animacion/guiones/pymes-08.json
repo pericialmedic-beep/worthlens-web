@@ -1,0 +1,89 @@
+{
+ "id": "pymes-08",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Y si la IA te organizara la semana entera? Lo hace en dos minutos, aunque tengas mil cosas.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Citas",
+     "Llamadas",
+     "Facturas",
+     "Pedidos",
+     "Sin tiempo"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Tu semana en 2 min"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Le pasas tus citas y tareas, y te devuelve el horario por días, las prioridades, y los huecos libres.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Semana del lunes 14",
+    "items": [
+     [
+      "horario",
+      "Horario por días"
+     ],
+     [
+      "prioridades",
+      "Prioridades marcadas"
+     ],
+     [
+      "huecos",
+      "Huecos libres"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: correos, presupuestos, y mensajes a clientes.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "correos",
+      "chat",
+      "Correos en segundos"
+     ],
+     [
+      "presupuestos",
+      "grafico",
+      "Presupuestos"
+     ],
+     [
+      "mensajes",
+      "chat",
+      "Mensajes a clientes"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo pegar tu lista y pedírselo.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Organiza mi semana con estas tareas»",
+    "sello": "Pega tu lista",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 32.304,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Estás usando mal ChatGPT si solo le haces preguntas. Los que ahorran horas le piden que les pregunte a ellos.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Pregunta suelta",
+     "Respuesta vaga",
+     "Repetir",
+     "Perder tiempo",
+     "¿?"
+    ],
+    "ayudante_en": "ahorran",
+    "etiqueta": "El truco al revés"
+   },
+   "inicio": 0.4,
+   "dur": 7.248,
+   "palabras": [
+    {
+     "w": "Estás",
+     "s": 0.5
+    },
+    {
+     "w": "usando",
+     "s": 0.92
+    },
+    {
+     "w": "mal",
+     "s": 1.295
+    },
+    {
+     "w": "ChatGPT",
+     "s": 1.489
+    },
+    {
+     "w": "si",
+     "s": 2.148
+    },
+    {
+     "w": "solo",
+     "s": 2.295
+    },
+    {
+     "w": "le",
+     "s": 2.568
+    },
+    {
+     "w": "haces",
+     "s": 2.705
+    },
+    {
+     "w": "preguntas",
+     "s": 2.955
+    },
+    {
+     "w": "Los",
+     "s": 4.37
+    },
+    {
+     "w": "que",
+     "s": 4.666
+    },
+    {
+     "w": "ahorran",
+     "s": 4.768
+    },
+    {
+     "w": "horas",
+     "s": 5.086
+    },
+    {
+     "w": "le",
+     "s": 5.314
+    },
+    {
+     "w": "piden",
+     "s": 5.439
+    },
+    {
+     "w": "que",
+     "s": 5.745
+    },
+    {
+     "w": "les",
+     "s": 5.825
+    },
+    {
+     "w": "pregunte",
+     "s": 5.973
+    },
+    {
+     "w": "a",
+     "s": 6.37
+    },
+    {
+     "w": "ellos",
+     "s": 6.439
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Termina tu mensaje con esta frase: hazme tres preguntas antes de responder. Y la respuesta sale a tu medida.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "El truco pro",
+    "items": [
+     [
+      "termina",
+      "Escribe lo que necesitas"
+     ],
+     [
+      "preguntas",
+      "«Hazme 3 preguntas antes»"
+     ],
+     [
+      "medida",
+      "Respuesta a tu medida"
+     ]
+    ]
+   },
+   "inicio": 7.928,
+   "dur": 7.248,
+   "palabras": [
+    {
+     "w": "Termina",
+     "s": 8.028
+    },
+    {
+     "w": "tu",
+     "s": 8.483
+    },
+    {
+     "w": "mensaje",
+     "s": 8.573
+    },
+    {
+     "w": "con",
+     "s": 9.039
+    },
+    {
+     "w": "esta",
+     "s": 9.198
+    },
+    {
+     "w": "frase",
+     "s": 9.426
+    },
+    {
+     "w": "hazme",
+     "s": 9.948
+    },
+    {
+     "w": "tres",
+     "s": 10.221
+    },
+    {
+     "w": "preguntas",
+     "s": 10.448
+    },
+    {
+     "w": "antes",
+     "s": 10.937
+    },
+    {
+     "w": "de",
+     "s": 11.221
+    },
+    {
+     "w": "responder",
+     "s": 11.301
+    },
+    {
+     "w": "Y",
+     "s": 12.648
+    },
+    {
+     "w": "la",
+     "s": 12.819
+    },
+    {
+     "w": "respuesta",
+     "s": 12.944
+    },
+    {
+     "w": "sale",
+     "s": 13.433
+    },
+    {
+     "w": "a",
+     "s": 13.717
+    },
+    {
+     "w": "tu",
+     "s": 13.785
+    },
+    {
+     "w": "medida",
+     "s": 13.887
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Funciona para correos, para planes, y para aprender cualquier cosa.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "correos",
+      "chat",
+      "Correos que suenan a ti"
+     ],
+     [
+      "planes",
+      "calendario",
+      "Planes paso a paso"
+     ],
+     [
+      "aprender",
+      "grafico",
+      "Aprender más rápido"
+     ]
+    ]
+   },
+   "inicio": 15.456,
+   "dur": 4.464,
+   "palabras": [
+    {
+     "w": "Funciona",
+     "s": 15.556
+    },
+    {
+     "w": "para",
+     "s": 16.101
+    },
+    {
+     "w": "correos",
+     "s": 16.295
+    },
+    {
+     "w": "para",
+     "s": 16.92
+    },
+    {
+     "w": "planes",
+     "s": 17.113
+    },
+    {
+     "w": "y",
+     "s": 17.67
+    },
+    {
+     "w": "para",
+     "s": 17.738
+    },
+    {
+     "w": "aprender",
+     "s": 17.92
+    },
+    {
+     "w": "cualquier",
+     "s": 18.317
+    },
+    {
+     "w": "cosa",
+     "s": 18.704
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "No hace falta saber nada técnico. Solo copiar la frase al final.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Hazme 3 preguntas antes de responder»",
+    "sello": "Una sola frase",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 20.2,
+   "dur": 5.232,
+   "palabras": [
+    {
+     "w": "No",
+     "s": 20.3
+    },
+    {
+     "w": "hace",
+     "s": 20.561
+    },
+    {
+     "w": "falta",
+     "s": 20.766
+    },
+    {
+     "w": "saber",
+     "s": 21.061
+    },
+    {
+     "w": "nada",
+     "s": 21.368
+    },
+    {
+     "w": "técnico",
+     "s": 21.607
+    },
+    {
+     "w": "Solo",
+     "s": 22.989
+    },
+    {
+     "w": "copiar",
+     "s": 23.352
+    },
+    {
+     "w": "la",
+     "s": 23.716
+    },
+    {
+     "w": "frase",
+     "s": 23.83
+    },
+    {
+     "w": "al",
+     "s": 24.136
+    },
+    {
+     "w": "final",
+     "s": 24.216
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo quince prompts como este, gratis. Comenta PROMPTS, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "PROMPTS",
+    "regalo": "15 prompts como este",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 25.712,
+   "dur": 5.712,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 25.812
+    },
+    {
+     "w": "quince",
+     "s": 26.142
+    },
+    {
+     "w": "prompts",
+     "s": 26.471
+    },
+    {
+     "w": "como",
+     "s": 26.835
+    },
+    {
+     "w": "este",
+     "s": 27.085
+    },
+    {
+     "w": "gratis",
+     "s": 27.517
+    },
+    {
+     "w": "Comenta",
+     "s": 28.876
+    },
+    {
+     "w": "PROMPTS",
+     "s": 29.319
+    },
+    {
+     "w": "y",
+     "s": 29.887
+    },
+    {
+     "w": "te",
+     "s": 29.944
+    },
+    {
+     "w": "los",
+     "s": 30.057
+    },
+    {
+     "w": "mando",
+     "s": 30.217
+    }
+   ]
+  }
+ ]
+}

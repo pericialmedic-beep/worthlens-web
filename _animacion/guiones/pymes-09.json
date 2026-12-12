@@ -1,0 +1,89 @@
+{
+ "id": "pymes-09",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Qué pasa si le das a la IA todas tus reseñas de Google? Te dice lo que tus clientes no te cuentan.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "87 reseñas",
+     "Quejas",
+     "Estrellas",
+     "¿Qué falla?",
+     "Google"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "¿Qué pasa si…?"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "Las pegas todas y te resume las quejas que más se repiten, lo que más gusta, y qué mejorar primero.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Tus reseñas, resumidas",
+    "items": [
+     [
+      "quejas",
+      "Quejas que se repiten"
+     ],
+     [
+      "gusta",
+      "Lo que más gusta"
+     ],
+     [
+      "mejorar",
+      "Qué mejorar primero"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: contesta reseñas, prepara ofertas, y escribe tus posts.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "contesta",
+      "chat",
+      "Respuestas a reseñas"
+     ],
+     [
+      "ofertas",
+      "calendario",
+      "Ofertas"
+     ],
+     [
+      "posts",
+      "grafico",
+      "Posts de la semana"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar y pegar tus reseñas.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Resume estas reseñas y dime qué mejorar»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   }
+  }
+ ]
+}

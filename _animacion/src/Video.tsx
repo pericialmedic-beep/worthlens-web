@@ -82,6 +82,24 @@ const Subtitulos: React.FC<{frases: Frase[]}> = ({frases}) => {
   );
 };
 
+// RESULTADO en texto enorme desde el fotograma 1 (visual.resultado de la primera frase)
+const Resultado: React.FC<{texto: string; hasta: number}> = ({texto, hasta}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const t = frame / fps;
+  if (t > hasta) return null;
+  const sale = interpolate(t, [hasta - 0.25, hasta], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const late = 1 + 0.025 * Math.sin(t * 8);
+  return (
+    <div style={{position: 'absolute', top: 200, left: 50, right: 50, display: 'flex', justifyContent: 'center', opacity: sale}}>
+      <div style={{background: C.sun, border: '8px solid #07062a', borderRadius: 44, padding: '30px 40px', boxShadow: '0 16px 0 #07062a', textAlign: 'center', transform: `rotate(-2deg) scale(${late})`,
+        fontFamily: 'Fredoka', fontWeight: 700, fontSize: 104, lineHeight: 1.05, color: C.navy}}>
+        {texto}
+      </div>
+    </div>
+  );
+};
+
 export const Video: React.FC<VideoProps> = ({tiempos}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -100,7 +118,14 @@ export const Video: React.FC<VideoProps> = ({tiempos}) => {
           </Sequence>
         );
       })}
-      <Subtitulos frases={fr} />
+      {fr[0].visual?.resultado ? (
+        <>
+          <Resultado texto={fr[0].visual.resultado} hasta={fr[0].inicio + fr[0].dur + 0.1} />
+          <Subtitulos frases={fr.slice(1)} />
+        </>
+      ) : (
+        <Subtitulos frases={fr} />
+      )}
       {/* marca */}
       <div style={{position: 'absolute', top: 120, left: 0, right: 0, textAlign: 'center', fontWeight: 600, fontSize: 34, letterSpacing: 4, color: 'rgba(255,248,234,.55)'}}>
         @worthlens.media

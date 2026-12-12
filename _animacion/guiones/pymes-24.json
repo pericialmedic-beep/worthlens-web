@@ -1,0 +1,43 @@
+{
+ "id": "pymes-24",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "formato": "Expectativa vs realidad",
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme y te dejan plantado en las citas, esto lo arregla en un minuto.",
+   "visual": {
+    "tipo": "caos",
+    "resultado": "Menos citas perdidas, en 1 minuto",
+    "items": ["Cliente que no viene", "Hueco vacío", "Hora perdida", "Dinero perdido"],
+    "ayudante_en": "arregla",
+    "etiqueta": "Recordatorios listos"
+   }
+  },
+  {
+   "escena": "demo",
+   "texto": "La IA te escribe el recordatorio del día antes, el aviso de última hora y la norma para cancelar.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Adiós a los plantones",
+    "items": [["antes", "Recordatorio el día antes"], ["aviso", "Aviso de última hora"], ["norma", "Norma para cancelar"]]
+   }
+  },
+  {
+   "escena": "facil",
+   "texto": "Lo copias en tu WhatsApp y listo.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Hola, Ana: te esperamos mañana a las 10. ¿Confirmas?»",
+    "sello": "Sin saber nada técnico",
+    "sello_en": "listo",
+    "burbuja_en": "copias"
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tienes diez prompts gratis en el enlace de mi perfil.",
+   "visual": {"tipo": "cta", "palabra": "MI PERFIL", "etiqueta": "🔗 Enlace en", "regalo": "10 prompts gratis", "palabra_en": "enlace"}
+  }
+ ]
+}

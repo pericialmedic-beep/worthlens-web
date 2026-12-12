@@ -1,0 +1,409 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 31.776,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme, esto te ahorra horas: la IA convierte una nota de voz en un presupuesto listo.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "Nota de voz",
+     "En la furgoneta",
+     "Sin ordenador",
+     "Presupuesto",
+     "Cliente esperando"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "De voz a presupuesto"
+   },
+   "inicio": 0.4,
+   "dur": 6.912,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.5
+    },
+    {
+     "w": "eres",
+     "s": 0.739
+    },
+    {
+     "w": "autónomo",
+     "s": 0.943
+    },
+    {
+     "w": "o",
+     "s": 1.432
+    },
+    {
+     "w": "tienes",
+     "s": 1.5
+    },
+    {
+     "w": "una",
+     "s": 1.807
+    },
+    {
+     "w": "pyme",
+     "s": 1.977
+    },
+    {
+     "w": "esto",
+     "s": 2.42
+    },
+    {
+     "w": "te",
+     "s": 2.648
+    },
+    {
+     "w": "ahorra",
+     "s": 2.75
+    },
+    {
+     "w": "horas",
+     "s": 3.034
+    },
+    {
+     "w": "la",
+     "s": 3.598
+    },
+    {
+     "w": "IA",
+     "s": 3.882
+    },
+    {
+     "w": "convierte",
+     "s": 4.064
+    },
+    {
+     "w": "una",
+     "s": 4.541
+    },
+    {
+     "w": "nota",
+     "s": 4.711
+    },
+    {
+     "w": "de",
+     "s": 4.95
+    },
+    {
+     "w": "voz",
+     "s": 5.052
+    },
+    {
+     "w": "en",
+     "s": 5.314
+    },
+    {
+     "w": "un",
+     "s": 5.427
+    },
+    {
+     "w": "presupuesto",
+     "s": 5.518
+    },
+    {
+     "w": "listo",
+     "s": 6.052
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le dictas el trabajo, y te devuelve las partidas ordenadas, el precio total, y el mensaje para enviarlo.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Presupuesto dictado",
+    "items": [
+     [
+      "partidas",
+      "Partidas ordenadas"
+     ],
+     [
+      "precio",
+      "Precio total"
+     ],
+     [
+      "mensaje",
+      "Mensaje para enviar"
+     ]
+    ]
+   },
+   "inicio": 7.592,
+   "dur": 6.432,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 7.692
+    },
+    {
+     "w": "dictas",
+     "s": 7.919
+    },
+    {
+     "w": "el",
+     "s": 8.272
+    },
+    {
+     "w": "trabajo",
+     "s": 8.385
+    },
+    {
+     "w": "y",
+     "s": 8.987
+    },
+    {
+     "w": "te",
+     "s": 9.033
+    },
+    {
+     "w": "devuelve",
+     "s": 9.147
+    },
+    {
+     "w": "las",
+     "s": 9.533
+    },
+    {
+     "w": "partidas",
+     "s": 9.703
+    },
+    {
+     "w": "ordenadas",
+     "s": 10.181
+    },
+    {
+     "w": "el",
+     "s": 10.862
+    },
+    {
+     "w": "precio",
+     "s": 11.022
+    },
+    {
+     "w": "total",
+     "s": 11.362
+    },
+    {
+     "w": "y",
+     "s": 11.874
+    },
+    {
+     "w": "el",
+     "s": 11.931
+    },
+    {
+     "w": "mensaje",
+     "s": 12.033
+    },
+    {
+     "w": "para",
+     "s": 12.499
+    },
+    {
+     "w": "enviarlo",
+     "s": 12.681
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: correos, recordatorios, y respuestas a clientes.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "correos",
+      "chat",
+      "Correos"
+     ],
+     [
+      "recordatorios",
+      "calendario",
+      "Recordatorios"
+     ],
+     [
+      "respuestas",
+      "chat",
+      "Respuestas a clientes"
+     ]
+    ]
+   },
+   "inicio": 14.304,
+   "dur": 5.064,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 14.404
+    },
+    {
+     "w": "con",
+     "s": 14.552
+    },
+    {
+     "w": "el",
+     "s": 14.722
+    },
+    {
+     "w": "mismo",
+     "s": 14.813
+    },
+    {
+     "w": "truco",
+     "s": 15.109
+    },
+    {
+     "w": "correos",
+     "s": 15.586
+    },
+    {
+     "w": "recordatorios",
+     "s": 16.234
+    },
+    {
+     "w": "y",
+     "s": 17.177
+    },
+    {
+     "w": "respuestas",
+     "s": 17.268
+    },
+    {
+     "w": "a",
+     "s": 17.847
+    },
+    {
+     "w": "clientes",
+     "s": 17.915
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo hablar al móvil y pegar el texto.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Convierte esta nota en un presupuesto»",
+    "sello": "Habla y listo",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 19.648,
+   "dur": 5.16,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 19.748
+    },
+    {
+     "w": "saber",
+     "s": 20.066
+    },
+    {
+     "w": "nada",
+     "s": 20.373
+    },
+    {
+     "w": "técnico",
+     "s": 20.612
+    },
+    {
+     "w": "Solo",
+     "s": 22.016
+    },
+    {
+     "w": "hablar",
+     "s": 22.414
+    },
+    {
+     "w": "al",
+     "s": 22.664
+    },
+    {
+     "w": "móvil",
+     "s": 22.766
+    },
+    {
+     "w": "y",
+     "s": 23.096
+    },
+    {
+     "w": "pegar",
+     "s": 23.153
+    },
+    {
+     "w": "el",
+     "s": 23.414
+    },
+    {
+     "w": "texto",
+     "s": 23.528
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 25.088,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 25.188
+    },
+    {
+     "w": "diez",
+     "s": 25.506
+    },
+    {
+     "w": "prompts",
+     "s": 25.733
+    },
+    {
+     "w": "para",
+     "s": 26.108
+    },
+    {
+     "w": "negocios",
+     "s": 26.29
+    },
+    {
+     "w": "gratis",
+     "s": 26.949
+    },
+    {
+     "w": "Comenta",
+     "s": 28.308
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 28.74
+    },
+    {
+     "w": "y",
+     "s": 29.388
+    },
+    {
+     "w": "te",
+     "s": 29.433
+    },
+    {
+     "w": "los",
+     "s": 29.536
+    },
+    {
+     "w": "mando",
+     "s": 29.695
+    }
+   ]
+  }
+ ]
+}

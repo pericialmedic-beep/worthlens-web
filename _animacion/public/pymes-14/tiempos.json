@@ -1,0 +1,425 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 32.736,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Y si la IA te escribiera la felicitación de Navidad para cada cliente? Personal, cercana, y en un minuto.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     "50 clientes",
+     "Navidad",
+     "Sin tiempo",
+     "Mensaje genérico",
+     "Copiar y pegar"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Felicita en 1 min"
+   },
+   "inicio": 0.4,
+   "dur": 7.344,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 0.5
+    },
+    {
+     "w": "si",
+     "s": 0.659
+    },
+    {
+     "w": "la",
+     "s": 0.795
+    },
+    {
+     "w": "IA",
+     "s": 0.955
+    },
+    {
+     "w": "te",
+     "s": 1.159
+    },
+    {
+     "w": "escribiera",
+     "s": 1.284
+    },
+    {
+     "w": "la",
+     "s": 1.795
+    },
+    {
+     "w": "felicitación",
+     "s": 1.909
+    },
+    {
+     "w": "de",
+     "s": 2.568
+    },
+    {
+     "w": "Navidad",
+     "s": 2.648
+    },
+    {
+     "w": "para",
+     "s": 3.068
+    },
+    {
+     "w": "cada",
+     "s": 3.25
+    },
+    {
+     "w": "cliente",
+     "s": 3.5
+    },
+    {
+     "w": "Personal",
+     "s": 4.825
+    },
+    {
+     "w": "cercana",
+     "s": 5.541
+    },
+    {
+     "w": "y",
+     "s": 6.166
+    },
+    {
+     "w": "en",
+     "s": 6.245
+    },
+    {
+     "w": "un",
+     "s": 6.359
+    },
+    {
+     "w": "minuto",
+     "s": 6.439
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Le das el nombre y lo que compró, y te escribe el saludo personal, el agradecimiento, y un detalle para enero.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Felicitación · Marta",
+    "items": [
+     [
+      "saludo",
+      "Saludo personal"
+     ],
+     [
+      "agradecimiento",
+      "Agradecimiento"
+     ],
+     [
+      "detalle",
+      "Detalle para enero"
+     ]
+    ]
+   },
+   "inicio": 8.024,
+   "dur": 6.528,
+   "palabras": [
+    {
+     "w": "Le",
+     "s": 8.124
+    },
+    {
+     "w": "das",
+     "s": 8.363
+    },
+    {
+     "w": "el",
+     "s": 8.556
+    },
+    {
+     "w": "nombre",
+     "s": 8.658
+    },
+    {
+     "w": "y",
+     "s": 9.01
+    },
+    {
+     "w": "lo",
+     "s": 9.079
+    },
+    {
+     "w": "que",
+     "s": 9.192
+    },
+    {
+     "w": "compró",
+     "s": 9.306
+    },
+    {
+     "w": "y",
+     "s": 9.897
+    },
+    {
+     "w": "te",
+     "s": 9.942
+    },
+    {
+     "w": "escribe",
+     "s": 10.067
+    },
+    {
+     "w": "el",
+     "s": 10.465
+    },
+    {
+     "w": "saludo",
+     "s": 10.567
+    },
+    {
+     "w": "personal",
+     "s": 10.908
+    },
+    {
+     "w": "el",
+     "s": 11.556
+    },
+    {
+     "w": "agradecimiento",
+     "s": 11.669
+    },
+    {
+     "w": "y",
+     "s": 12.59
+    },
+    {
+     "w": "un",
+     "s": 12.681
+    },
+    {
+     "w": "detalle",
+     "s": 12.806
+    },
+    {
+     "w": "para",
+     "s": 13.158
+    },
+    {
+     "w": "enero",
+     "s": 13.34
+    }
+   ]
+  },
+  {
+   "escena": "tareas",
+   "texto": "Y con el mismo truco: ofertas, horarios de fiestas, y mensajes de Año Nuevo.",
+   "visual": {
+    "tipo": "tarjetas",
+    "items": [
+     [
+      "ofertas",
+      "calendario",
+      "Ofertas"
+     ],
+     [
+      "horarios",
+      "calendario",
+      "Horarios de fiestas"
+     ],
+     [
+      "mensajes",
+      "chat",
+      "Año Nuevo"
+     ]
+    ]
+   },
+   "inicio": 14.832,
+   "dur": 5.208,
+   "palabras": [
+    {
+     "w": "Y",
+     "s": 14.932
+    },
+    {
+     "w": "con",
+     "s": 15.068
+    },
+    {
+     "w": "el",
+     "s": 15.239
+    },
+    {
+     "w": "mismo",
+     "s": 15.33
+    },
+    {
+     "w": "truco",
+     "s": 15.637
+    },
+    {
+     "w": "ofertas",
+     "s": 16.137
+    },
+    {
+     "w": "horarios",
+     "s": 16.796
+    },
+    {
+     "w": "de",
+     "s": 17.182
+    },
+    {
+     "w": "fiestas",
+     "s": 17.284
+    },
+    {
+     "w": "y",
+     "s": 17.921
+    },
+    {
+     "w": "mensajes",
+     "s": 18.0
+    },
+    {
+     "w": "de",
+     "s": 18.523
+    },
+    {
+     "w": "Año",
+     "s": 18.648
+    },
+    {
+     "w": "Nuevo",
+     "s": 18.852
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Sin saber nada técnico. Solo copiar el prompt y tu lista de clientes.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Felicita la Navidad a estos clientes»",
+    "sello": "Copiar y pegar",
+    "sello_en": "técnico",
+    "burbuja_en": "Solo"
+   },
+   "inicio": 20.32,
+   "dur": 5.448,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 20.42
+    },
+    {
+     "w": "saber",
+     "s": 20.738
+    },
+    {
+     "w": "nada",
+     "s": 21.045
+    },
+    {
+     "w": "técnico",
+     "s": 21.284
+    },
+    {
+     "w": "Solo",
+     "s": 22.688
+    },
+    {
+     "w": "copiar",
+     "s": 23.04
+    },
+    {
+     "w": "el",
+     "s": 23.37
+    },
+    {
+     "w": "prompt",
+     "s": 23.484
+    },
+    {
+     "w": "y",
+     "s": 23.756
+    },
+    {
+     "w": "tu",
+     "s": 23.813
+    },
+    {
+     "w": "lista",
+     "s": 23.915
+    },
+    {
+     "w": "de",
+     "s": 24.211
+    },
+    {
+     "w": "clientes",
+     "s": 24.325
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "NEGOCIO",
+    "regalo": "10 prompts para negocios",
+    "palabra_en": "Comenta"
+   },
+   "inicio": 26.048,
+   "dur": 5.808,
+   "palabras": [
+    {
+     "w": "Tengo",
+     "s": 26.148
+    },
+    {
+     "w": "diez",
+     "s": 26.466
+    },
+    {
+     "w": "prompts",
+     "s": 26.693
+    },
+    {
+     "w": "para",
+     "s": 27.068
+    },
+    {
+     "w": "negocios",
+     "s": 27.25
+    },
+    {
+     "w": "gratis",
+     "s": 27.909
+    },
+    {
+     "w": "Comenta",
+     "s": 29.268
+    },
+    {
+     "w": "NEGOCIO",
+     "s": 29.7
+    },
+    {
+     "w": "y",
+     "s": 30.348
+    },
+    {
+     "w": "te",
+     "s": 30.393
+    },
+    {
+     "w": "los",
+     "s": 30.496
+    },
+    {
+     "w": "mando",
+     "s": 30.655
+    }
+   ]
+  }
+ ]
+}

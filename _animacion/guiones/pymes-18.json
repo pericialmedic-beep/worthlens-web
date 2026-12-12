@@ -1,0 +1,16 @@
+{
+ "id": "pymes-18",
+ "producto": "Automatiza Tu Negocio con IA (N108729343C) vía /negocio/",
+ "frases": [
+  {"escena": "gancho", "texto": "Si eres autónomo o tienes una pyme: ¿qué pasa si le preguntas a la IA cuánto deberías cobrar? Te sorprende.",
+   "visual": {"tipo": "caos", "items": ["¿Cobro poco?", "¿Cobro mucho?", "Miedo a perder clientes", "Copias al vecino", "Sin margen"], "ayudante_en": "IA", "etiqueta": "¿Cuánto cobro?"}},
+  {"escena": "demo", "texto": "Le das tus gastos, tus horas, y lo que cobra tu competencia. Y te calcula tu precio mínimo, tu precio justo, y tu margen.",
+   "visual": {"tipo": "checks", "titulo": "Tu precio", "items": [["mínimo", "Precio mínimo"], ["justo", "Precio justo"], ["margen", "Tu margen"]]}},
+  {"escena": "tareas", "texto": "Y con el mismo truco: subir precios, crear packs, y explicar la tarifa al cliente.",
+   "visual": {"tipo": "tarjetas", "items": [["subir", "grafico", "Subir precios"], ["packs", "calendario", "Crear packs"], ["explicar", "chat", "Explicar la tarifa"]]}},
+  {"escena": "facil", "texto": "Sin saber nada técnico. Solo copiar el prompt y poner tus números.",
+   "visual": {"tipo": "dialogo", "burbuja": "«Calcula mi precio con estos gastos y horas»", "sello": "Copiar y pegar", "sello_en": "técnico", "burbuja_en": "Solo"}},
+  {"escena": "cierre", "texto": "Tengo diez prompts para negocios, gratis. Comenta NEGOCIO, y te los mando.",
+   "visual": {"tipo": "cta", "palabra": "NEGOCIO", "regalo": "10 prompts para negocios", "palabra_en": "Comenta"}}
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 20.96,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si eres autónomo o tienes una pyme y un cliente te escribe enfadado, no contestes en caliente. Pásaselo a la IA.",
+   "visual": {
+    "tipo": "caos",
+    "resultado": "Cliente enfadado, calmado en 30 s",
+    "items": [
+     "«¡Es una vergüenza!»",
+     "Cliente enfadado",
+     "Te pones nervioso",
+     "Respondes mal"
+    ],
+    "ayudante_en": "IA",
+    "etiqueta": "Respuesta en calma"
+   },
+   "inicio": 0.4,
+   "dur": 7.584,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.5
+    },
+    {
+     "w": "eres",
+     "s": 0.746
+    },
+    {
+     "w": "autónomo",
+     "s": 0.946
+    },
+    {
+     "w": "o",
+     "s": 1.426
+    },
+    {
+     "w": "tienes",
+     "s": 1.493
+    },
+    {
+     "w": "una",
+     "s": 1.795
+    },
+    {
+     "w": "pyme",
+     "s": 1.962
+    },
+    {
+     "w": "y",
+     "s": 2.275
+    },
+    {
+     "w": "un",
+     "s": 2.397
+    },
+    {
+     "w": "cliente",
+     "s": 2.509
+    },
+    {
+     "w": "te",
+     "s": 2.911
+    },
+    {
+     "w": "escribe",
+     "s": 3.011
+    },
+    {
+     "w": "enfadado",
+     "s": 3.391
+    },
+    {
+     "w": "no",
+     "s": 3.982
+    },
+    {
+     "w": "contestes",
+     "s": 4.094
+    },
+    {
+     "w": "en",
+     "s": 4.607
+    },
+    {
+     "w": "caliente",
+     "s": 4.708
+    },
+    {
+     "w": "Pásaselo",
+     "s": 6.019
+    },
+    {
+     "w": "a",
+     "s": 6.611
+    },
+    {
+     "w": "la",
+     "s": 6.667
+    },
+    {
+     "w": "IA",
+     "s": 6.812
+    }
+   ]
+  },
+  {
+   "escena": "demo",
+   "texto": "Te escribe una respuesta tranquila, con disculpa y solución.",
+   "visual": {
+    "tipo": "checks",
+    "titulo": "Respuesta al cliente",
+    "items": [
+     [
+      "tranquila",
+      "Tono tranquilo"
+     ],
+     [
+      "disculpa",
+      "Disculpa justa"
+     ],
+     [
+      "solución",
+      "Solución concreta"
+     ]
+    ]
+   },
+   "inicio": 8.264,
+   "dur": 3.984,
+   "palabras": [
+    {
+     "w": "Te",
+     "s": 8.364
+    },
+    {
+     "w": "escribe",
+     "s": 8.543
+    },
+    {
+     "w": "una",
+     "s": 8.944
+    },
+    {
+     "w": "respuesta",
+     "s": 9.123
+    },
+    {
+     "w": "tranquila",
+     "s": 9.603
+    },
+    {
+     "w": "con",
+     "s": 10.217
+    },
+    {
+     "w": "disculpa",
+     "s": 10.384
+    },
+    {
+     "w": "y",
+     "s": 10.819
+    },
+    {
+     "w": "solución",
+     "s": 10.886
+    }
+   ]
+  },
+  {
+   "escena": "facil",
+   "texto": "Solo pegas su mensaje y le dices: contéstale con calma.",
+   "visual": {
+    "tipo": "dialogo",
+    "burbuja": "«Contéstale con calma y ofrécele una solución»",
+    "sello": "Copiar y pegar",
+    "sello_en": "pegas",
+    "burbuja_en": "contéstale"
+   },
+   "inicio": 12.528,
+   "dur": 4.008,
+   "palabras": [
+    {
+     "w": "Solo",
+     "s": 12.628
+    },
+    {
+     "w": "pegas",
+     "s": 13.007
+    },
+    {
+     "w": "su",
+     "s": 13.298
+    },
+    {
+     "w": "mensaje",
+     "s": 13.398
+    },
+    {
+     "w": "y",
+     "s": 13.911
+    },
+    {
+     "w": "le",
+     "s": 13.978
+    },
+    {
+     "w": "dices",
+     "s": 14.09
+    },
+    {
+     "w": "contéstale",
+     "s": 14.615
+    },
+    {
+     "w": "con",
+     "s": 15.184
+    },
+    {
+     "w": "calma",
+     "s": 15.351
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Tienes diez prompts gratis en el enlace de mi perfil.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "MI PERFIL",
+    "etiqueta": "🔗 Enlace en",
+    "regalo": "10 prompts gratis",
+    "palabra_en": "enlace"
+   },
+   "inicio": 16.816,
+   "dur": 3.264,
+   "palabras": [
+    {
+     "w": "Tienes",
+     "s": 16.916
+    },
+    {
+     "w": "diez",
+     "s": 17.262
+    },
+    {
+     "w": "prompts",
+     "s": 17.463
+    },
+    {
+     "w": "gratis",
+     "s": 17.787
+    },
+    {
+     "w": "en",
+     "s": 18.144
+    },
+    {
+     "w": "el",
+     "s": 18.244
+    },
+    {
+     "w": "enlace",
+     "s": 18.333
+    },
+    {
+     "w": "de",
+     "s": 18.679
+    },
+    {
+     "w": "mi",
+     "s": 18.758
+    },
+    {
+     "w": "perfil",
+     "s": 18.869
+    }
+   ]
+  }
+ ]
+}
