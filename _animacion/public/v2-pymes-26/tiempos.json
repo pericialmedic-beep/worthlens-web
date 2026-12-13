@@ -1,0 +1,246 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 16.922,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Tus clientes antiguos te pueden llenar enero.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Llena enero con",
+     "CLIENTES ANTIGUOS"
+    ],
+    "sub": "Escríbeles esto 👇",
+    "emoji": "📈",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 3.072,
+   "palabras": [
+    {
+     "w": "Tus",
+     "s": 0.15
+    },
+    {
+     "w": "clientes",
+     "s": 0.389
+    },
+    {
+     "w": "antiguos",
+     "s": 0.846
+    },
+    {
+     "w": "te",
+     "s": 1.357
+    },
+    {
+     "w": "pueden",
+     "s": 1.465
+    },
+    {
+     "w": "llenar",
+     "s": 1.726
+    },
+    {
+     "w": "enero",
+     "s": 1.987
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con lo que vendes. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Tengo un negocio de [sector]. Escribe un mensaje cercano para clientes que no vienen desde hace meses: recuérdales [servicio], dales un motivo para volver en enero y un plazo claro."
+   },
+   "inicio": 3.272,
+   "dur": 4.92,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 3.372
+    },
+    {
+     "w": "este",
+     "s": 3.752
+    },
+    {
+     "w": "prompt",
+     "s": 3.97
+    },
+    {
+     "w": "con",
+     "s": 4.252
+    },
+    {
+     "w": "lo",
+     "s": 4.394
+    },
+    {
+     "w": "que",
+     "s": 4.481
+    },
+    {
+     "w": "vendes",
+     "s": 4.589
+    },
+    {
+     "w": "Cambia",
+     "s": 5.822
+    },
+    {
+     "w": "lo",
+     "s": 6.213
+    },
+    {
+     "w": "que",
+     "s": 6.311
+    },
+    {
+     "w": "va",
+     "s": 6.42
+    },
+    {
+     "w": "entre",
+     "s": 6.55
+    },
+    {
+     "w": "corchetes",
+     "s": 6.789
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Un mensaje personal, un motivo para volver y una fecha límite para reservar.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Listo para enviar",
+    "items": [
+     [
+      "personal",
+      "Mensaje personal"
+     ],
+     [
+      "motivo",
+      "Motivo para volver"
+     ],
+     [
+      "plazo",
+      "Fecha límite clara"
+     ]
+    ]
+   },
+   "inicio": 8.342,
+   "dur": 4.56,
+   "palabras": [
+    {
+     "w": "Un",
+     "s": 8.442
+    },
+    {
+     "w": "mensaje",
+     "s": 8.627
+    },
+    {
+     "w": "personal",
+     "s": 9.051
+    },
+    {
+     "w": "un",
+     "s": 9.659
+    },
+    {
+     "w": "motivo",
+     "s": 9.746
+    },
+    {
+     "w": "para",
+     "s": 10.094
+    },
+    {
+     "w": "volver",
+     "s": 10.268
+    },
+    {
+     "w": "y",
+     "s": 10.605
+    },
+    {
+     "w": "una",
+     "s": 10.681
+    },
+    {
+     "w": "fecha",
+     "s": 10.833
+    },
+    {
+     "w": "límite",
+     "s": 11.105
+    },
+    {
+     "w": "para",
+     "s": 11.464
+    },
+    {
+     "w": "reservar",
+     "s": 11.627
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta ENERO si lo vas a mandar.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "ENERO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 13.052,
+   "dur": 3.12,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 13.152
+    },
+    {
+     "w": "y",
+     "s": 13.804
+    },
+    {
+     "w": "comenta",
+     "s": 13.848
+    },
+    {
+     "w": "ENERO",
+     "s": 14.228
+    },
+    {
+     "w": "si",
+     "s": 14.522
+    },
+    {
+     "w": "lo",
+     "s": 14.652
+    },
+    {
+     "w": "vas",
+     "s": 14.761
+    },
+    {
+     "w": "a",
+     "s": 14.945
+    },
+    {
+     "w": "mandar",
+     "s": 14.989
+    }
+   ]
+  }
+ ]
+}

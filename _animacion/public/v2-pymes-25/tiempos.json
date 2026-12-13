@@ -1,0 +1,266 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 19.778,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Presupuesto enviado y el cliente no contesta. Mándale esto.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Presupuesto sin respuesta",
+     "= VENTA PERDIDA"
+    ],
+    "sub": "Mándale esto 👇",
+    "emoji": "📩",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 4.872,
+   "palabras": [
+    {
+     "w": "Presupuesto",
+     "s": 0.15
+    },
+    {
+     "w": "enviado",
+     "s": 0.737
+    },
+    {
+     "w": "y",
+     "s": 1.161
+    },
+    {
+     "w": "el",
+     "s": 1.237
+    },
+    {
+     "w": "cliente",
+     "s": 1.346
+    },
+    {
+     "w": "no",
+     "s": 1.737
+    },
+    {
+     "w": "contesta",
+     "s": 1.857
+    },
+    {
+     "w": "Mándale",
+     "s": 3.22
+    },
+    {
+     "w": "esto",
+     "s": 3.774
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pon tu sector. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Envié un presupuesto de [servicio] a [cliente] hace [X] días y no contesta. Escríbeme un WhatsApp corto y sin presión para retomarlo, con una pregunta fácil de responder."
+   },
+   "inicio": 5.072,
+   "dur": 4.896,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 5.172
+    },
+    {
+     "w": "este",
+     "s": 5.552
+    },
+    {
+     "w": "prompt",
+     "s": 5.77
+    },
+    {
+     "w": "y",
+     "s": 6.063
+    },
+    {
+     "w": "pon",
+     "s": 6.118
+    },
+    {
+     "w": "tu",
+     "s": 6.324
+    },
+    {
+     "w": "sector",
+     "s": 6.422
+    },
+    {
+     "w": "Cambia",
+     "s": 7.589
+    },
+    {
+     "w": "lo",
+     "s": 7.981
+    },
+    {
+     "w": "que",
+     "s": 8.079
+    },
+    {
+     "w": "va",
+     "s": 8.187
+    },
+    {
+     "w": "entre",
+     "s": 8.318
+    },
+    {
+     "w": "corchetes",
+     "s": 8.557
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Un mensaje que no agobia, una pregunta fácil y una segunda opción si sigue sin contestar.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "En 30 segundos",
+    "items": [
+     [
+      "mensaje",
+      "Mensaje sin presión"
+     ],
+     [
+      "pregunta",
+      "Pregunta fácil de responder"
+     ],
+     [
+      "plan",
+      "Plan B si no contesta"
+     ]
+    ]
+   },
+   "inicio": 10.118,
+   "dur": 5.304,
+   "palabras": [
+    {
+     "w": "Un",
+     "s": 10.218
+    },
+    {
+     "w": "mensaje",
+     "s": 10.403
+    },
+    {
+     "w": "que",
+     "s": 10.848
+    },
+    {
+     "w": "no",
+     "s": 10.946
+    },
+    {
+     "w": "agobia",
+     "s": 11.088
+    },
+    {
+     "w": "una",
+     "s": 11.598
+    },
+    {
+     "w": "pregunta",
+     "s": 11.751
+    },
+    {
+     "w": "fácil",
+     "s": 12.131
+    },
+    {
+     "w": "y",
+     "s": 12.501
+    },
+    {
+     "w": "una",
+     "s": 12.598
+    },
+    {
+     "w": "segunda",
+     "s": 12.751
+    },
+    {
+     "w": "opción",
+     "s": 13.153
+    },
+    {
+     "w": "si",
+     "s": 13.544
+    },
+    {
+     "w": "sigue",
+     "s": 13.664
+    },
+    {
+     "w": "sin",
+     "s": 13.925
+    },
+    {
+     "w": "contestar",
+     "s": 14.098
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta PRESUPUESTO si te pasa a menudo.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "PRESUPUESTO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 15.572,
+   "dur": 3.456,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 15.672
+    },
+    {
+     "w": "y",
+     "s": 16.335
+    },
+    {
+     "w": "comenta",
+     "s": 16.379
+    },
+    {
+     "w": "PRESUPUESTO",
+     "s": 16.737
+    },
+    {
+     "w": "si",
+     "s": 17.313
+    },
+    {
+     "w": "te",
+     "s": 17.444
+    },
+    {
+     "w": "pasa",
+     "s": 17.552
+    },
+    {
+     "w": "a",
+     "s": 17.824
+    },
+    {
+     "w": "menudo",
+     "s": 17.868
+    }
+   ]
+  }
+ ]
+}

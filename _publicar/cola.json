@@ -301,10 +301,37 @@
   "formato": "Expectativa vs realidad",
   "palabra": "perfil",
   "destino": "/negocio/",
-  "estado": "borrador",
+  "estado": "programado",
   "texto": "Si eres autónomo o tienes una pyme y te dejan plantado en las citas, esto te ahorra horas perdidas 📅 La IA te escribe el recordatorio del día antes, el aviso de última hora y tu norma para cancelar.\n\n🔗 Prompts gratis en el enlace de mi perfil.\n¿Te han dado plantón este mes? Responde SÍ o NO 👇\n(La web incluye enlaces de afiliado.)\n\n#autonomos #pymes #citas",
   "youtube_titulo": "Cómo evitar que los clientes falten a la cita con ChatGPT #shorts",
   "tiktok_titulo": "Menos citas perdidas, en 1 minuto",
-  "youtube_texto": "Prompt para copiar:\n«Tengo un negocio de [sector] con citas. Escríbeme 3 mensajes de WhatsApp cortos y amables: un recordatorio el día antes que pida confirmar, un aviso 2 horas antes y mi norma para cancelar con [X] horas de antelación. Usa [nombre del cliente] y [hora].»\n\nMás prompts gratis 👉 https://pericialmedic-beep.github.io/worthlens-web/negocio/?src=yt-pymes-24-citas-plantado\nAviso: la web incluye enlaces de afiliado; si compras un curso, WorthLens recibe una comisión sin coste extra para ti.\n\n#autonomos #pymes #chatgpt"
+  "youtube_texto": "Prompt para copiar:\n«Tengo un negocio de [sector] con citas. Escríbeme 3 mensajes de WhatsApp cortos y amables: un recordatorio el día antes que pida confirmar, un aviso 2 horas antes y mi norma para cancelar con [X] horas de antelación. Usa [nombre del cliente] y [hora].»\n\nMás prompts gratis 👉 https://pericialmedic-beep.github.io/worthlens-web/negocio/?src=yt-pymes-24-citas-plantado\nAviso: la web incluye enlaces de afiliado; si compras un curso, WorthLens recibe una comisión sin coste extra para ti.\n\n#autonomos #pymes #chatgpt",
+  "video_v2": "v2-pymes-24.mp4"
+ },
+ {
+  "fecha": "2026-12-17",
+  "hora": "17:00",
+  "video": "v2-pymes-25.mp4",
+  "formato": "Choque + prompt en pantalla (presupuesto sin respuesta)",
+  "palabra": "PRESUPUESTO",
+  "destino": "/negocio/",
+  "estado": "programado",
+  "texto": "Presupuesto sin respuesta = venta perdida 📩 Este prompt te escribe el mensaje para retomarlo sin agobiar.\n\n📌 Guárdalo para usarlo.\n💬 Comenta PRESUPUESTO si te pasa a menudo.\n🔗 Más prompts gratis en el enlace de mi perfil. (La web incluye enlaces de afiliado.)\n\n#autonomos #pymes #ventas",
+  "tiktok_titulo": "Presupuesto sin respuesta: mándale esto",
+  "youtube_titulo": "Qué decir si un cliente no contesta a tu presupuesto (ChatGPT) #shorts",
+  "youtube_texto": "Prompt para copiar:\n«Envié un presupuesto de [servicio] a [cliente] hace [X] días y no contesta. Escríbeme un WhatsApp corto y sin presión para retomarlo, con una pregunta fácil de responder, y un segundo mensaje por si sigue sin contestar en 5 días.»\n\nMás prompts gratis 👉 https://pericialmedic-beep.github.io/worthlens-web/negocio/?src=yt-v2-pymes-25\nAviso: la web incluye enlaces de afiliado; si compras un curso, WorthLens recibe una comisión sin coste extra para ti.\n\n#autonomos #pymes #chatgpt"
+ },
+ {
+  "fecha": "2026-12-17",
+  "hora": "20:00",
+  "video": "v2-pymes-26.mp4",
+  "formato": "Choque + prompt en pantalla (reactivar clientes antiguos)",
+  "palabra": "ENERO",
+  "destino": "/negocio/",
+  "estado": "borrador",
+  "texto": "Tus clientes antiguos te pueden llenar enero 📈 Este prompt les escribe un mensaje personal con un motivo para volver.\n\n📌 Guárdalo para usarlo.\n💬 Comenta ENERO si lo vas a mandar.\n🔗 Más prompts gratis en el enlace de mi perfil. (La web incluye enlaces de afiliado.)\n\n#autonomos #pymes #clientes",
+  "tiktok_titulo": "Llena enero con clientes antiguos",
+  "youtube_titulo": "Cómo recuperar clientes antiguos con ChatGPT #shorts",
+  "youtube_texto": "Prompt para copiar:\n«Tengo un negocio de [sector]. Escribe un mensaje cercano para clientes que no vienen desde hace meses: recuérdales [servicio], dales un motivo para volver en enero y un plazo claro para reservar. Máximo 5 líneas.»\n\nMás prompts gratis 👉 https://pericialmedic-beep.github.io/worthlens-web/negocio/?src=yt-v2-pymes-26\nAviso: la web incluye enlaces de afiliado; si compras un curso, WorthLens recibe una comisión sin coste extra para ti.\n\n#autonomos #pymes #chatgpt"
  }
 ]

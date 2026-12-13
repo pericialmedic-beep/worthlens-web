@@ -1,0 +1,65 @@
+{
+ "id": "v2-pymes-26",
+ "base": "pymes-26",
+ "version": "v2 gancho de choque (13-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Tus clientes antiguos te pueden llenar enero.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Llena enero con",
+     "CLIENTES ANTIGUOS"
+    ],
+    "sub": "Escríbeles esto 👇",
+    "emoji": "📈",
+    "publico": "AUTÓNOMOS Y PYMES"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con lo que vendes. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Tengo un negocio de [sector]. Escribe un mensaje cercano para clientes que no vienen desde hace meses: recuérdales [servicio], dales un motivo para volver en enero y un plazo claro."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Un mensaje personal, un motivo para volver y una fecha límite para reservar.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Listo para enviar",
+    "items": [
+     [
+      "personal",
+      "Mensaje personal"
+     ],
+     [
+      "motivo",
+      "Motivo para volver"
+     ],
+     [
+      "plazo",
+      "Fecha límite clara"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta ENERO si lo vas a mandar.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "ENERO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}
