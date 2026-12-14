@@ -328,10 +328,25 @@
   "formato": "Choque + prompt en pantalla (reactivar clientes antiguos)",
   "palabra": "ENERO",
   "destino": "/negocio/",
-  "estado": "borrador",
+  "estado": "programado",
   "texto": "Tus clientes antiguos te pueden llenar enero 📈 Este prompt les escribe un mensaje personal con un motivo para volver.\n\n📌 Guárdalo para usarlo.\n💬 Comenta ENERO si lo vas a mandar.\n🔗 Más prompts gratis en el enlace de mi perfil. (La web incluye enlaces de afiliado.)\n\n#autonomos #pymes #clientes",
   "tiktok_titulo": "Llena enero con clientes antiguos",
   "youtube_titulo": "Cómo recuperar clientes antiguos con ChatGPT #shorts",
-  "youtube_texto": "Prompt para copiar:\n«Tengo un negocio de [sector]. Escribe un mensaje cercano para clientes que no vienen desde hace meses: recuérdales [servicio], dales un motivo para volver en enero y un plazo claro para reservar. Máximo 5 líneas.»\n\nMás prompts gratis 👉 https://pericialmedic-beep.github.io/worthlens-web/negocio/?src=yt-v2-pymes-26\nAviso: la web incluye enlaces de afiliado; si compras un curso, WorthLens recibe una comisión sin coste extra para ti.\n\n#autonomos #pymes #chatgpt"
+  "youtube_texto": "Prompt para copiar:\n«Tengo un negocio de [sector]. Escribe un mensaje cercano para clientes que no vienen desde hace meses: recuérdales [servicio], dales un motivo para volver en enero y un plazo claro para reservar. Máximo 5 líneas.»\n\nMás prompts gratis 👉 https://pericialmedic-beep.github.io/worthlens-web/negocio/?src=yt-v2-pymes-26\nAviso: la web incluye enlaces de afiliado; si compras un curso, WorthLens recibe una comisión sin coste extra para ti.\n\n#autonomos #pymes #chatgpt",
+  "nota": "TikTok 17-12 20:00; YouTube 18-12 13:00 (YouTube solo deja 2 al día en Buffer)"
+ },
+ {
+  "fecha": "2026-12-18",
+  "hora": "13:00",
+  "video": "v2-pymes-27.mp4",
+  "formato": "Choque + prompt en pantalla (manual de bienvenida del primer empleado)",
+  "palabra": "EQUIPO",
+  "destino": "/negocio/",
+  "estado": "programado",
+  "nota": "TikTok 18-12 13:00; YouTube 18-12 17:00",
+  "texto": "Tu primer empleado empieza el lunes: dale esto el primer día 🧑‍💼 Este prompt te escribe su manual de bienvenida en 1 minuto.\n\n📌 Guárdalo para usarlo.\n💬 Comenta EQUIPO si vas a contratar.\n🔗 Más prompts gratis en el enlace de mi perfil. (La web incluye enlaces de afiliado.)\n\n#autonomos #pymes #empleo",
+  "tiktok_titulo": "Manual del primer empleado en 1 minuto",
+  "youtube_titulo": "Cómo hacer un manual de bienvenida para tu primer empleado con ChatGPT #shorts",
+  "youtube_texto": "Prompt para copiar:\n«Tengo un negocio de [sector] y contrato a mi primer empleado como [puesto]. Escríbeme un manual de bienvenida de 1 página: horario, tareas del día, normas, a quién preguntar y qué tiene que saber hacer al final de la primera semana.»\n\nMás prompts gratis 👉 https://pericialmedic-beep.github.io/worthlens-web/negocio/?src=yt-v2-pymes-27\nAviso: la web incluye enlaces de afiliado; si compras un curso, WorthLens recibe una comisión sin coste extra para ti.\n\n#autonomos #pymes #chatgpt"
  }
 ]

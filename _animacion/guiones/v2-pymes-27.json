@@ -1,0 +1,56 @@
+{
+ "id": "v2-pymes-27",
+ "base": "pymes-27",
+ "version": "v2 gancho de choque (14-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Tu primer empleado empieza el lunes. Dale esto el primer día.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Primer empleado:",
+     "MANUAL EN 1 MINUTO"
+    ],
+    "sub": "Dáselo el primer día 👇",
+    "emoji": "🧑‍💼",
+    "publico": "AUTÓNOMOS Y PYMES"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pon tu negocio. Cambia lo que va entre corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Tengo un negocio de [sector] y contrato a mi primer empleado como [puesto]. Escríbeme un manual de bienvenida de 1 página: horario, tareas del día, normas y a quién preguntar."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Tareas claras, normas por escrito y cero preguntas repetidas.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Manual listo",
+    "items": [
+      ["tareas", "Tareas del día"],
+      ["normas", "Normas por escrito"],
+      ["dudas", "A quién preguntar"]
+    ]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta EQUIPO si vas a contratar.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "EQUIPO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}
