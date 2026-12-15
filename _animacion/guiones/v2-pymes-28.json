@@ -1,0 +1,53 @@
+{
+ "id": "v2-pymes-28",
+ "base": "pymes-28",
+ "version": "v2 gancho de choque (15-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Sin condiciones por escrito, el cliente te cambia el trabajo gratis.",
+   "visual": {
+    "tipo": "choque",
+    "choque": ["Sin condiciones escritas:", "TRABAJAS GRATIS"],
+    "sub": "Mándale esto antes de empezar 👇",
+    "emoji": "📝",
+    "publico": "AUTÓNOMOS Y PYMES"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt antes de empezar cualquier encargo.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Voy a hacer [trabajo] para [cliente] por [precio]. Escríbeme un WhatsApp corto con lo que incluye, lo que no, el plazo, la forma de pago y cuánto cuestan los cambios extra."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Qué incluye, qué no y cuánto cuestan los cambios. Todo claro.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Condiciones listas",
+    "items": [
+      ["incluye", "Qué incluye y qué no"],
+      ["plazo", "Plazo y forma de pago"],
+      ["extras", "Precio de los cambios"]
+    ]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta CONDICIONES si te ha pasado.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "CONDICIONES",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

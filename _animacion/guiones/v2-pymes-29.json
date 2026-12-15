@@ -1,0 +1,53 @@
+{
+ "id": "v2-pymes-29",
+ "base": "pymes-29",
+ "version": "v2 gancho de choque (15-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "En enero sube tus precios sin perder clientes. Así se avisa.",
+   "visual": {
+    "tipo": "choque",
+    "choque": ["Enero:", "SUBE PRECIOS SIN PERDER CLIENTES"],
+    "sub": "El aviso que nadie te enseña 👇",
+    "emoji": "💶",
+    "publico": "AUTÓNOMOS Y PYMES"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pon tu subida.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Subo mis precios un [X] % desde el [fecha] en mi negocio de [sector]. Escribe un aviso corto y cercano para mis clientes: el motivo, lo que siguen recibiendo y una ventaja si reservan antes."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Un aviso claro, con motivo y con una ventaja para reservar ya.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Aviso listo",
+    "items": [
+      ["motivo", "El motivo, sin excusas"],
+      ["valor", "Lo que siguen recibiendo"],
+      ["ventaja", "Ventaja por reservar ya"]
+    ]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta PRECIOS si vas a subirlos.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "PRECIOS",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}
