@@ -1,0 +1,230 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 16.922,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Sin condiciones por escrito, el cliente te cambia el trabajo gratis.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Sin condiciones escritas:",
+     "TRABAJAS GRATIS"
+    ],
+    "sub": "Mándale esto antes de empezar 👇",
+    "emoji": "📝",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 4.44,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 0.15
+    },
+    {
+     "w": "condiciones",
+     "s": 0.433
+    },
+    {
+     "w": "por",
+     "s": 1.009
+    },
+    {
+     "w": "escrito",
+     "s": 1.15
+    },
+    {
+     "w": "el",
+     "s": 1.737
+    },
+    {
+     "w": "cliente",
+     "s": 1.867
+    },
+    {
+     "w": "te",
+     "s": 2.28
+    },
+    {
+     "w": "cambia",
+     "s": 2.378
+    },
+    {
+     "w": "el",
+     "s": 2.726
+    },
+    {
+     "w": "trabajo",
+     "s": 2.835
+    },
+    {
+     "w": "gratis",
+     "s": 3.204
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt antes de empezar cualquier encargo.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Voy a hacer [trabajo] para [cliente] por [precio]. Escríbeme un WhatsApp corto con lo que incluye, lo que no, el plazo, la forma de pago y cuánto cuestan los cambios extra."
+   },
+   "inicio": 4.64,
+   "dur": 3.288,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 4.74
+    },
+    {
+     "w": "este",
+     "s": 5.12
+    },
+    {
+     "w": "prompt",
+     "s": 5.338
+    },
+    {
+     "w": "antes",
+     "s": 5.599
+    },
+    {
+     "w": "de",
+     "s": 5.86
+    },
+    {
+     "w": "empezar",
+     "s": 5.947
+    },
+    {
+     "w": "cualquier",
+     "s": 6.327
+    },
+    {
+     "w": "encargo",
+     "s": 6.686
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Qué incluye, qué no y cuánto cuestan los cambios. Todo claro.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Condiciones listas",
+    "items": [
+     [
+      "incluye",
+      "Qué incluye y qué no"
+     ],
+     [
+      "plazo",
+      "Plazo y forma de pago"
+     ],
+     [
+      "extras",
+      "Precio de los cambios"
+     ]
+    ]
+   },
+   "inicio": 8.078,
+   "dur": 4.68,
+   "palabras": [
+    {
+     "w": "Qué",
+     "s": 8.178
+    },
+    {
+     "w": "incluye",
+     "s": 8.352
+    },
+    {
+     "w": "qué",
+     "s": 8.928
+    },
+    {
+     "w": "no",
+     "s": 9.026
+    },
+    {
+     "w": "y",
+     "s": 9.189
+    },
+    {
+     "w": "cuánto",
+     "s": 9.254
+    },
+    {
+     "w": "cuestan",
+     "s": 9.558
+    },
+    {
+     "w": "los",
+     "s": 9.874
+    },
+    {
+     "w": "cambios",
+     "s": 10.015
+    },
+    {
+     "w": "Todo",
+     "s": 11.258
+    },
+    {
+     "w": "claro",
+     "s": 11.563
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta CONDICIONES si te ha pasado.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "CONDICIONES",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 12.908,
+   "dur": 3.264,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 13.008
+    },
+    {
+     "w": "y",
+     "s": 13.693
+    },
+    {
+     "w": "comenta",
+     "s": 13.736
+    },
+    {
+     "w": "CONDICIONES",
+     "s": 14.084
+    },
+    {
+     "w": "si",
+     "s": 14.649
+    },
+    {
+     "w": "te",
+     "s": 14.758
+    },
+    {
+     "w": "ha",
+     "s": 14.856
+    },
+    {
+     "w": "pasado",
+     "s": 14.91
+    }
+   ]
+  }
+ ]
+}
