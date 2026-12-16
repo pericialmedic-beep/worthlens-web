@@ -1,0 +1,246 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 16.61,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Tu primer empleado te cuesta mucho más que su sueldo. Calcúlalo antes de contratar.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Primer empleado:",
+     "CUESTA MÁS QUE SU SUELDO"
+    ],
+    "sub": "Calcúlalo antes de firmar 👇",
+    "emoji": "🧾",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 5.496,
+   "palabras": [
+    {
+     "w": "Tu",
+     "s": 0.15
+    },
+    {
+     "w": "primer",
+     "s": 0.302
+    },
+    {
+     "w": "empleado",
+     "s": 0.585
+    },
+    {
+     "w": "te",
+     "s": 1.02
+    },
+    {
+     "w": "cuesta",
+     "s": 1.117
+    },
+    {
+     "w": "mucho",
+     "s": 1.389
+    },
+    {
+     "w": "más",
+     "s": 1.65
+    },
+    {
+     "w": "que",
+     "s": 1.857
+    },
+    {
+     "w": "su",
+     "s": 1.954
+    },
+    {
+     "w": "sueldo",
+     "s": 2.074
+    },
+    {
+     "w": "Calcúlalo",
+     "s": 3.274
+    },
+    {
+     "w": "antes",
+     "s": 3.861
+    },
+    {
+     "w": "de",
+     "s": 4.133
+    },
+    {
+     "w": "contratar",
+     "s": 4.22
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con tus números.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Voy a contratar a mi primer empleado en España como [puesto], [horas] a la semana, con un sueldo bruto de [X] € al mes. Calcula el coste total aproximado para mi empresa al mes y al año, y cuánto tengo que facturar de más para cubrirlo. Dime qué debo confirmar con mi gestor."
+   },
+   "inicio": 5.696,
+   "dur": 2.496,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 5.796
+    },
+    {
+     "w": "este",
+     "s": 6.187
+    },
+    {
+     "w": "prompt",
+     "s": 6.405
+    },
+    {
+     "w": "con",
+     "s": 6.676
+    },
+    {
+     "w": "tus",
+     "s": 6.839
+    },
+    {
+     "w": "números",
+     "s": 6.981
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "El coste real, lo que tienes que facturar y qué preguntar a tu gestor.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Coste real",
+    "items": [
+     [
+      "coste",
+      "Coste total al mes y al año"
+     ],
+     [
+      "facturar",
+      "Cuánto facturar de más"
+     ],
+     [
+      "gestor",
+      "Qué confirmar con tu gestor"
+     ]
+    ]
+   },
+   "inicio": 8.342,
+   "dur": 4.128,
+   "palabras": [
+    {
+     "w": "El",
+     "s": 8.442
+    },
+    {
+     "w": "coste",
+     "s": 8.692
+    },
+    {
+     "w": "real",
+     "s": 9.007
+    },
+    {
+     "w": "lo",
+     "s": 9.485
+    },
+    {
+     "w": "que",
+     "s": 9.583
+    },
+    {
+     "w": "tienes",
+     "s": 9.703
+    },
+    {
+     "w": "que",
+     "s": 9.985
+    },
+    {
+     "w": "facturar",
+     "s": 10.094
+    },
+    {
+     "w": "y",
+     "s": 10.507
+    },
+    {
+     "w": "qué",
+     "s": 10.551
+    },
+    {
+     "w": "preguntar",
+     "s": 10.67
+    },
+    {
+     "w": "a",
+     "s": 11.105
+    },
+    {
+     "w": "tu",
+     "s": 11.17
+    },
+    {
+     "w": "gestor",
+     "s": 11.268
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta EQUIPO si vas a contratar.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "EQUIPO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 12.62,
+   "dur": 3.24,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 12.72
+    },
+    {
+     "w": "y",
+     "s": 13.383
+    },
+    {
+     "w": "comenta",
+     "s": 13.427
+    },
+    {
+     "w": "EQUIPO",
+     "s": 13.807
+    },
+    {
+     "w": "si",
+     "s": 14.144
+    },
+    {
+     "w": "vas",
+     "s": 14.274
+    },
+    {
+     "w": "a",
+     "s": 14.47
+    },
+    {
+     "w": "contratar",
+     "s": 14.524
+    }
+   ]
+  }
+ ]
+}

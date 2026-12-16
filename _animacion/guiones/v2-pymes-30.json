@@ -1,0 +1,65 @@
+{
+ "id": "v2-pymes-30",
+ "base": "pymes-30",
+ "version": "v2 gancho de choque (16-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Tu primer empleado te cuesta mucho más que su sueldo. Calcúlalo antes de contratar.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Primer empleado:",
+     "CUESTA MÁS QUE SU SUELDO"
+    ],
+    "sub": "Calcúlalo antes de firmar 👇",
+    "emoji": "🧾",
+    "publico": "AUTÓNOMOS Y PYMES"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con tus números.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Voy a contratar a mi primer empleado en España como [puesto], [horas] a la semana, con un sueldo bruto de [X] € al mes. Calcula el coste total aproximado para mi empresa al mes y al año, y cuánto tengo que facturar de más para cubrirlo. Dime qué debo confirmar con mi gestor."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "El coste real, lo que tienes que facturar y qué preguntar a tu gestor.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Coste real",
+    "items": [
+     [
+      "coste",
+      "Coste total al mes y al año"
+     ],
+     [
+      "facturar",
+      "Cuánto facturar de más"
+     ],
+     [
+      "gestor",
+      "Qué confirmar con tu gestor"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta EQUIPO si vas a contratar.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "EQUIPO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 18.05,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "No cierres el año a ciegas. Descubre qué cliente te da más dinero en diez segundos.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "No cierres el año",
+     "A CIEGAS"
+    ],
+    "sub": "Tu mejor cliente en 10 segundos 👇",
+    "emoji": "📊",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 5.76,
+   "palabras": [
+    {
+     "w": "No",
+     "s": 0.15
+    },
+    {
+     "w": "cierres",
+     "s": 0.422
+    },
+    {
+     "w": "el",
+     "s": 0.759
+    },
+    {
+     "w": "año",
+     "s": 0.878
+    },
+    {
+     "w": "a",
+     "s": 1.074
+    },
+    {
+     "w": "ciegas",
+     "s": 1.128
+    },
+    {
+     "w": "Descubre",
+     "s": 2.415
+    },
+    {
+     "w": "qué",
+     "s": 2.937
+    },
+    {
+     "w": "cliente",
+     "s": 3.057
+    },
+    {
+     "w": "te",
+     "s": 3.48
+    },
+    {
+     "w": "da",
+     "s": 3.578
+    },
+    {
+     "w": "más",
+     "s": 3.687
+    },
+    {
+     "w": "dinero",
+     "s": 3.861
+    },
+    {
+     "w": "en",
+     "s": 4.176
+    },
+    {
+     "w": "diez",
+     "s": 4.274
+    },
+    {
+     "w": "segundos",
+     "s": 4.47
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pega tus facturas.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Te pego mis facturas de este año: [pega la lista con cliente, fecha e importe]. Dime qué 5 clientes me han dado más dinero, qué meses fueron los peores y 3 ideas concretas para facturar más el año que viene."
+   },
+   "inicio": 5.96,
+   "dur": 2.808,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 6.06
+    },
+    {
+     "w": "este",
+     "s": 6.43
+    },
+    {
+     "w": "prompt",
+     "s": 6.647
+    },
+    {
+     "w": "y",
+     "s": 6.94
+    },
+    {
+     "w": "pega",
+     "s": 6.995
+    },
+    {
+     "w": "tus",
+     "s": 7.245
+    },
+    {
+     "w": "facturas",
+     "s": 7.397
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Tus mejores clientes, tus peores meses y tres ideas para el año que viene.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Tu año en claro",
+    "items": [
+     [
+      "top",
+      "Tus 5 mejores clientes"
+     ],
+     [
+      "meses",
+      "Tus meses flojos"
+     ],
+     [
+      "ideas",
+      "3 ideas para facturar más"
+     ]
+    ]
+   },
+   "inicio": 8.918,
+   "dur": 4.608,
+   "palabras": [
+    {
+     "w": "Tus",
+     "s": 9.018
+    },
+    {
+     "w": "mejores",
+     "s": 9.235
+    },
+    {
+     "w": "clientes",
+     "s": 9.648
+    },
+    {
+     "w": "tus",
+     "s": 10.333
+    },
+    {
+     "w": "peores",
+     "s": 10.507
+    },
+    {
+     "w": "meses",
+     "s": 10.855
+    },
+    {
+     "w": "y",
+     "s": 11.17
+    },
+    {
+     "w": "tres",
+     "s": 11.225
+    },
+    {
+     "w": "ideas",
+     "s": 11.475
+    },
+    {
+     "w": "para",
+     "s": 11.822
+    },
+    {
+     "w": "el",
+     "s": 12.007
+    },
+    {
+     "w": "año",
+     "s": 12.116
+    },
+    {
+     "w": "que",
+     "s": 12.301
+    },
+    {
+     "w": "viene",
+     "s": 12.409
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta CIFRAS si aún no has cerrado el año.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "CIFRAS",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 13.676,
+   "dur": 3.624,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 13.776
+    },
+    {
+     "w": "y",
+     "s": 14.45
+    },
+    {
+     "w": "comenta",
+     "s": 14.493
+    },
+    {
+     "w": "CIFRAS",
+     "s": 14.852
+    },
+    {
+     "w": "si",
+     "s": 15.222
+    },
+    {
+     "w": "aún",
+     "s": 15.352
+    },
+    {
+     "w": "no",
+     "s": 15.548
+    },
+    {
+     "w": "has",
+     "s": 15.656
+    },
+    {
+     "w": "cerrado",
+     "s": 15.776
+    },
+    {
+     "w": "el",
+     "s": 16.124
+    },
+    {
+     "w": "año",
+     "s": 16.222
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 16.97,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Pon esto en tu puerta antes de Navidad o perderás clientes. El cartel y el aviso, en un minuto.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Navidad:",
+     "AVISA TU HORARIO YA"
+    ],
+    "sub": "Cartel + WhatsApp en 1 minuto 👇",
+    "emoji": "🎄",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 6.312,
+   "palabras": [
+    {
+     "w": "Pon",
+     "s": 0.15
+    },
+    {
+     "w": "esto",
+     "s": 0.367
+    },
+    {
+     "w": "en",
+     "s": 0.596
+    },
+    {
+     "w": "tu",
+     "s": 0.704
+    },
+    {
+     "w": "puerta",
+     "s": 0.802
+    },
+    {
+     "w": "antes",
+     "s": 1.096
+    },
+    {
+     "w": "de",
+     "s": 1.357
+    },
+    {
+     "w": "Navidad",
+     "s": 1.433
+    },
+    {
+     "w": "o",
+     "s": 1.846
+    },
+    {
+     "w": "perderás",
+     "s": 1.9
+    },
+    {
+     "w": "clientes",
+     "s": 2.291
+    },
+    {
+     "w": "El",
+     "s": 3.709
+    },
+    {
+     "w": "cartel",
+     "s": 3.948
+    },
+    {
+     "w": "y",
+     "s": 4.307
+    },
+    {
+     "w": "el",
+     "s": 4.361
+    },
+    {
+     "w": "aviso",
+     "s": 4.459
+    },
+    {
+     "w": "en",
+     "s": 4.959
+    },
+    {
+     "w": "un",
+     "s": 5.067
+    },
+    {
+     "w": "minuto",
+     "s": 5.143
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pon tus fechas.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Mi negocio de [sector] cierra o cambia de horario estos días: [fechas y horas]. Escríbeme el texto de un cartel para la puerta, un WhatsApp para mis clientes y un post corto para redes. Que sea cercano y diga cómo reservar antes."
+   },
+   "inicio": 6.512,
+   "dur": 2.568,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 6.612
+    },
+    {
+     "w": "este",
+     "s": 6.992
+    },
+    {
+     "w": "prompt",
+     "s": 7.21
+    },
+    {
+     "w": "y",
+     "s": 7.503
+    },
+    {
+     "w": "pon",
+     "s": 7.558
+    },
+    {
+     "w": "tus",
+     "s": 7.742
+    },
+    {
+     "w": "fechas",
+     "s": 7.905
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Cartel, WhatsApp y post, listos para usar.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Avisos listos",
+    "items": [
+     [
+      "cartel",
+      "Cartel para la puerta"
+     ],
+     [
+      "whatsapp",
+      "WhatsApp a tus clientes"
+     ],
+     [
+      "post",
+      "Post para redes"
+     ]
+    ]
+   },
+   "inicio": 9.23,
+   "dur": 3.168,
+   "palabras": [
+    {
+     "w": "Cartel",
+     "s": 9.33
+    },
+    {
+     "w": "WhatsApp",
+     "s": 9.906
+    },
+    {
+     "w": "y",
+     "s": 10.243
+    },
+    {
+     "w": "post",
+     "s": 10.308
+    },
+    {
+     "w": "listos",
+     "s": 10.732
+    },
+    {
+     "w": "para",
+     "s": 11.123
+    },
+    {
+     "w": "usar",
+     "s": 11.276
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta HORARIO si cierras estas fiestas.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "HORARIO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 12.548,
+   "dur": 3.672,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 12.648
+    },
+    {
+     "w": "y",
+     "s": 13.311
+    },
+    {
+     "w": "comenta",
+     "s": 13.355
+    },
+    {
+     "w": "HORARIO",
+     "s": 13.735
+    },
+    {
+     "w": "si",
+     "s": 14.094
+    },
+    {
+     "w": "cierras",
+     "s": 14.224
+    },
+    {
+     "w": "estas",
+     "s": 14.583
+    },
+    {
+     "w": "fiestas",
+     "s": 14.887
+    }
+   ]
+  }
+ ]
+}

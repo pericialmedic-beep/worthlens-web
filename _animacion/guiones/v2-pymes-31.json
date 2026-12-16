@@ -1,0 +1,65 @@
+{
+ "id": "v2-pymes-31",
+ "base": "pymes-31",
+ "version": "v2 gancho de choque (16-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Pon esto en tu puerta antes de Navidad o perderás clientes. El cartel y el aviso, en un minuto.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Navidad:",
+     "AVISA TU HORARIO YA"
+    ],
+    "sub": "Cartel + WhatsApp en 1 minuto 👇",
+    "emoji": "🎄",
+    "publico": "AUTÓNOMOS Y PYMES"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pon tus fechas.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Mi negocio de [sector] cierra o cambia de horario estos días: [fechas y horas]. Escríbeme el texto de un cartel para la puerta, un WhatsApp para mis clientes y un post corto para redes. Que sea cercano y diga cómo reservar antes."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Cartel, WhatsApp y post, listos para usar.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Avisos listos",
+    "items": [
+     [
+      "cartel",
+      "Cartel para la puerta"
+     ],
+     [
+      "whatsapp",
+      "WhatsApp a tus clientes"
+     ],
+     [
+      "post",
+      "Post para redes"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta HORARIO si cierras estas fiestas.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "HORARIO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}
