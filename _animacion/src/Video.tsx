@@ -118,7 +118,7 @@ export const Video: React.FC<VideoProps> = ({tiempos}) => {
           </Sequence>
         );
       })}
-      {fr[0].visual?.tipo === 'choque' ? (
+      {['choque', 'movil'].includes(fr[0].visual?.tipo) ? (
         <Subtitulos frases={fr.slice(1)} />
       ) : fr[0].visual?.resultado ? (
         <>

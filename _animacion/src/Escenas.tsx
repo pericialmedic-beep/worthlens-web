@@ -319,7 +319,52 @@ const Prompt: React.FC<EP> = ({frase, frases, desde}) => {
   );
 };
 
-const MAPA: Record<string, React.FC<EP>> = {caos: Caos, checks: Checks, tarjetas: Tarjetas, dialogo: Dialogo, cta: Cta, choque: Choque, prompt: Prompt};
+
+// ---------- v3: MÓVIL CON EL RESULTADO YA HECHO (movimiento + dato concreto desde el fotograma 0) ----------
+const Movil: React.FC<EP> = ({frase, desde}) => {
+  const {t, fps} = useT(desde);
+  const v = frase.visual;
+  // el móvil ya se ve en el fotograma 0 y sigue subiendo: hay movimiento desde el principio
+  const sube = interpolate(t, [0, 0.55], [330, 0], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const giro = interpolate(t, [0, 0.55], [7, -3], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const golpe = interpolate(t, [0, 0.2], [1.1, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2))});
+  const lineas: [string, string][] = v.lineas ?? [];
+  const sello = pop(t, 0.9, fps, 8);
+  return (
+    <AbsoluteFill style={{background: v.fondo ?? C.sun, overflow: 'hidden'}}>
+      <AbsoluteFill style={{background: `repeating-conic-gradient(from ${t * 25}deg at 50% 60%, rgba(255,255,255,.22) 0deg 9deg, rgba(255,255,255,0) 9deg 22deg)`}} />
+      <div style={{position: 'absolute', top: 190, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
+        <div style={{background: C.coral, color: C.cream, border: `6px solid ${C.navy}`, borderRadius: 999, padding: '10px 34px', fontWeight: 700, fontSize: 42, letterSpacing: 2, boxShadow: `0 8px 0 ${C.navy}`}}>{v.publico ?? 'AUTÓNOMOS Y PYMES'}</div>
+      </div>
+      <div style={{position: 'absolute', top: 300, left: 40, right: 40, textAlign: 'center', transform: `scale(${golpe}) rotate(-2deg)`}}>
+        <div style={{fontWeight: 700, fontSize: v.titulo?.length > 22 ? 96 : 112, lineHeight: 1.02, color: C.cream, WebkitTextStroke: `10px ${C.navy}`, paintOrder: 'stroke fill', textShadow: `0 12px 0 ${C.navy}`}}>{v.titulo}</div>
+      </div>
+      {/* móvil */}
+      <div style={{position: 'absolute', top: 640, left: 165, width: 750, height: 1180, transform: `translateY(${sube}px) rotate(${giro}deg)`}}>
+        <div style={{width: '100%', height: '100%', background: C.navy, borderRadius: 90, padding: 26, boxSizing: 'border-box', boxShadow: '0 40px 80px rgba(0,0,0,.35)'}}>
+          <div style={{width: '100%', height: '100%', background: '#efeae2', borderRadius: 66, overflow: 'hidden', position: 'relative'}}>
+            <div style={{background: '#128c7e', color: 'white', padding: '34px 36px 24px', fontWeight: 700, fontSize: 40, display: 'flex', alignItems: 'center', gap: 20}}>
+              <div style={{width: 64, height: 64, borderRadius: 32, background: C.mint, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 38}}>{v.avatar ?? '🤖'}</div>
+              {v.app ?? 'IA'}
+            </div>
+            <div style={{padding: '30px 30px', display: 'flex', flexDirection: 'column', gap: 22}}>
+              {lineas.map(([k, txt], i) => (
+                <div key={i} style={{alignSelf: k === 'yo' ? 'flex-end' : 'flex-start', maxWidth: '88%', background: k === 'yo' ? '#d9fdd3' : 'white', borderRadius: 26, padding: '18px 26px', fontSize: 40, fontWeight: 600, lineHeight: 1.22, color: '#111', boxShadow: '0 3px 0 rgba(0,0,0,.12)'}}>
+                  {txt.split(/(\*[^*]+\*)/).map((seg, j) => seg.startsWith('*') ? <b key={j} style={{background: C.sun, borderRadius: 8, padding: '0 6px'}}>{seg.slice(1, -1)}</b> : <span key={j}>{seg}</span>)}
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+      {v.sello && (
+        <div style={{position: 'absolute', top: 1560, right: 40, transform: `scale(${sello}) rotate(-10deg)`, background: C.coral, color: C.cream, border: `7px solid ${C.navy}`, borderRadius: 30, padding: '16px 30px', fontWeight: 700, fontSize: 58, boxShadow: `0 10px 0 ${C.navy}`}}>{v.sello}</div>
+      )}
+    </AbsoluteFill>
+  );
+};
+
+const MAPA: Record<string, React.FC<EP>> = {caos: Caos, checks: Checks, tarjetas: Tarjetas, dialogo: Dialogo, cta: Cta, choque: Choque, prompt: Prompt, movil: Movil};
 
 export const Escena: React.FC<EP> = (p) => {
   const E = MAPA[p.frase.visual?.tipo] ?? Tarjetas;

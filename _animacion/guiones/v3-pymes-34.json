@@ -1,0 +1,83 @@
+{
+ "id": "v3-pymes-34",
+ "version": "v3 móvil con resultado (17-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si gastas lo de Hacienda, en enero llega el susto. La IA te dice cuánto apartar de cada factura.",
+   "visual": {
+    "tipo": "movil",
+    "titulo": "Aparta esto de cada factura",
+    "app": "Tu hucha de impuestos",
+    "avatar": "💶",
+    "lineas": [
+     [
+      "yo",
+      "Cobro 1.000 € + IVA. ¿Cuánto aparto?"
+     ],
+     [
+      "ia",
+      "IVA: *210 €* → no es tuyo"
+     ],
+     [
+      "ia",
+      "IRPF: *~20 % de lo que ganas*"
+     ],
+     [
+      "ia",
+      "Guárdalo en *una cuenta aparte*"
+     ],
+     [
+      "ia",
+      "Y confírmalo con tu gestor ✅"
+     ]
+    ],
+    "sello": "Sin sustos 🧾"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con tus números.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Soy autónomo en España, facturo unos [X] € al mes y tengo unos gastos de [Y] €. Dime cuánto debería apartar de cada factura para el IVA y el IRPF, cómo organizarlo en una cuenta aparte y qué debo confirmar con mi gestor."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Cuánto apartar, dónde guardarlo y qué preguntar a tu gestor.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Tu hucha",
+    "items": [
+     [
+      "coste",
+      "Cuánto apartar"
+     ],
+     [
+      "calendario",
+      "Cuenta aparte"
+     ],
+     [
+      "chat",
+      "Qué preguntar al gestor"
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta HUCHA si te ha pillado alguna vez.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "HUCHA",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "v3-pymes-33",
+ "version": "v3 móvil con resultado (17-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Tu empleado no rinde y no sabes cómo decírselo. La IA te escribe la conversación en 10 segundos.",
+   "visual": {
+    "tipo": "movil",
+    "titulo": "Tu empleado no rinde: díselo así",
+    "app": "Conversación lista",
+    "avatar": "🧑‍💼",
+    "lineas": [
+     ["yo", "Mi empleado llega tarde y deja tareas a medias. ¿Cómo se lo digo?"],
+     ["ia", "1. Empieza por algo que *hace bien*"],
+     ["ia", "2. Un hecho concreto: *3 retrasos este mes*"],
+     ["ia", "3. Pregunta: «¿Qué te está pasando?»"],
+     ["ia", "4. Acordad *un objetivo para el viernes*"]
+    ],
+    "sello": "10 segundos ⚡"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y cambia lo de los corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Tengo un negocio de [sector] y mi empleado [nombre] [problema: llega tarde, deja tareas a medias…]. Escríbeme cómo decírselo en una conversación de 5 minutos: qué decir primero, el hecho concreto, una pregunta para escucharle y un objetivo claro para la semana. Tono firme y respetuoso."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Sin gritos, sin perderle, y con un objetivo claro.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "La charla",
+    "items": [["chat", "Qué decir primero"], ["coste", "El hecho, sin atacar"], ["calendario", "Objetivo para el viernes"]]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta EQUIPO si te ha pasado.",
+   "visual": {"tipo": "cta", "palabra": "EQUIPO", "palabra_en": "comenta", "etiqueta": "💬 Comenta", "regalo": "📌 Guárdalo para usarlo"}
+  }
+ ]
+}

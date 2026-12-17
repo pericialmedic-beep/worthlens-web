@@ -1,0 +1,269 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 17.546,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Tu empleado no rinde y no sabes cómo decírselo. La IA te escribe la conversación en 10 segundos.",
+   "visual": {
+    "tipo": "movil",
+    "titulo": "Tu empleado no rinde: díselo así",
+    "app": "Conversación lista",
+    "avatar": "🧑‍💼",
+    "lineas": [
+     [
+      "yo",
+      "Mi empleado llega tarde y deja tareas a medias. ¿Cómo se lo digo?"
+     ],
+     [
+      "ia",
+      "1. Empieza por algo que *hace bien*"
+     ],
+     [
+      "ia",
+      "2. Un hecho concreto: *3 retrasos este mes*"
+     ],
+     [
+      "ia",
+      "3. Pregunta: «¿Qué te está pasando?»"
+     ],
+     [
+      "ia",
+      "4. Acordad *un objetivo para el viernes*"
+     ]
+    ],
+    "sello": "10 segundos ⚡"
+   },
+   "inicio": 0.05,
+   "dur": 6.576,
+   "palabras": [
+    {
+     "w": "Tu",
+     "s": 0.15
+    },
+    {
+     "w": "empleado",
+     "s": 0.346
+    },
+    {
+     "w": "no",
+     "s": 0.77
+    },
+    {
+     "w": "rinde",
+     "s": 0.889
+    },
+    {
+     "w": "y",
+     "s": 1.237
+    },
+    {
+     "w": "no",
+     "s": 1.302
+    },
+    {
+     "w": "sabes",
+     "s": 1.433
+    },
+    {
+     "w": "cómo",
+     "s": 1.748
+    },
+    {
+     "w": "decírselo",
+     "s": 1.943
+    },
+    {
+     "w": "La",
+     "s": 3.307
+    },
+    {
+     "w": "IA",
+     "s": 3.589
+    },
+    {
+     "w": "te",
+     "s": 3.785
+    },
+    {
+     "w": "escribe",
+     "s": 3.893
+    },
+    {
+     "w": "la",
+     "s": 4.274
+    },
+    {
+     "w": "conversación",
+     "s": 4.383
+    },
+    {
+     "w": "en",
+     "s": 4.98
+    },
+    {
+     "w": "10 segundos",
+     "s": 5.078
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y cambia lo de los corchetes.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Tengo un negocio de [sector] y mi empleado [nombre] [problema: llega tarde, deja tareas a medias…]. Escríbeme cómo decírselo en una conversación de 5 minutos: qué decir primero, el hecho concreto, una pregunta para escucharle y un objetivo claro para la semana. Tono firme y respetuoso."
+   },
+   "inicio": 6.776,
+   "dur": 3.072,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 6.876
+    },
+    {
+     "w": "este",
+     "s": 7.256
+    },
+    {
+     "w": "prompt",
+     "s": 7.474
+    },
+    {
+     "w": "y",
+     "s": 7.756
+    },
+    {
+     "w": "cambia",
+     "s": 7.811
+    },
+    {
+     "w": "lo",
+     "s": 8.159
+    },
+    {
+     "w": "de",
+     "s": 8.256
+    },
+    {
+     "w": "los",
+     "s": 8.333
+    },
+    {
+     "w": "corchetes",
+     "s": 8.474
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Sin gritos, sin perderle, y con un objetivo claro.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "La charla",
+    "items": [
+     [
+      "chat",
+      "Qué decir primero"
+     ],
+     [
+      "coste",
+      "El hecho, sin atacar"
+     ],
+     [
+      "calendario",
+      "Objetivo para el viernes"
+     ]
+    ]
+   },
+   "inicio": 9.998,
+   "dur": 3.576,
+   "palabras": [
+    {
+     "w": "Sin",
+     "s": 10.098
+    },
+    {
+     "w": "gritos",
+     "s": 10.359
+    },
+    {
+     "w": "sin",
+     "s": 10.859
+    },
+    {
+     "w": "perderle",
+     "s": 11.065
+    },
+    {
+     "w": "y",
+     "s": 11.641
+    },
+    {
+     "w": "con",
+     "s": 11.685
+    },
+    {
+     "w": "un",
+     "s": 11.859
+    },
+    {
+     "w": "objetivo",
+     "s": 11.968
+    },
+    {
+     "w": "claro",
+     "s": 12.413
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta EQUIPO si te ha pasado.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "EQUIPO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 13.724,
+   "dur": 3.072,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 13.824
+    },
+    {
+     "w": "y",
+     "s": 14.487
+    },
+    {
+     "w": "comenta",
+     "s": 14.531
+    },
+    {
+     "w": "EQUIPO",
+     "s": 14.911
+    },
+    {
+     "w": "si",
+     "s": 15.259
+    },
+    {
+     "w": "te",
+     "s": 15.389
+    },
+    {
+     "w": "ha",
+     "s": 15.487
+    },
+    {
+     "w": "pasado",
+     "s": 15.541
+    }
+   ]
+  }
+ ]
+}

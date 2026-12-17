@@ -1,0 +1,277 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 17.426,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Si gastas lo de Hacienda, en enero llega el susto. La IA te dice cuánto apartar de cada factura.",
+   "visual": {
+    "tipo": "movil",
+    "titulo": "Aparta esto de cada factura",
+    "app": "Tu hucha de impuestos",
+    "avatar": "💶",
+    "lineas": [
+     [
+      "yo",
+      "Cobro 1.000 € + IVA. ¿Cuánto aparto?"
+     ],
+     [
+      "ia",
+      "IVA: *210 €* → no es tuyo"
+     ],
+     [
+      "ia",
+      "IRPF: *~20 % de lo que ganas*"
+     ],
+     [
+      "ia",
+      "Guárdalo en *una cuenta aparte*"
+     ],
+     [
+      "ia",
+      "Y confírmalo con tu gestor ✅"
+     ]
+    ],
+    "sello": "Sin sustos 🧾"
+   },
+   "inicio": 0.05,
+   "dur": 6.456,
+   "palabras": [
+    {
+     "w": "Si",
+     "s": 0.15
+    },
+    {
+     "w": "gastas",
+     "s": 0.367
+    },
+    {
+     "w": "lo",
+     "s": 0.726
+    },
+    {
+     "w": "de",
+     "s": 0.835
+    },
+    {
+     "w": "Hacienda",
+     "s": 0.911
+    },
+    {
+     "w": "en",
+     "s": 1.487
+    },
+    {
+     "w": "enero",
+     "s": 1.617
+    },
+    {
+     "w": "llega",
+     "s": 1.9
+    },
+    {
+     "w": "el",
+     "s": 2.172
+    },
+    {
+     "w": "susto",
+     "s": 2.28
+    },
+    {
+     "w": "La",
+     "s": 3.491
+    },
+    {
+     "w": "IA",
+     "s": 3.763
+    },
+    {
+     "w": "te",
+     "s": 3.948
+    },
+    {
+     "w": "dice",
+     "s": 4.046
+    },
+    {
+     "w": "cuánto",
+     "s": 4.274
+    },
+    {
+     "w": "apartar",
+     "s": 4.557
+    },
+    {
+     "w": "de",
+     "s": 4.948
+    },
+    {
+     "w": "cada",
+     "s": 5.035
+    },
+    {
+     "w": "factura",
+     "s": 5.252
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con tus números.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Soy autónomo en España, facturo unos [X] € al mes y tengo unos gastos de [Y] €. Dime cuánto debería apartar de cada factura para el IVA y el IRPF, cómo organizarlo en una cuenta aparte y qué debo confirmar con mi gestor."
+   },
+   "inicio": 6.656,
+   "dur": 2.496,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 6.756
+    },
+    {
+     "w": "este",
+     "s": 7.147
+    },
+    {
+     "w": "prompt",
+     "s": 7.365
+    },
+    {
+     "w": "con",
+     "s": 7.636
+    },
+    {
+     "w": "tus",
+     "s": 7.799
+    },
+    {
+     "w": "números",
+     "s": 7.941
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Cuánto apartar, dónde guardarlo y qué preguntar a tu gestor.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Tu hucha",
+    "items": [
+     [
+      "coste",
+      "Cuánto apartar"
+     ],
+     [
+      "calendario",
+      "Cuenta aparte"
+     ],
+     [
+      "chat",
+      "Qué preguntar al gestor"
+     ]
+    ]
+   },
+   "inicio": 9.302,
+   "dur": 3.72,
+   "palabras": [
+    {
+     "w": "Cuánto",
+     "s": 9.402
+    },
+    {
+     "w": "apartar",
+     "s": 9.728
+    },
+    {
+     "w": "dónde",
+     "s": 10.293
+    },
+    {
+     "w": "guardarlo",
+     "s": 10.522
+    },
+    {
+     "w": "y",
+     "s": 11.043
+    },
+    {
+     "w": "qué",
+     "s": 11.098
+    },
+    {
+     "w": "preguntar",
+     "s": 11.206
+    },
+    {
+     "w": "a",
+     "s": 11.641
+    },
+    {
+     "w": "tu",
+     "s": 11.706
+    },
+    {
+     "w": "gestor",
+     "s": 11.815
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta HUCHA si te ha pillado alguna vez.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "HUCHA",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 13.172,
+   "dur": 3.504,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 13.272
+    },
+    {
+     "w": "y",
+     "s": 13.935
+    },
+    {
+     "w": "comenta",
+     "s": 13.979
+    },
+    {
+     "w": "HUCHA",
+     "s": 14.381
+    },
+    {
+     "w": "si",
+     "s": 14.62
+    },
+    {
+     "w": "te",
+     "s": 14.739
+    },
+    {
+     "w": "ha",
+     "s": 14.859
+    },
+    {
+     "w": "pillado",
+     "s": 14.924
+    },
+    {
+     "w": "alguna",
+     "s": 15.305
+    },
+    {
+     "w": "vez",
+     "s": 15.609
+    }
+   ]
+  }
+ ]
+}
