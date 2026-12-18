@@ -1,0 +1,257 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 17.114,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Una reseña de una estrella no se borra: se contesta. Y bien contestada, te trae clientes.",
+   "visual": {
+    "tipo": "movil",
+    "titulo": "Reseña de 1 ⭐ contestada",
+    "app": "Reseñas de Google",
+    "avatar": "⭐",
+    "lineas": [
+     [
+      "yo",
+      "⭐ «Pésimo servicio, no vuelvo»"
+     ],
+     [
+      "ia",
+      "Siento que no salió como esperaba"
+     ],
+     [
+      "ia",
+      "*Ya hemos cambiado* cómo lo hacemos"
+     ],
+     [
+      "ia",
+      "Escríbame y *lo solucionamos*"
+     ],
+     [
+      "ia",
+      "Respuesta lista en 10 s ✅"
+     ]
+    ],
+    "sello": "Sin perder clientes"
+   },
+   "inicio": 0.05,
+   "dur": 6.408,
+   "palabras": [
+    {
+     "w": "Una",
+     "s": 0.15
+    },
+    {
+     "w": "reseña",
+     "s": 0.4
+    },
+    {
+     "w": "de",
+     "s": 0.77
+    },
+    {
+     "w": "una",
+     "s": 0.878
+    },
+    {
+     "w": "estrella",
+     "s": 1.096
+    },
+    {
+     "w": "no",
+     "s": 1.498
+    },
+    {
+     "w": "se",
+     "s": 1.607
+    },
+    {
+     "w": "borra",
+     "s": 1.737
+    },
+    {
+     "w": "se",
+     "s": 2.183
+    },
+    {
+     "w": "contesta",
+     "s": 2.291
+    },
+    {
+     "w": "Y",
+     "s": 3.654
+    },
+    {
+     "w": "bien",
+     "s": 3.807
+    },
+    {
+     "w": "contestada",
+     "s": 4.013
+    },
+    {
+     "w": "te",
+     "s": 4.709
+    },
+    {
+     "w": "trae",
+     "s": 4.817
+    },
+    {
+     "w": "clientes",
+     "s": 5.057
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pega la reseña.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Tengo un negocio de [sector] y me han dejado esta reseña de 1 estrella en Google: [pega la reseña]. Escribe una respuesta pública, tranquila y profesional: agradece, reconoce el fallo sin culparte de más, di qué has cambiado e invita a hablar en privado. Máximo 5 líneas."
+   },
+   "inicio": 6.608,
+   "dur": 2.664,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 6.708
+    },
+    {
+     "w": "este",
+     "s": 7.088
+    },
+    {
+     "w": "prompt",
+     "s": 7.306
+    },
+    {
+     "w": "y",
+     "s": 7.599
+    },
+    {
+     "w": "pega",
+     "s": 7.654
+    },
+    {
+     "w": "la",
+     "s": 7.904
+    },
+    {
+     "w": "reseña",
+     "s": 8.001
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Calma, solución, y una invitación a hablar en privado.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Tu respuesta",
+    "items": [
+     [
+      "chat",
+      "Tono tranquilo"
+     ],
+     [
+      "grafico",
+      "Qué has mejorado"
+     ],
+     [
+      "calendario",
+      "Invitación a hablar"
+     ]
+    ]
+   },
+   "inicio": 9.422,
+   "dur": 3.672,
+   "palabras": [
+    {
+     "w": "Calma",
+     "s": 9.522
+    },
+    {
+     "w": "solución",
+     "s": 10.076
+    },
+    {
+     "w": "y",
+     "s": 10.707
+    },
+    {
+     "w": "una",
+     "s": 10.783
+    },
+    {
+     "w": "invitación",
+     "s": 10.935
+    },
+    {
+     "w": "a",
+     "s": 11.489
+    },
+    {
+     "w": "hablar",
+     "s": 11.544
+    },
+    {
+     "w": "en",
+     "s": 11.794
+    },
+    {
+     "w": "privado",
+     "s": 11.892
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta RESEÑA si te ha pasado.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "RESEÑA",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 13.244,
+   "dur": 3.12,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 13.344
+    },
+    {
+     "w": "y",
+     "s": 13.996
+    },
+    {
+     "w": "comenta",
+     "s": 14.04
+    },
+    {
+     "w": "RESEÑA",
+     "s": 14.409
+    },
+    {
+     "w": "si",
+     "s": 14.822
+    },
+    {
+     "w": "te",
+     "s": 14.942
+    },
+    {
+     "w": "ha",
+     "s": 15.051
+    },
+    {
+     "w": "pasado",
+     "s": 15.105
+    }
+   ]
+  }
+ ]
+}
