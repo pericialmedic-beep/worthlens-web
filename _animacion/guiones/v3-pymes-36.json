@@ -1,0 +1,55 @@
+{
+ "id": "v3-pymes-36",
+ "version": "v3 móvil con resultado (18-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Decir que sí a todo te está saliendo caro. Así se dice que no a un cliente sin perderlo.",
+   "visual": {
+    "tipo": "movil",
+    "titulo": "Dile que NO sin perderlo",
+    "app": "Cliente · WhatsApp",
+    "avatar": "🙅",
+    "lineas": [
+      ["yo", "¿Me lo tienes para mañana? 🙏"],
+      ["ia", "Mañana no llego a hacerlo bien"],
+      ["ia", "Te lo dejo *listo el jueves*"],
+      ["ia", "O mañana *solo la parte urgente*"],
+      ["ia", "¿Qué te viene mejor? ✅"]
+    ],
+    "sello": "Cliente contento"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pega lo que te pide.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Un cliente de mi negocio de [sector] me pide [lo que pide] y no puedo o no me compensa. Escríbeme un WhatsApp amable y firme que diga que no, explique el motivo en una frase y le ofrezca dos alternativas para que elija. Máximo 5 líneas."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Un no claro, con dos alternativas para que elija.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Tu respuesta",
+    "items": [["chat", "Un no amable"], ["grafico", "El motivo"], ["calendario", "Dos alternativas"]]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta LÍMITES si te cuesta decir que no.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "LÍMITES",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

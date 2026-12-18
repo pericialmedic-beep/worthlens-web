@@ -1,0 +1,55 @@
+{
+ "id": "v3-pymes-35",
+ "version": "v3 móvil con resultado (18-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Una reseña de una estrella no se borra: se contesta. Y bien contestada, te trae clientes.",
+   "visual": {
+    "tipo": "movil",
+    "titulo": "Reseña de 1 ⭐ contestada",
+    "app": "Reseñas de Google",
+    "avatar": "⭐",
+    "lineas": [
+      ["yo", "⭐ «Pésimo servicio, no vuelvo»"],
+      ["ia", "Siento que no salió como esperaba"],
+      ["ia", "*Ya hemos cambiado* cómo lo hacemos"],
+      ["ia", "Escríbame y *lo solucionamos*"],
+      ["ia", "Respuesta lista en 10 s ✅"]
+    ],
+    "sello": "Sin perder clientes"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y pega la reseña.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Tengo un negocio de [sector] y me han dejado esta reseña de 1 estrella en Google: [pega la reseña]. Escribe una respuesta pública, tranquila y profesional: agradece, reconoce el fallo sin culparte de más, di qué has cambiado e invita a hablar en privado. Máximo 5 líneas."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Calma, solución, y una invitación a hablar en privado.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Tu respuesta",
+    "items": [["chat", "Tono tranquilo"], ["grafico", "Qué has mejorado"], ["calendario", "Invitación a hablar"]]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta RESEÑA si te ha pasado.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "RESEÑA",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

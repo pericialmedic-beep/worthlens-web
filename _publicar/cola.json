@@ -440,11 +440,39 @@
   "formato": "v3 móvil con resultado + prompt (cuánto apartar para impuestos)",
   "palabra": "HUCHA",
   "destino": "/negocio/",
-  "estado": "borrador",
-  "nota": "Borrador en Buffer: el run del 18-12 lo programa (TikTok 20-12 17:00; YouTube 27-12 13:00)",
+  "estado": "programado",
+  "nota": "Programado el 18-12: TikTok 20-12 17:00; YouTube 27-12 13:00",
   "texto": "Aparta esto de cada factura o en enero llega el susto 💶 Este prompt te dice cuánto guardar para IVA e IRPF.\n\n📌 Guárdalo para usarlo.\n💬 Comenta HUCHA si te ha pillado alguna vez.\n🔗 Más prompts gratis en el enlace de mi perfil. (La web incluye enlaces de afiliado.)\n\n#autonomos #pymes #impuestos",
   "tiktok_titulo": "Aparta esto de cada factura",
   "youtube_titulo": "Cuánto apartar de cada factura para Hacienda (autónomos) #shorts",
   "youtube_texto": "Prompt para copiar:\n«Soy autónomo en España, facturo unos [X] € al mes y tengo unos gastos de [Y] €. Dime cuánto debería apartar de cada factura para el IVA y el IRPF, cómo organizarlo en una cuenta aparte y qué debo confirmar con mi gestor.»\n\nMás prompts gratis 👉 https://pericialmedic-beep.github.io/worthlens-web/negocio/?src=yt-v3-pymes-34\nAviso: la web incluye enlaces de afiliado; si compras un curso, WorthLens recibe una comisión sin coste extra para ti.\n\n#autonomos #pymes #chatgpt"
+ },
+ {
+  "fecha": "2026-12-20",
+  "hora": "20:00",
+  "video": "v3-pymes-35.mp4",
+  "formato": "v3 móvil con resultado + prompt (contestar reseña de 1 estrella)",
+  "palabra": "RESEÑA",
+  "destino": "/negocio/",
+  "estado": "programado",
+  "nota": "TikTok 20-12 20:00; YouTube borrador (canal lleno hasta el 27-12)",
+  "texto": "Una reseña de 1 estrella no se borra: se contesta ⭐ Este prompt te escribe la respuesta en 10 segundos, sin perder clientes.\n\n📌 Guárdalo para usarlo.\n💬 Comenta RESEÑA si te ha pasado.\n🔗 Más prompts gratis en el enlace de mi perfil. (La web incluye enlaces de afiliado.)\n\n#autonomos #pymes #reseñas",
+  "tiktok_titulo": "Reseña de 1 estrella contestada",
+  "youtube_titulo": "Cómo responder a una reseña de 1 estrella con ChatGPT #shorts",
+  "youtube_texto": "Prompt para copiar:\n«Tengo un negocio de [sector] y me han dejado esta reseña de 1 estrella en Google: [pega la reseña]. Escribe una respuesta pública, tranquila y profesional: agradece, reconoce el fallo sin culparte de más, di qué has cambiado e invita a hablar en privado. Máximo 5 líneas.»\n\nMás prompts gratis 👉 https://pericialmedic-beep.github.io/worthlens-web/negocio/?src=yt-v3-pymes-35\nAviso: la web incluye enlaces de afiliado; si compras un curso, WorthLens recibe una comisión sin coste extra para ti.\n\n#autonomos #pymes #chatgpt"
+ },
+ {
+  "fecha": "2026-12-21",
+  "hora": "13:00",
+  "video": "v3-pymes-36.mp4",
+  "formato": "v3 móvil con resultado + prompt (decir que no a un cliente)",
+  "palabra": "LÍMITES",
+  "destino": "/negocio/",
+  "estado": "programado",
+  "nota": "TikTok 21-12 13:00; YouTube borrador (canal lleno hasta el 27-12)",
+  "texto": "Decir que sí a todo te sale caro 🙅 Este prompt te escribe cómo decir que no a un cliente sin perderlo.\n\n📌 Guárdalo para usarlo.\n💬 Comenta LÍMITES si te cuesta decir que no.\n🔗 Más prompts gratis en el enlace de mi perfil. (La web incluye enlaces de afiliado.)\n\n#autonomos #pymes #clientes",
+  "tiktok_titulo": "Dile que no sin perderlo",
+  "youtube_titulo": "Cómo decir que no a un cliente sin perderlo (ChatGPT) #shorts",
+  "youtube_texto": "Prompt para copiar:\n«Un cliente de mi negocio de [sector] me pide [lo que pide] y no puedo o no me compensa. Escríbeme un WhatsApp amable y firme que diga que no, explique el motivo en una frase y le ofrezca dos alternativas para que elija. Máximo 5 líneas.»\n\nMás prompts gratis 👉 https://pericialmedic-beep.github.io/worthlens-web/negocio/?src=yt-v3-pymes-36\nAviso: la web incluye enlaces de afiliado; si compras un curso, WorthLens recibe una comisión sin coste extra para ti.\n\n#autonomos #pymes #chatgpt"
  }
 ]
