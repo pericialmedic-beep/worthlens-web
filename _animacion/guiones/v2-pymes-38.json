@@ -1,0 +1,48 @@
+{
+ "id": "v2-pymes-38",
+ "version": "v2 gancho de choque (19-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "En enero tu gestor te pedirá todo esto. Tenlo listo antes de las fiestas.",
+   "visual": {
+    "tipo": "choque",
+    "choque": ["Cierre de año:", "TU GESTOR TE PEDIRÁ ESTO"],
+    "sub": "Tenlo listo antes de Reyes 👇",
+    "emoji": "📂",
+    "publico": "AUTÓNOMOS Y PYMES"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y di a qué te dedicas.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Soy autónomo en España con un negocio de [sector]. Hazme una lista de todo lo que mi gestor me pedirá en enero para cerrar el cuarto trimestre y el año: facturas, gastos, tickets y bancos. Ordénala como checklist y dime qué suele olvidarse."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Tu checklist, lo que más se olvida y ni un recargo.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Tu checklist",
+    "items": [["calendario", "Todo lo que te pedirá"], ["grafico", "Lo que más se olvida"], ["chat", "Listo para enviar"]]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta GESTOR si siempre vas con prisas.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "GESTOR",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

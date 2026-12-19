@@ -1,0 +1,250 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 16.202,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "En enero tu gestor te pedirá todo esto. Tenlo listo antes de las fiestas.",
+   "visual": {
+    "tipo": "choque",
+    "choque": [
+     "Cierre de año:",
+     "TU GESTOR TE PEDIRÁ ESTO"
+    ],
+    "sub": "Tenlo listo antes de Reyes 👇",
+    "emoji": "📂",
+    "publico": "AUTÓNOMOS Y PYMES"
+   },
+   "inicio": 0.05,
+   "dur": 5.376,
+   "palabras": [
+    {
+     "w": "En",
+     "s": 0.15
+    },
+    {
+     "w": "enero",
+     "s": 0.378
+    },
+    {
+     "w": "tu",
+     "s": 0.639
+    },
+    {
+     "w": "gestor",
+     "s": 0.748
+    },
+    {
+     "w": "te",
+     "s": 1.117
+    },
+    {
+     "w": "pedirá",
+     "s": 1.226
+    },
+    {
+     "w": "todo",
+     "s": 1.541
+    },
+    {
+     "w": "esto",
+     "s": 1.802
+    },
+    {
+     "w": "Tenlo",
+     "s": 2.915
+    },
+    {
+     "w": "listo",
+     "s": 3.23
+    },
+    {
+     "w": "antes",
+     "s": 3.557
+    },
+    {
+     "w": "de",
+     "s": 3.828
+    },
+    {
+     "w": "las",
+     "s": 3.904
+    },
+    {
+     "w": "fiestas",
+     "s": 4.057
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt y di a qué te dedicas.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Soy autónomo en España con un negocio de [sector]. Hazme una lista de todo lo que mi gestor me pedirá en enero para cerrar el cuarto trimestre y el año: facturas, gastos, tickets y bancos. Ordénala como checklist y dime qué suele olvidarse."
+   },
+   "inicio": 5.576,
+   "dur": 2.712,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 5.676
+    },
+    {
+     "w": "este",
+     "s": 6.046
+    },
+    {
+     "w": "prompt",
+     "s": 6.252
+    },
+    {
+     "w": "y",
+     "s": 6.546
+    },
+    {
+     "w": "di",
+     "s": 6.6
+    },
+    {
+     "w": "a",
+     "s": 6.741
+    },
+    {
+     "w": "qué",
+     "s": 6.806
+    },
+    {
+     "w": "te",
+     "s": 6.915
+    },
+    {
+     "w": "dedicas",
+     "s": 7.013
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Tu checklist, lo que más se olvida y ni un recargo.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Tu checklist",
+    "items": [
+     [
+      "calendario",
+      "Todo lo que te pedirá"
+     ],
+     [
+      "grafico",
+      "Lo que más se olvida"
+     ],
+     [
+      "chat",
+      "Listo para enviar"
+     ]
+    ]
+   },
+   "inicio": 8.438,
+   "dur": 3.336,
+   "palabras": [
+    {
+     "w": "Tu",
+     "s": 8.538
+    },
+    {
+     "w": "checklist",
+     "s": 8.712
+    },
+    {
+     "w": "lo",
+     "s": 9.331
+    },
+    {
+     "w": "que",
+     "s": 9.462
+    },
+    {
+     "w": "más",
+     "s": 9.571
+    },
+    {
+     "w": "se",
+     "s": 9.745
+    },
+    {
+     "w": "olvida",
+     "s": 9.853
+    },
+    {
+     "w": "y",
+     "s": 10.212
+    },
+    {
+     "w": "ni",
+     "s": 10.277
+    },
+    {
+     "w": "un",
+     "s": 10.44
+    },
+    {
+     "w": "recargo",
+     "s": 10.538
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta GESTOR si siempre vas con prisas.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "GESTOR",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 11.924,
+   "dur": 3.528,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 12.024
+    },
+    {
+     "w": "y",
+     "s": 12.676
+    },
+    {
+     "w": "comenta",
+     "s": 12.72
+    },
+    {
+     "w": "GESTOR",
+     "s": 13.078
+    },
+    {
+     "w": "si",
+     "s": 13.448
+    },
+    {
+     "w": "siempre",
+     "s": 13.557
+    },
+    {
+     "w": "vas",
+     "s": 13.883
+    },
+    {
+     "w": "con",
+     "s": 14.067
+    },
+    {
+     "w": "prisas",
+     "s": 14.22
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 16.658,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Tu empleado te pide subir el sueldo y no sabes qué decir. La IA te prepara la respuesta.",
+   "visual": {
+    "tipo": "movil",
+    "titulo": "Te pide subida: respóndele así",
+    "app": "Tu empleado · WhatsApp",
+    "avatar": "🧑‍🔧",
+    "lineas": [
+     [
+      "yo",
+      "¿Podemos hablar de mi sueldo? 🙏"
+     ],
+     [
+      "ia",
+      "Claro, valoro mucho tu trabajo"
+     ],
+     [
+      "ia",
+      "Hoy puedo *+50 € al mes*"
+     ],
+     [
+      "ia",
+      "Y *+100 € en junio* si llegamos al objetivo"
+     ],
+     [
+      "ia",
+      "¿Lo vemos el lunes? ✅"
+     ]
+    ],
+    "sello": "Sin perderle"
+   },
+   "inicio": 0.05,
+   "dur": 5.904,
+   "palabras": [
+    {
+     "w": "Tu",
+     "s": 0.15
+    },
+    {
+     "w": "empleado",
+     "s": 0.335
+    },
+    {
+     "w": "te",
+     "s": 0.77
+    },
+    {
+     "w": "pide",
+     "s": 0.878
+    },
+    {
+     "w": "subir",
+     "s": 1.107
+    },
+    {
+     "w": "el",
+     "s": 1.4
+    },
+    {
+     "w": "sueldo",
+     "s": 1.509
+    },
+    {
+     "w": "y",
+     "s": 1.889
+    },
+    {
+     "w": "no",
+     "s": 1.954
+    },
+    {
+     "w": "sabes",
+     "s": 2.085
+    },
+    {
+     "w": "qué",
+     "s": 2.389
+    },
+    {
+     "w": "decir",
+     "s": 2.476
+    },
+    {
+     "w": "La",
+     "s": 3.6
+    },
+    {
+     "w": "IA",
+     "s": 3.883
+    },
+    {
+     "w": "te",
+     "s": 4.057
+    },
+    {
+     "w": "prepara",
+     "s": 4.154
+    },
+    {
+     "w": "la",
+     "s": 4.448
+    },
+    {
+     "w": "respuesta",
+     "s": 4.546
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con tus números.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Mi empleado [puesto] cobra [X] € brutos al mes y me pide una subida. Mi negocio de [sector] factura [Y] € al mes. Dime cuánto puedo subirle sin perder dinero y escríbeme una respuesta amable con una subida ahora y otra ligada a un objetivo."
+   },
+   "inicio": 6.104,
+   "dur": 2.496,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 6.204
+    },
+    {
+     "w": "este",
+     "s": 6.595
+    },
+    {
+     "w": "prompt",
+     "s": 6.813
+    },
+    {
+     "w": "con",
+     "s": 7.084
+    },
+    {
+     "w": "tus",
+     "s": 7.247
+    },
+    {
+     "w": "números",
+     "s": 7.389
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Cuánto puedes subir, y una respuesta que no le hace irse.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Tu respuesta",
+    "items": [
+     [
+      "grafico",
+      "Cuánto puedes subir"
+     ],
+     [
+      "calendario",
+      "Subida ligada a objetivo"
+     ],
+     [
+      "chat",
+      "El mensaje ya escrito"
+     ]
+    ]
+   },
+   "inicio": 8.75,
+   "dur": 3.624,
+   "palabras": [
+    {
+     "w": "Cuánto",
+     "s": 8.85
+    },
+    {
+     "w": "puedes",
+     "s": 9.176
+    },
+    {
+     "w": "subir",
+     "s": 9.459
+    },
+    {
+     "w": "y",
+     "s": 9.872
+    },
+    {
+     "w": "una",
+     "s": 9.959
+    },
+    {
+     "w": "respuesta",
+     "s": 10.111
+    },
+    {
+     "w": "que",
+     "s": 10.6
+    },
+    {
+     "w": "no",
+     "s": 10.709
+    },
+    {
+     "w": "le",
+     "s": 10.828
+    },
+    {
+     "w": "hace",
+     "s": 10.97
+    },
+    {
+     "w": "irse",
+     "s": 11.187
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta EQUIPO si ya te lo han pedido.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "EQUIPO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 12.524,
+   "dur": 3.384,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 12.624
+    },
+    {
+     "w": "y",
+     "s": 13.287
+    },
+    {
+     "w": "comenta",
+     "s": 13.331
+    },
+    {
+     "w": "EQUIPO",
+     "s": 13.711
+    },
+    {
+     "w": "si",
+     "s": 14.07
+    },
+    {
+     "w": "ya",
+     "s": 14.2
+    },
+    {
+     "w": "te",
+     "s": 14.341
+    },
+    {
+     "w": "lo",
+     "s": 14.45
+    },
+    {
+     "w": "han",
+     "s": 14.57
+    },
+    {
+     "w": "pedido",
+     "s": 14.689
+    }
+   ]
+  }
+ ]
+}

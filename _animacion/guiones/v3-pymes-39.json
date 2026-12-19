@@ -1,0 +1,55 @@
+{
+ "id": "v3-pymes-39",
+ "version": "v3 móvil con resultado (19-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Un descuento mal hecho en rebajas te hace trabajar gratis. La IA te dice tu límite.",
+   "visual": {
+    "tipo": "movil",
+    "titulo": "Rebajas sin perder dinero",
+    "app": "Tu calculadora de rebajas",
+    "avatar": "🏷️",
+    "lineas": [
+     ["yo", "Vendo a 40 €, me cuesta 26 €. ¿Cuánto rebajo?"],
+     ["ia", "Tu margen: *14 € (35 %)*"],
+     ["ia", "Con *-20 %* ganas solo 6 €"],
+     ["ia", "Mejor: *2.º a mitad de precio*"],
+     ["ia", "Vendes más y ganas más ✅"]
+    ],
+    "sello": "Margen a salvo"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con tus precios.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Tengo un negocio de [sector]. Vendo [producto o servicio] a [precio] € y me cuesta [coste] €. Dime qué descuento máximo puedo hacer en rebajas sin perder dinero y propón 3 ofertas que vendan más sin bajar tanto el margen."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Tu límite, y tres ofertas que no te arruinan.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Tus rebajas",
+    "items": [["grafico", "Tu descuento máximo"], ["calendario", "3 ofertas mejores"], ["chat", "El cartel ya escrito"]]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta REBAJAS si vas a hacerlas.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "REBAJAS",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

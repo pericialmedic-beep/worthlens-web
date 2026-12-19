@@ -1,0 +1,55 @@
+{
+ "id": "v3-pymes-37",
+ "version": "v3 móvil con resultado (19-12)",
+ "arranque": 0.05,
+ "gap": 0.15,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Tu empleado te pide subir el sueldo y no sabes qué decir. La IA te prepara la respuesta.",
+   "visual": {
+    "tipo": "movil",
+    "titulo": "Te pide subida: respóndele así",
+    "app": "Tu empleado · WhatsApp",
+    "avatar": "🧑‍🔧",
+    "lineas": [
+     ["yo", "¿Podemos hablar de mi sueldo? 🙏"],
+     ["ia", "Claro, valoro mucho tu trabajo"],
+     ["ia", "Hoy puedo *+50 € al mes*"],
+     ["ia", "Y *+100 € en junio* si llegamos al objetivo"],
+     ["ia", "¿Lo vemos el lunes? ✅"]
+    ],
+    "sello": "Sin perderle"
+   }
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con tus números.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Mi empleado [puesto] cobra [X] € brutos al mes y me pide una subida. Mi negocio de [sector] factura [Y] € al mes. Dime cuánto puedo subirle sin perder dinero y escríbeme una respuesta amable con una subida ahora y otra ligada a un objetivo."
+   }
+  },
+  {
+   "escena": "resultado",
+   "texto": "Cuánto puedes subir, y una respuesta que no le hace irse.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Tu respuesta",
+    "items": [["grafico", "Cuánto puedes subir"], ["calendario", "Subida ligada a objetivo"], ["chat", "El mensaje ya escrito"]]
+   }
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta EQUIPO si ya te lo han pedido.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "EQUIPO",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   }
+  }
+ ]
+}

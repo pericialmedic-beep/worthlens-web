@@ -1,0 +1,253 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "total": 15.914,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "Un descuento mal hecho en rebajas te hace trabajar gratis. La IA te dice tu límite.",
+   "visual": {
+    "tipo": "movil",
+    "titulo": "Rebajas sin perder dinero",
+    "app": "Tu calculadora de rebajas",
+    "avatar": "🏷️",
+    "lineas": [
+     [
+      "yo",
+      "Vendo a 40 €, me cuesta 26 €. ¿Cuánto rebajo?"
+     ],
+     [
+      "ia",
+      "Tu margen: *14 € (35 %)*"
+     ],
+     [
+      "ia",
+      "Con *-20 %* ganas solo 6 €"
+     ],
+     [
+      "ia",
+      "Mejor: *2.º a mitad de precio*"
+     ],
+     [
+      "ia",
+      "Vendes más y ganas más ✅"
+     ]
+    ],
+    "sello": "Margen a salvo"
+   },
+   "inicio": 0.05,
+   "dur": 5.856,
+   "palabras": [
+    {
+     "w": "Un",
+     "s": 0.15
+    },
+    {
+     "w": "descuento",
+     "s": 0.367
+    },
+    {
+     "w": "mal",
+     "s": 0.78
+    },
+    {
+     "w": "hecho",
+     "s": 0.965
+    },
+    {
+     "w": "en",
+     "s": 1.193
+    },
+    {
+     "w": "rebajas",
+     "s": 1.28
+    },
+    {
+     "w": "te",
+     "s": 1.715
+    },
+    {
+     "w": "hace",
+     "s": 1.835
+    },
+    {
+     "w": "trabajar",
+     "s": 2.02
+    },
+    {
+     "w": "gratis",
+     "s": 2.422
+    },
+    {
+     "w": "La",
+     "s": 3.676
+    },
+    {
+     "w": "IA",
+     "s": 3.98
+    },
+    {
+     "w": "te",
+     "s": 4.176
+    },
+    {
+     "w": "dice",
+     "s": 4.274
+    },
+    {
+     "w": "tu",
+     "s": 4.524
+    },
+    {
+     "w": "límite",
+     "s": 4.622
+    }
+   ]
+  },
+  {
+   "escena": "prompt",
+   "texto": "Copia este prompt con tus precios.",
+   "visual": {
+    "tipo": "prompt",
+    "prompt": "Tengo un negocio de [sector]. Vendo [producto o servicio] a [precio] € y me cuesta [coste] €. Dime qué descuento máximo puedo hacer en rebajas sin perder dinero y propón 3 ofertas que vendan más sin bajar tanto el margen."
+   },
+   "inicio": 6.056,
+   "dur": 2.472,
+   "palabras": [
+    {
+     "w": "Copia",
+     "s": 6.156
+    },
+    {
+     "w": "este",
+     "s": 6.536
+    },
+    {
+     "w": "prompt",
+     "s": 6.754
+    },
+    {
+     "w": "con",
+     "s": 7.004
+    },
+    {
+     "w": "tus",
+     "s": 7.156
+    },
+    {
+     "w": "precios",
+     "s": 7.297
+    }
+   ]
+  },
+  {
+   "escena": "resultado",
+   "texto": "Tu límite, y tres ofertas que no te arruinan.",
+   "visual": {
+    "tipo": "checks",
+    "sup": "La IA te devuelve",
+    "titulo": "Tus rebajas",
+    "items": [
+     [
+      "grafico",
+      "Tu descuento máximo"
+     ],
+     [
+      "calendario",
+      "3 ofertas mejores"
+     ],
+     [
+      "chat",
+      "El cartel ya escrito"
+     ]
+    ]
+   },
+   "inicio": 8.678,
+   "dur": 3.072,
+   "palabras": [
+    {
+     "w": "Tu",
+     "s": 8.778
+    },
+    {
+     "w": "límite",
+     "s": 8.952
+    },
+    {
+     "w": "y",
+     "s": 9.474
+    },
+    {
+     "w": "tres",
+     "s": 9.528
+    },
+    {
+     "w": "ofertas",
+     "s": 9.756
+    },
+    {
+     "w": "que",
+     "s": 10.158
+    },
+    {
+     "w": "no",
+     "s": 10.256
+    },
+    {
+     "w": "te",
+     "s": 10.387
+    },
+    {
+     "w": "arruinan",
+     "s": 10.485
+    }
+   ]
+  },
+  {
+   "escena": "cierre",
+   "texto": "Guárdalo, y comenta REBAJAS si vas a hacerlas.",
+   "visual": {
+    "tipo": "cta",
+    "palabra": "REBAJAS",
+    "palabra_en": "comenta",
+    "etiqueta": "💬 Comenta",
+    "regalo": "📌 Guárdalo para usarlo"
+   },
+   "inicio": 11.9,
+   "dur": 3.264,
+   "palabras": [
+    {
+     "w": "Guárdalo",
+     "s": 12.0
+    },
+    {
+     "w": "y",
+     "s": 12.652
+    },
+    {
+     "w": "comenta",
+     "s": 12.696
+    },
+    {
+     "w": "REBAJAS",
+     "s": 13.043
+    },
+    {
+     "w": "si",
+     "s": 13.478
+    },
+    {
+     "w": "vas",
+     "s": 13.587
+    },
+    {
+     "w": "a",
+     "s": 13.783
+    },
+    {
+     "w": "hacerlas",
+     "s": 13.837
+    }
+   ]
+  }
+ ]
+}
